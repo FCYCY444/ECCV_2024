@@ -1,0 +1,54 @@
+{
+  "folder": "Token-Adapter",
+  "repo": "MilknoCandy/Token-Adapter",
+  "resolved_repo": "MilknoCandy/Token-Adapter",
+  "status": "imported",
+  "upstream_commit": "619045459e67c21c62a304a7e03cbe898269e6a5",
+  "ref": "main",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "70a9acc66497a85ff9156d291d4dc5909e8ed048b621111ac00cdb81eab6cf5a",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 5,
+  "code_file_count": 3,
+  "source_bytes": 14147,
+  "example_file": "__init__.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "e2866c982f52f228862bbef22f0f1308f292e4a4",
+      "mode": "100644",
+      "bytes": 1065
+    },
+    {
+      "path": "README.md",
+      "sha": "aef71f7378f2474b57dee3067103b0f6f2dab2d1",
+      "mode": "100644",
+      "bytes": 758
+    },
+    {
+      "path": "__init__.py",
+      "sha": "0a7bfbf3c2e1550357333a0fe758822a157230e8",
+      "mode": "100644",
+      "bytes": 248
+    },
+    {
+      "path": "tokenAdapter.py",
+      "sha": "defd0d5caf8a097272871b1c08154604f8ada6ad",
+      "mode": "100644",
+      "bytes": 9999
+    },
+    {
+      "path": "utils.py",
+      "sha": "984bc92d125b6814192e3c1d7d6f762fc036766a",
+      "mode": "100644",
+      "bytes": 2077
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
