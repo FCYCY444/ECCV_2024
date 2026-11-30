@@ -1,0 +1,6 @@
+Original source: https://github.com/EnVision-Research/Defect_Spectrum
+Resolved source: https://github.com/EnVision-Research/Defect_Spectrum
+Imported upstream SHA: 1f0803a294629392a6051ed0e1b4fecf1e2ce47c
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30
