@@ -1,0 +1,6 @@
+Original source: https://github.com/WongKinYiu/yolov9
+Resolved source: https://github.com/WongKinYiu/yolov9
+Imported upstream SHA: 5b1ea9a8b3f0ffe4fe0e203ec6232d788bb3fcff
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30

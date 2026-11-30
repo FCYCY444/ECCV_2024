@@ -1,0 +1,744 @@
+{
+  "folder": "yolov9",
+  "repo": "WongKinYiu/yolov9",
+  "resolved_repo": "WongKinYiu/yolov9",
+  "status": "imported",
+  "upstream_commit": "5b1ea9a8b3f0ffe4fe0e203ec6232d788bb3fcff",
+  "ref": "main",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "77538556bf8a7356b1e2cacb0acf7ac77b07a59e4dcaf1506d6c7d0a4b48120d",
+  "scope_paths": [],
+  "license_label": "GPL-3.0",
+  "source_file_count": 120,
+  "code_file_count": 85,
+  "source_bytes": 3237054,
+  "example_file": "benchmarks.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE.md",
+      "sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "mode": "100644",
+      "bytes": 35149
+    },
+    {
+      "path": "README.md",
+      "sha": "57fec4c7d31552d2583abf7d56baa008a2402fec",
+      "mode": "100644",
+      "bytes": 16480
+    },
+    {
+      "path": "benchmarks.py",
+      "sha": "462636b25ef3b0ea6aa804abe751b0b1de765864",
+      "mode": "100644",
+      "bytes": 6267
+    },
+    {
+      "path": "classify/predict.py",
+      "sha": "9a6b0006293202dc2193edac6f809cfe8a132062",
+      "mode": "100644",
+      "bytes": 11493
+    },
+    {
+      "path": "classify/train.py",
+      "sha": "a50845a4f781e5953567cd7e0304b81ca320c6d3",
+      "mode": "100644",
+      "bytes": 16335
+    },
+    {
+      "path": "classify/val.py",
+      "sha": "8657036fb2a23d7388240c31d36b67b95877ec12",
+      "mode": "100644",
+      "bytes": 8050
+    },
+    {
+      "path": "data/coco.yaml",
+      "sha": "9276e76b28d413aad6a1107f8b4a0edfe6594fa0",
+      "mode": "100644",
+      "bytes": 3271
+    },
+    {
+      "path": "data/hyps/hyp.scratch-high.yaml",
+      "sha": "fdb2c378800d57862827961494e019e44f63a59c",
+      "mode": "100644",
+      "bytes": 1400
+    },
+    {
+      "path": "data/images/horses.jpg",
+      "sha": "3a761f46ba08ed459af026b59f6b91b6fa597dd1",
+      "mode": "100644",
+      "bytes": 133495
+    },
+    {
+      "path": "detect.py",
+      "sha": "6dbb6e7ef54e862023ec45cb2abb0333124358f7",
+      "mode": "100644",
+      "bytes": 12240
+    },
+    {
+      "path": "detect_dual.py",
+      "sha": "a6c6eec6d8f790d3828061fd8f248915b90bc7b1",
+      "mode": "100644",
+      "bytes": 12270
+    },
+    {
+      "path": "export.py",
+      "sha": "2ef415c1a79934d1d7101faff4106072a96d65cc",
+      "mode": "100644",
+      "bytes": 32341
+    },
+    {
+      "path": "figure/horses_prediction.jpg",
+      "sha": "0fbfc83f8ef44a6e6ef170d70a73980de078e5db",
+      "mode": "100644",
+      "bytes": 158176
+    },
+    {
+      "path": "figure/multitask.png",
+      "sha": "5bf893cb8e3e5bd288ef035fd67b22474b908039",
+      "mode": "100644",
+      "bytes": 1292320
+    },
+    {
+      "path": "figure/performance.png",
+      "sha": "572f3e02d474a72e1344d38e186da558cb3eb212",
+      "mode": "100644",
+      "bytes": 356076
+    },
+    {
+      "path": "hubconf.py",
+      "sha": "b4d6b6e4180b6e71bf24908528558e5e266b378e",
+      "mode": "100644",
+      "bytes": 4655
+    },
+    {
+      "path": "models/__init__.py",
+      "sha": "84952a8167bc2975913a6def6b4f027d566552a9",
+      "mode": "100644",
+      "bytes": 6
+    },
+    {
+      "path": "models/common.py",
+      "sha": "e126da5a1721259e1c12e8788f94377b879af31d",
+      "mode": "100644",
+      "bytes": 54495
+    },
+    {
+      "path": "models/detect/gelan-c.yaml",
+      "sha": "78b41bc39389f633176eccb1f36b685e37ff4347",
+      "mode": "100644",
+      "bytes": 1730
+    },
+    {
+      "path": "models/detect/gelan-e.yaml",
+      "sha": "a0409bab70a6c697b0037212b44b0f25de7c1525",
+      "mode": "100644",
+      "bytes": 2868
+    },
+    {
+      "path": "models/detect/gelan-m.yaml",
+      "sha": "f7a2bc4d0df2f635882db40966120fe659af915f",
+      "mode": "100644",
+      "bytes": 1715
+    },
+    {
+      "path": "models/detect/gelan-s.yaml",
+      "sha": "0e8d6535aa9aa683f4b3522489821e30ab44d558",
+      "mode": "100644",
+      "bytes": 1697
+    },
+    {
+      "path": "models/detect/gelan-t.yaml",
+      "sha": "dffcee291e04337bb4d77195441c6b0e344797fe",
+      "mode": "100644",
+      "bytes": 1681
+    },
+    {
+      "path": "models/detect/gelan.yaml",
+      "sha": "a6f4cad8583c60bbceb3427f47ed046dd2bb24f4",
+      "mode": "100644",
+      "bytes": 1753
+    },
+    {
+      "path": "models/detect/yolov7-af.yaml",
+      "sha": "f739df15e6a19d4d4c6b5ed7e912fa6ef3064e59",
+      "mode": "100644",
+      "bytes": 3869
+    },
+    {
+      "path": "models/detect/yolov9-c.yaml",
+      "sha": "df8d31d2f1d37c97759caea5da4ab6a86d6d1a17",
+      "mode": "100644",
+      "bytes": 2745
+    },
+    {
+      "path": "models/detect/yolov9-cf.yaml",
+      "sha": "88e0080a98caf20fa8fc78e3de7d26fa8c3ab7f0",
+      "mode": "100644",
+      "bytes": 2816
+    },
+    {
+      "path": "models/detect/yolov9-e.yaml",
+      "sha": "dcb122b61cf02eb3f599414f3b7431ddf7b9b898",
+      "mode": "100644",
+      "bytes": 3431
+    },
+    {
+      "path": "models/detect/yolov9-m.yaml",
+      "sha": "adcf0595715301f0c784a34bc13fb96d0771cde4",
+      "mode": "100644",
+      "bytes": 2613
+    },
+    {
+      "path": "models/detect/yolov9-s.yaml",
+      "sha": "12c5ee0a73a0cce9a784ca6bebe9c6f3539b1844",
+      "mode": "100644",
+      "bytes": 2150
+    },
+    {
+      "path": "models/detect/yolov9-t.yaml",
+      "sha": "510d767414c72aa20c4aeeea24833651fd977eed",
+      "mode": "100644",
+      "bytes": 2129
+    },
+    {
+      "path": "models/detect/yolov9.yaml",
+      "sha": "98ecd14f64d4758a0ac02f2a6b2fab6a18869bdb",
+      "mode": "100644",
+      "bytes": 2667
+    },
+    {
+      "path": "models/experimental.py",
+      "sha": "b1a466a6ce67cd7751a8c2799a708539f98dfc28",
+      "mode": "100644",
+      "bytes": 11623
+    },
+    {
+      "path": "models/hub/anchors.yaml",
+      "sha": "65e85cf4764a30aa98abcc7f9daefdebbe94b29e",
+      "mode": "100644",
+      "bytes": 3307
+    },
+    {
+      "path": "models/hub/yolov3-spp.yaml",
+      "sha": "6fb1c0b72a99d7ef26211060045d378e814fac50",
+      "mode": "100644",
+      "bytes": 1530
+    },
+    {
+      "path": "models/hub/yolov3-tiny.yaml",
+      "sha": "47372e09ae99ed6f0d494cc7811568c109b3f721",
+      "mode": "100644",
+      "bytes": 1195
+    },
+    {
+      "path": "models/hub/yolov3.yaml",
+      "sha": "3ebd78f5eb66243ca6f0235904d4df9ef05d5f36",
+      "mode": "100644",
+      "bytes": 1521
+    },
+    {
+      "path": "models/panoptic/gelan-c-pan.yaml",
+      "sha": "acc41c4e0230b2deecfbab9f8e83fe1b00a1e4a7",
+      "mode": "100644",
+      "bytes": 1747
+    },
+    {
+      "path": "models/panoptic/yolov7-af-pan.yaml",
+      "sha": "a9bed1d1dda4bfd0415731a999b99c946e35e056",
+      "mode": "100644",
+      "bytes": 3893
+    },
+    {
+      "path": "models/segment/gelan-c-dseg.yaml",
+      "sha": "8e4a8e839958859ec11414926e58913737a50d15",
+      "mode": "100644",
+      "bytes": 1884
+    },
+    {
+      "path": "models/segment/gelan-c-seg.yaml",
+      "sha": "d7815bb3db89c5b2a4fdf1e2bef44ff9b23fc923",
+      "mode": "100644",
+      "bytes": 1740
+    },
+    {
+      "path": "models/segment/yolov7-af-seg.yaml",
+      "sha": "0e4b61f7b65377ea9ec40595c9034454be431341",
+      "mode": "100644",
+      "bytes": 3849
+    },
+    {
+      "path": "models/segment/yolov9-c-dseg.yaml",
+      "sha": "44544511cb085d457e9b7909984d016473d2d687",
+      "mode": "100644",
+      "bytes": 3004
+    },
+    {
+      "path": "models/tf.py",
+      "sha": "897efafefebb6e176afd1f001ea14d9b922727e9",
+      "mode": "100644",
+      "bytes": 26659
+    },
+    {
+      "path": "models/yolo.py",
+      "sha": "a28c7d30562d1e683ddd6c7f41d905681091a182",
+      "mode": "100644",
+      "bytes": 40858
+    },
+    {
+      "path": "panoptic/predict.py",
+      "sha": "9d7d2d800efd3e53ecee8dc87d108ef5faf0e010",
+      "mode": "100644",
+      "bytes": 12944
+    },
+    {
+      "path": "panoptic/train.py",
+      "sha": "e20244c9949ac801f6040a5b5a19037bf98592bc",
+      "mode": "100644",
+      "bytes": 34903
+    },
+    {
+      "path": "panoptic/val.py",
+      "sha": "569b7efe0c50e58739d3c85ece94079e28796c10",
+      "mode": "100644",
+      "bytes": 29785
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "1f96afcb0d49d7379d165bed5a38c5ad2a950271",
+      "mode": "100644",
+      "bytes": 1073
+    },
+    {
+      "path": "scripts/get_coco.sh",
+      "sha": "524f8dd9e2cae992a4047476520a7e4e1402e6de",
+      "mode": "100644",
+      "bytes": 820
+    },
+    {
+      "path": "segment/predict.py",
+      "sha": "aeab78781748d70452eaa6292ab3e601639ce32d",
+      "mode": "100644",
+      "bytes": 12941
+    },
+    {
+      "path": "segment/train.py",
+      "sha": "311f21d9d3a73ad9bf5d8644a17987994cbae989",
+      "mode": "100644",
+      "bytes": 33890
+    },
+    {
+      "path": "segment/train_dual.py",
+      "sha": "1411f245b498fb2fb0cb7bd2ad94461f93fbf8e4",
+      "mode": "100644",
+      "bytes": 33970
+    },
+    {
+      "path": "segment/val.py",
+      "sha": "479a09a086d7f394a8ce544e86d59759e112bc59",
+      "mode": "100644",
+      "bytes": 22943
+    },
+    {
+      "path": "segment/val_dual.py",
+      "sha": "c30f12fa26853158b0ecced26b7a4eb69888db3c",
+      "mode": "100644",
+      "bytes": 22975
+    },
+    {
+      "path": "tools/reparameterization.ipynb",
+      "sha": "8116c05a099ec64a70798c95a4749e6e132ce06b",
+      "mode": "100644",
+      "bytes": 18383
+    },
+    {
+      "path": "train.py",
+      "sha": "59c372afebbbb32035de5819e35285cbef77d4db",
+      "mode": "100644",
+      "bytes": 33796
+    },
+    {
+      "path": "train_dual.py",
+      "sha": "1d21ac8f554502e519f92b442a29f66f53e4a30f",
+      "mode": "100644",
+      "bytes": 34312
+    },
+    {
+      "path": "train_triple.py",
+      "sha": "4dbbc1eeec60eb1871aecefe9808af4d33260f6d",
+      "mode": "100644",
+      "bytes": 33829
+    },
+    {
+      "path": "utils/__init__.py",
+      "sha": "3d1de89ab906487f1ef16c8de246f7da5e2f408c",
+      "mode": "100644",
+      "bytes": 2203
+    },
+    {
+      "path": "utils/activations.py",
+      "sha": "aeb00e6c7fc936ad596706c19a89ae7d2605f1c9",
+      "mode": "100644",
+      "bytes": 3373
+    },
+    {
+      "path": "utils/augmentations.py",
+      "sha": "ad4c07fb69ea43a113b4fcd0bed58eb8dda13f71",
+      "mode": "100644",
+      "bytes": 17063
+    },
+    {
+      "path": "utils/autoanchor.py",
+      "sha": "bd81af92c93353786ebcaced0cc2bbb419378071",
+      "mode": "100644",
+      "bytes": 7348
+    },
+    {
+      "path": "utils/autobatch.py",
+      "sha": "a5f0d519e59f7b13ef67e8934b61a2cd30770701",
+      "mode": "100644",
+      "bytes": 2917
+    },
+    {
+      "path": "utils/callbacks.py",
+      "sha": "893708bb7fcc10b0e51f5b51360a2c2c86afe462",
+      "mode": "100644",
+      "bytes": 2591
+    },
+    {
+      "path": "utils/coco_utils.py",
+      "sha": "87fa6e935a413f405f27ac8641390faf3ec10635",
+      "mode": "100644",
+      "bytes": 3256
+    },
+    {
+      "path": "utils/dataloaders.py",
+      "sha": "77604299954f7f7207370f83f6c01530f76fcbc1",
+      "mode": "100644",
+      "bytes": 55616
+    },
+    {
+      "path": "utils/downloads.py",
+      "sha": "a108313b3988a59948b6db609659358ea236ac4e",
+      "mode": "100644",
+      "bytes": 4581
+    },
+    {
+      "path": "utils/general.py",
+      "sha": "efe78b29ac69975890b47e6dd47d0c13024771a4",
+      "mode": "100644",
+      "bytes": 46965
+    },
+    {
+      "path": "utils/lion.py",
+      "sha": "63651cff24e3d00e7e15a2cff2a81d1da46b8c5e",
+      "mode": "100644",
+      "bytes": 2518
+    },
+    {
+      "path": "utils/loggers/__init__.py",
+      "sha": "8fc8377ab60987a0903de62ef0b20a946289ea8f",
+      "mode": "100644",
+      "bytes": 17037
+    },
+    {
+      "path": "utils/loggers/clearml/__init__.py",
+      "sha": "84952a8167bc2975913a6def6b4f027d566552a9",
+      "mode": "100644",
+      "bytes": 6
+    },
+    {
+      "path": "utils/loggers/clearml/clearml_utils.py",
+      "sha": "fe5f597a87a635b15dbfe5d7ed5a6c285ebff6bd",
+      "mode": "100644",
+      "bytes": 7553
+    },
+    {
+      "path": "utils/loggers/clearml/hpo.py",
+      "sha": "ee518b0fbfc89ee811b51bbf85341eee4f685be1",
+      "mode": "100644",
+      "bytes": 5271
+    },
+    {
+      "path": "utils/loggers/comet/__init__.py",
+      "sha": "b0318f88d6a63a6ba37fd2bf7ec4869084a45966",
+      "mode": "100644",
+      "bytes": 18731
+    },
+    {
+      "path": "utils/loggers/comet/comet_utils.py",
+      "sha": "3cbd45156b576d09024fd11ea9dce83d4a6e5143",
+      "mode": "100644",
+      "bytes": 4751
+    },
+    {
+      "path": "utils/loggers/comet/hpo.py",
+      "sha": "7dd5c92e8de170222b3cd3eae858f4f3cfddaff6",
+      "mode": "100644",
+      "bytes": 6653
+    },
+    {
+      "path": "utils/loggers/comet/optimizer_config.json",
+      "sha": "83ddddab6f2084b4bdf84dca1e61696de200d1b8",
+      "mode": "100644",
+      "bytes": 3020
+    },
+    {
+      "path": "utils/loggers/wandb/__init__.py",
+      "sha": "84952a8167bc2975913a6def6b4f027d566552a9",
+      "mode": "100644",
+      "bytes": 6
+    },
+    {
+      "path": "utils/loggers/wandb/log_dataset.py",
+      "sha": "06e81fb693072c99703e5c52b169892b7fd9a8cc",
+      "mode": "100644",
+      "bytes": 1032
+    },
+    {
+      "path": "utils/loggers/wandb/sweep.py",
+      "sha": "d49ea6f2778b2e87d0f535c2b3595ccceebab459",
+      "mode": "100644",
+      "bytes": 1213
+    },
+    {
+      "path": "utils/loggers/wandb/sweep.yaml",
+      "sha": "688b1ea0285f42e779d301ba910bf4e9fe50305c",
+      "mode": "100644",
+      "bytes": 2463
+    },
+    {
+      "path": "utils/loggers/wandb/wandb_utils.py",
+      "sha": "238f4edbf2a0ddf34c024fbb6775c71dd19e18aa",
+      "mode": "100644",
+      "bytes": 28239
+    },
+    {
+      "path": "utils/loss.py",
+      "sha": "0ec21f8ae7950656084b0529343922ed74d4e4df",
+      "mode": "100644",
+      "bytes": 16076
+    },
+    {
+      "path": "utils/loss_tal.py",
+      "sha": "9f20c787b1c4ec801de946fc1cfea95c8adfd27d",
+      "mode": "100644",
+      "bytes": 9688
+    },
+    {
+      "path": "utils/loss_tal_dual.py",
+      "sha": "259e7888d17c70e97efc31db66dfa8a2bd1faef7",
+      "mode": "100644",
+      "bytes": 18037
+    },
+    {
+      "path": "utils/loss_tal_triple.py",
+      "sha": "1ed821983e0a959dfff70575adacb2aed8ae6a5c",
+      "mode": "100644",
+      "bytes": 13592
+    },
+    {
+      "path": "utils/metrics.py",
+      "sha": "1229f2b10d9754ec82c71881ddc54e8b0313161a",
+      "mode": "100644",
+      "bytes": 15913
+    },
+    {
+      "path": "utils/panoptic/__init__.py",
+      "sha": "84952a8167bc2975913a6def6b4f027d566552a9",
+      "mode": "100644",
+      "bytes": 6
+    },
+    {
+      "path": "utils/panoptic/augmentations.py",
+      "sha": "8e0a95cb840a4101bde8daa8248cddcbd10ac7c3",
+      "mode": "100644",
+      "bytes": 7672
+    },
+    {
+      "path": "utils/panoptic/dataloaders.py",
+      "sha": "6f2b1d72bb05c02c482a0eac52d3aae4d698b57f",
+      "mode": "100644",
+      "bytes": 21536
+    },
+    {
+      "path": "utils/panoptic/general.py",
+      "sha": "b526333dc5a1b8625d7e6a51ee6ba41818c62adb",
+      "mode": "100644",
+      "bytes": 4934
+    },
+    {
+      "path": "utils/panoptic/loss.py",
+      "sha": "b45b2c27e0a05c275cbc50064288aece3ae3e856",
+      "mode": "100644",
+      "bytes": 8620
+    },
+    {
+      "path": "utils/panoptic/loss_tal.py",
+      "sha": "d8594395d4beada966859d578c6dc5476f948034",
+      "mode": "100644",
+      "bytes": 13132
+    },
+    {
+      "path": "utils/panoptic/metrics.py",
+      "sha": "dcb8bc2d6df780a961ff1473de7d1e5f630d3e8d",
+      "mode": "100644",
+      "bytes": 8319
+    },
+    {
+      "path": "utils/panoptic/plots.py",
+      "sha": "55d87b7950554aa803d160ad8d20205aef37dc9c",
+      "mode": "100644",
+      "bytes": 7167
+    },
+    {
+      "path": "utils/panoptic/tal/__init__.py",
+      "sha": "84952a8167bc2975913a6def6b4f027d566552a9",
+      "mode": "100644",
+      "bytes": 6
+    },
+    {
+      "path": "utils/panoptic/tal/anchor_generator.py",
+      "sha": "0de163651e21225445097f90e05a6c6d8ff10092",
+      "mode": "100644",
+      "bytes": 1557
+    },
+    {
+      "path": "utils/panoptic/tal/assigner.py",
+      "sha": "8c61f5c0508b87522eb4cf048bbe72973dbb4be4",
+      "mode": "100644",
+      "bytes": 8450
+    },
+    {
+      "path": "utils/plots.py",
+      "sha": "fa49dc19d7f4b445a76de1e2ee135defa95778e3",
+      "mode": "100644",
+      "bytes": 25208
+    },
+    {
+      "path": "utils/segment/__init__.py",
+      "sha": "84952a8167bc2975913a6def6b4f027d566552a9",
+      "mode": "100644",
+      "bytes": 6
+    },
+    {
+      "path": "utils/segment/augmentations.py",
+      "sha": "34b5bf75f9feb860270ff8502360609408c64b72",
+      "mode": "100644",
+      "bytes": 3672
+    },
+    {
+      "path": "utils/segment/dataloaders.py",
+      "sha": "335570a63d330696612d87b51d2bd8ae0541c37b",
+      "mode": "100644",
+      "bytes": 13855
+    },
+    {
+      "path": "utils/segment/general.py",
+      "sha": "b526333dc5a1b8625d7e6a51ee6ba41818c62adb",
+      "mode": "100644",
+      "bytes": 4934
+    },
+    {
+      "path": "utils/segment/loss.py",
+      "sha": "b45b2c27e0a05c275cbc50064288aece3ae3e856",
+      "mode": "100644",
+      "bytes": 8620
+    },
+    {
+      "path": "utils/segment/loss_tal.py",
+      "sha": "3f90b27ef7c25df65e072f1d26aaaa4305e83460",
+      "mode": "100644",
+      "bytes": 12024
+    },
+    {
+      "path": "utils/segment/loss_tal_dual.py",
+      "sha": "87bb8ebfb3008ec4dc37b981e8fa559a7e90b68d",
+      "mode": "100644",
+      "bytes": 34900
+    },
+    {
+      "path": "utils/segment/metrics.py",
+      "sha": "e6e5a0ad37ef3dad84cb2a247271efcaee752f11",
+      "mode": "100644",
+      "bytes": 5377
+    },
+    {
+      "path": "utils/segment/plots.py",
+      "sha": "9b90900b3772fe23dbd57deb64221f98e563b069",
+      "mode": "100644",
+      "bytes": 6390
+    },
+    {
+      "path": "utils/segment/tal/__init__.py",
+      "sha": "84952a8167bc2975913a6def6b4f027d566552a9",
+      "mode": "100644",
+      "bytes": 6
+    },
+    {
+      "path": "utils/segment/tal/anchor_generator.py",
+      "sha": "0de163651e21225445097f90e05a6c6d8ff10092",
+      "mode": "100644",
+      "bytes": 1557
+    },
+    {
+      "path": "utils/segment/tal/assigner.py",
+      "sha": "598b3575f83a0ec45449910bc2c5fde18dbaa054",
+      "mode": "100644",
+      "bytes": 8316
+    },
+    {
+      "path": "utils/tal/__init__.py",
+      "sha": "84952a8167bc2975913a6def6b4f027d566552a9",
+      "mode": "100644",
+      "bytes": 6
+    },
+    {
+      "path": "utils/tal/anchor_generator.py",
+      "sha": "0de163651e21225445097f90e05a6c6d8ff10092",
+      "mode": "100644",
+      "bytes": 1557
+    },
+    {
+      "path": "utils/tal/assigner.py",
+      "sha": "ac4bdb8c83837d3bee11ae7996e34f1e87ba3b65",
+      "mode": "100644",
+      "bytes": 8231
+    },
+    {
+      "path": "utils/torch_utils.py",
+      "sha": "3f1ce2d25251090aef94b4bbccab5ec78795ed98",
+      "mode": "100644",
+      "bytes": 23374
+    },
+    {
+      "path": "utils/triton.py",
+      "sha": "bf09797cf02335e7bd6da7ac8c451979a6073f5d",
+      "mode": "100644",
+      "bytes": 3528
+    },
+    {
+      "path": "val.py",
+      "sha": "496b941f9cdce30a573e3ec96ddb8e1b3c3b0dfe",
+      "mode": "100644",
+      "bytes": 19481
+    },
+    {
+      "path": "val_dual.py",
+      "sha": "4f0af05bfca44a7031214f8041365477681dd1d6",
+      "mode": "100644",
+      "bytes": 19595
+    },
+    {
+      "path": "val_triple.py",
+      "sha": "e8997a34ba8e3d542bbbe7bda9b0b3ef44f7e959",
+      "mode": "100644",
+      "bytes": 19549
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
