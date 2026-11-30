@@ -1,0 +1,6 @@
+Original source: https://github.com/JWZhao-uestc/FocusDiffuser
+Resolved source: https://github.com/JWZhao-uestc/FocusDiffuser
+Imported upstream SHA: 372a8fc0092597af606f54efc3f7bea0f1f4d579
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30
