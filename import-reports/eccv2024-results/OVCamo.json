@@ -1,0 +1,228 @@
+{
+  "folder": "OVCamo",
+  "repo": "lartpang/OVCamo",
+  "resolved_repo": "lartpang/OVCamo",
+  "status": "imported",
+  "upstream_commit": "419c16beea40a9cf0458199f1172b8bdd37d505d",
+  "ref": "main",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "33b5bbb00fc304e475fbc2fdc4ff36725c46fea5db29221f3ee1af99fa7cd81b",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 34,
+  "code_file_count": 29,
+  "source_bytes": 134741,
+  "example_file": "evaluate.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "428f0aa89bb5d3dffd657af4c542574c3c53240b",
+      "mode": "100644",
+      "bytes": 3073
+    },
+    {
+      "path": "LICENSE",
+      "sha": "0a84137043e097a286a6ed20f4283a366d149ae5",
+      "mode": "100644",
+      "bytes": 1065
+    },
+    {
+      "path": "configs/ovcoser.py",
+      "sha": "c2f6f5b9a6b64bd6a3187acb746d065a3785db86",
+      "mode": "100644",
+      "bytes": 796
+    },
+    {
+      "path": "evaluate.py",
+      "sha": "94b7763ef6a04622f9351fb3fd15aedad92714cb",
+      "mode": "100644",
+      "bytes": 2280
+    },
+    {
+      "path": "main.py",
+      "sha": "065452c489354d25ec20b5954453a1ac5d6d849b",
+      "mode": "100644",
+      "bytes": 15185
+    },
+    {
+      "path": "methods/__init__.py",
+      "sha": "239964f45ec769d47dff00b52aa5d1ae92e7d6eb",
+      "mode": "100644",
+      "bytes": 37
+    },
+    {
+      "path": "methods/base/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "methods/base/base_ops.py",
+      "sha": "e5c2cc12dbdb2f3e49681f48886f86facad1c5fb",
+      "mode": "100644",
+      "bytes": 3522
+    },
+    {
+      "path": "methods/ovcoser/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "methods/ovcoser/layers.py",
+      "sha": "21562101eec331270f1d5b0ba54fcb1cd797448b",
+      "mode": "100644",
+      "bytes": 2008
+    },
+    {
+      "path": "methods/ovcoser/loss.py",
+      "sha": "5f1c89e23e9f149c7277201caa31d0236dcfe2f3",
+      "mode": "100644",
+      "bytes": 8480
+    },
+    {
+      "path": "methods/ovcoser/ovcoser.py",
+      "sha": "15bc67c4f4592c1f3f81b8677fe3069f967576b9",
+      "mode": "100644",
+      "bytes": 21312
+    },
+    {
+      "path": "methods/ovcoser/prompts.py",
+      "sha": "56564d1d9984aa6452a729510f225a2a596c9e1b",
+      "mode": "100644",
+      "bytes": 9677
+    },
+    {
+      "path": "pyproject.toml",
+      "sha": "7c26d9dd51b65c1ca690499cb68021fc60f788e2",
+      "mode": "100644",
+      "bytes": 1222
+    },
+    {
+      "path": "readme.md",
+      "sha": "5856e8cce1bef4b3ae9e738d02711e2070955524",
+      "mode": "100644",
+      "bytes": 4444
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "e2bc37c83922ba62d8039da12c57face29ac2a4d",
+      "mode": "100644",
+      "bytes": 646
+    },
+    {
+      "path": "utils/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "utils/io/__init__.py",
+      "sha": "659861c507e65713be2861ef50dd01b3a2c02f41",
+      "mode": "100644",
+      "bytes": 122
+    },
+    {
+      "path": "utils/io/image.py",
+      "sha": "7e10080a6d59150ed605c76f430acfc52375c2c0",
+      "mode": "100644",
+      "bytes": 5366
+    },
+    {
+      "path": "utils/io/params.py",
+      "sha": "374942940441caa3f78059fcc8284fb23ad1a381",
+      "mode": "100644",
+      "bytes": 954
+    },
+    {
+      "path": "utils/ops/__init__.py",
+      "sha": "0dff202a907690760a61009af898f807d6e584ee",
+      "mode": "100644",
+      "bytes": 75
+    },
+    {
+      "path": "utils/ops/array_ops.py",
+      "sha": "31c48eded74d7efb669bf2060ba3aee30082a92c",
+      "mode": "100644",
+      "bytes": 2226
+    },
+    {
+      "path": "utils/ops/tensor_ops.py",
+      "sha": "caa3e9d1d6bb0b178b63a0e16e7e3adf62c83425",
+      "mode": "100644",
+      "bytes": 4859
+    },
+    {
+      "path": "utils/pipeline/__init__.py",
+      "sha": "2797f45dbb48d5bf8783d1eed58d4d584bbfe6df",
+      "mode": "100644",
+      "bytes": 127
+    },
+    {
+      "path": "utils/pipeline/optimizer.py",
+      "sha": "050ac72c78f7d1f76e7c18843198ec0b574c04b9",
+      "mode": "100644",
+      "bytes": 7055
+    },
+    {
+      "path": "utils/pipeline/scaler.py",
+      "sha": "73761d2190d3d0a74375ad99dd00eca4589ce3e4",
+      "mode": "100644",
+      "bytes": 2307
+    },
+    {
+      "path": "utils/pipeline/scheduler.py",
+      "sha": "7b8afe76db82938184220441352d30f9b4a9cf7e",
+      "mode": "100644",
+      "bytes": 15351
+    },
+    {
+      "path": "utils/pt_utils.py",
+      "sha": "a9afb5fd41b8e8d68108658227462c9c56262e69",
+      "mode": "100644",
+      "bytes": 1695
+    },
+    {
+      "path": "utils/py_utils.py",
+      "sha": "8908fd4341ca91e4da03e107b7754231a4660c23",
+      "mode": "100644",
+      "bytes": 4486
+    },
+    {
+      "path": "utils/recorder/__init__.py",
+      "sha": "8c238b7987febf102a365fb2db545cd3f6dc8e6a",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "utils/recorder/counter.py",
+      "sha": "b1395732fb9e06c7a5214ce412d89780f0715808",
+      "mode": "100644",
+      "bytes": 2303
+    },
+    {
+      "path": "utils/recorder/meter_recorder.py",
+      "sha": "2dd22cdbcd872da52e31b4abb4336c33ac2cb408",
+      "mode": "100644",
+      "bytes": 1771
+    },
+    {
+      "path": "utils/recorder/ovcos_metricer.py",
+      "sha": "fdb5ab7712b1c47202b8b6b9b1f825173f1de770",
+      "mode": "100644",
+      "bytes": 10117
+    },
+    {
+      "path": "utils/recorder/visualize_results.py",
+      "sha": "66ebac126104d602f2bcd760af73f7fe164cdca3",
+      "mode": "100644",
+      "bytes": 1991
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
