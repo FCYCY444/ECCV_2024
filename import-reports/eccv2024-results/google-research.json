@@ -1,11 +1,692 @@
 {
   "folder": "google-research",
   "repo": "google-research/google-research",
-  "status": "failed",
-  "reason": "Unsafe or unmerged upstream path: 'bigger_better_faster/scores/RR2_BBF+\\\\gamma=0.99.csv'",
+  "resolved_repo": "google-research/google-research",
+  "status": "imported",
+  "upstream_commit": "215d34f3e54ac2151a866002fdbe6243a6a04631",
+  "ref": "master",
   "checked_on": "2026-11-30",
-  "expected_commit": "215d34f3e54ac2151a866002fdbe6243a6a04631",
-  "source_file_count": 0,
-  "code_file_count": 0,
-  "omitted": []
+  "manifest_fingerprint": "3fb8e0f771a06de1325dda632b629fe43a1c2f6a2470d275761294a4e33e24a1",
+  "scope_paths": [
+    "fvlm"
+  ],
+  "license_label": "Apache-2.0",
+  "source_file_count": 111,
+  "code_file_count": 81,
+  "source_bytes": 2577938,
+  "example_file": "__init__.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "51b4f357f8ac08905dd72e6c4397f6137719db2a",
+      "mode": "100644",
+      "bytes": 247
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha": "ca36238088164fbdd4031d08be57822851759cc5",
+      "mode": "100644",
+      "bytes": 925
+    },
+    {
+      "path": "LICENSE",
+      "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "mode": "100644",
+      "bytes": 11358
+    },
+    {
+      "path": "README.md",
+      "sha": "1e7f7fd0a6e8033987fdd0e28bc815ae2c61e50f",
+      "mode": "100644",
+      "bytes": 1007
+    },
+    {
+      "path": "__init__.py",
+      "sha": "2b04094cfa6901ce59ff971b8c7953853cfeb3ed",
+      "mode": "100644",
+      "bytes": 608
+    },
+    {
+      "path": "compile_protos.sh",
+      "sha": "aedb8ce219624062e3ea320b613c2a8ab6549022",
+      "mode": "100644",
+      "bytes": 1987
+    },
+    {
+      "path": "fvlm/CONTRIBUTING.md",
+      "sha": "866c29420adcf83aef0d9a7f9bd2f0b3cec73f62",
+      "mode": "100644",
+      "bytes": 1206
+    },
+    {
+      "path": "fvlm/README.md",
+      "sha": "7ea7163f2fa8f67a4ec9b75b586a722c936ff78e",
+      "mode": "100644",
+      "bytes": 4319
+    },
+    {
+      "path": "fvlm/checkpoints/download.sh",
+      "sha": "56c6e01a19e5cf17e25a32be01e1f60817ee5f06",
+      "mode": "100755",
+      "bytes": 938
+    },
+    {
+      "path": "fvlm/configs/export_model.gin",
+      "sha": "6aaf956bee9c6d8abd1e8555638c1297015bb606",
+      "mode": "100644",
+      "bytes": 1151
+    },
+    {
+      "path": "fvlm/configs/fvlm_train_and_eval.gin",
+      "sha": "4a163abd81aa24db22ca42877ad38f4e6d2d93d5",
+      "mode": "100644",
+      "bytes": 4224
+    },
+    {
+      "path": "fvlm/configs/model.gin",
+      "sha": "2b7245cb139cde1f4fbbd8981afd173280bef564",
+      "mode": "100644",
+      "bytes": 1627
+    },
+    {
+      "path": "fvlm/configs/parser.gin",
+      "sha": "c06b1b5e7cb0346d6e7153f537a79668732b306b",
+      "mode": "100644",
+      "bytes": 2032
+    },
+    {
+      "path": "fvlm/data/__init__",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "fvlm/data/citrus.jpg",
+      "sha": "dfd0cab1bfca211fe605c725e4dbcf0e3fd76963",
+      "mode": "100644",
+      "bytes": 969002
+    },
+    {
+      "path": "fvlm/data/dataloader/__init__",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "fvlm/data/dataloader/anchor.py",
+      "sha": "c99a32715bdb3f5ebec48a0926bdf8c425e17a88",
+      "mode": "100644",
+      "bytes": 16887
+    },
+    {
+      "path": "fvlm/data/dataloader/box_utils.py",
+      "sha": "3bdecffb3324c673265341b667cc91911f569a75",
+      "mode": "100644",
+      "bytes": 20448
+    },
+    {
+      "path": "fvlm/data/dataloader/dataloader_utils.py",
+      "sha": "f1d06951a0fb0a2a71d0e05429e50c82f5b60c3d",
+      "mode": "100644",
+      "bytes": 2282
+    },
+    {
+      "path": "fvlm/data/dataloader/input_utils.py",
+      "sha": "6f2cc55e4daedb688ed5d7df872c7afe970c3829",
+      "mode": "100644",
+      "bytes": 21937
+    },
+    {
+      "path": "fvlm/data/dataloader/mode_keys.py",
+      "sha": "8edca00f5928aa3d6e89b9f34ab85dea55a418c6",
+      "mode": "100644",
+      "bytes": 1749
+    },
+    {
+      "path": "fvlm/data/dataloader/object_detection/__init__.py",
+      "sha": "1e2eeca104e1803df92f06448bd0eab7114d4d54",
+      "mode": "100644",
+      "bytes": 1297
+    },
+    {
+      "path": "fvlm/data/dataloader/object_detection/argmax_matcher.py",
+      "sha": "0afdfaa4d3ca395d72421fd5abb57425628c1132",
+      "mode": "100644",
+      "bytes": 9633
+    },
+    {
+      "path": "fvlm/data/dataloader/object_detection/balanced_positive_negative_sampler.py",
+      "sha": "282248b655767b904b30a0ee36dc785569663a8c",
+      "mode": "100644",
+      "bytes": 12516
+    },
+    {
+      "path": "fvlm/data/dataloader/object_detection/box_coder.py",
+      "sha": "8046ec0d215ec92b3f3c7e0ce301ca382fd3932e",
+      "mode": "100644",
+      "bytes": 5662
+    },
+    {
+      "path": "fvlm/data/dataloader/object_detection/box_list.py",
+      "sha": "8b8f3638bc642244f4df75dd464589f9b327ebab",
+      "mode": "100644",
+      "bytes": 8027
+    },
+    {
+      "path": "fvlm/data/dataloader/object_detection/box_list_ops.py",
+      "sha": "a0cb39a0970cbdfe6b3af3b89f283ba6e81b4d37",
+      "mode": "100644",
+      "bytes": 42049
+    },
+    {
+      "path": "fvlm/data/dataloader/object_detection/faster_rcnn_box_coder.py",
+      "sha": "548e4a67cd2374a13b83c15ccef66526ff4d2102",
+      "mode": "100644",
+      "bytes": 7685
+    },
+    {
+      "path": "fvlm/data/dataloader/object_detection/matcher.py",
+      "sha": "289d9b48f9130596fd220c1d518a6f189d6e0a56",
+      "mode": "100644",
+      "bytes": 9570
+    },
+    {
+      "path": "fvlm/data/dataloader/object_detection/minibatch_sampler.py",
+      "sha": "b32f2452a66cb80230744b1b1dfd2b6729f51706",
+      "mode": "100644",
+      "bytes": 3916
+    },
+    {
+      "path": "fvlm/data/dataloader/object_detection/ops.py",
+      "sha": "e72aacf006e712001a06601197c5308e07c3dc55",
+      "mode": "100644",
+      "bytes": 3822
+    },
+    {
+      "path": "fvlm/data/dataloader/object_detection/preprocessor.py",
+      "sha": "b75712193eb450c3cacef954103f856970059373",
+      "mode": "100644",
+      "bytes": 31320
+    },
+    {
+      "path": "fvlm/data/dataloader/object_detection/region_similarity_calculator.py",
+      "sha": "00394b5c633aa20c4172456fd4441cb7a7c68019",
+      "mode": "100644",
+      "bytes": 5269
+    },
+    {
+      "path": "fvlm/data/dataloader/object_detection/shape_utils.py",
+      "sha": "d9d4beac2520f76cffc9ff1917962ad4c12182c1",
+      "mode": "100644",
+      "bytes": 4316
+    },
+    {
+      "path": "fvlm/data/dataloader/object_detection/target_assigner.py",
+      "sha": "11a490633da9ad4f27feecca18def1828cc7b820",
+      "mode": "100644",
+      "bytes": 21027
+    },
+    {
+      "path": "fvlm/data/dataloader/object_detection/visualization_utils.py",
+      "sha": "87e293f9842acf84a3a9ac5f26e9be432421ced5",
+      "mode": "100644",
+      "bytes": 29075
+    },
+    {
+      "path": "fvlm/data/dataloader/tf_example_decoder.py",
+      "sha": "c74e146a10fc40adf6bbf2e2249cae7b5fdb87d7",
+      "mode": "100644",
+      "bytes": 8391
+    },
+    {
+      "path": "fvlm/data/loader.py",
+      "sha": "087463b95989b2fc64b7cfae0393aa7b4cfaf1b9",
+      "mode": "100644",
+      "bytes": 16391
+    },
+    {
+      "path": "fvlm/data/maskrcnn_parser.py",
+      "sha": "b0d5de7db03a6ac9dc29230dd55f353d3ad64ef3",
+      "mode": "100644",
+      "bytes": 28101
+    },
+    {
+      "path": "fvlm/data/r50_bg_empty_embed.npy",
+      "sha": "dd6404fadd83393729f12b8102d860c0173cba28",
+      "mode": "100644",
+      "bytes": 8320
+    },
+    {
+      "path": "fvlm/data/r50x16_bg_empty_embed.npy",
+      "sha": "3d78b1771696dd04727a25d8e0437d1335b9984e",
+      "mode": "100644",
+      "bytes": 6272
+    },
+    {
+      "path": "fvlm/data/r50x4_bg_empty_embed.npy",
+      "sha": "198d99d0699ebbfb5ea1fd0b17067ff8b9ab2c91",
+      "mode": "100644",
+      "bytes": 5248
+    },
+    {
+      "path": "fvlm/datasets/coco_mapping.json",
+      "sha": "52ad2e96e7974593e13ee56cd3eff0d22c59f96d",
+      "mode": "100644",
+      "bytes": 1332
+    },
+    {
+      "path": "fvlm/datasets/lvis_base_mapping.json",
+      "sha": "6da60e83b4f454c2612430028b351b59ef8cb5f9",
+      "mode": "100644",
+      "bytes": 17301
+    },
+    {
+      "path": "fvlm/datasets/lvis_mapping.json",
+      "sha": "07a22e2a0c37b42cfee3aa604540bd7e250b634d",
+      "mode": "100644",
+      "bytes": 24105
+    },
+    {
+      "path": "fvlm/demo.py",
+      "sha": "29ae2197c53fa46ac29cd048562c2793ef691f3e",
+      "mode": "100644",
+      "bytes": 5885
+    },
+    {
+      "path": "fvlm/demo_utils/input_utils.py",
+      "sha": "dd9bed7addf4806c21f3167cd952e870f244f7c4",
+      "mode": "100644",
+      "bytes": 17403
+    },
+    {
+      "path": "fvlm/demo_utils/mask_utils.py",
+      "sha": "2931d7a3f4c75a95c9d08cbdfca5171afac99df7",
+      "mode": "100644",
+      "bytes": 4469
+    },
+    {
+      "path": "fvlm/demo_utils/vis_utils.py",
+      "sha": "da2863f5f3b9353003a1b09324722bbd3c50b1ae",
+      "mode": "100644",
+      "bytes": 19034
+    },
+    {
+      "path": "fvlm/dito/README.md",
+      "sha": "eaad9fb27fcc341455050906c64375d996be5346",
+      "mode": "100644",
+      "bytes": 3106
+    },
+    {
+      "path": "fvlm/dito/checkpoints/download.sh",
+      "sha": "1f540ae14b97101af4b102a00c7350c0b47cae3b",
+      "mode": "100644",
+      "bytes": 884
+    },
+    {
+      "path": "fvlm/dito/configs/dito_train_and_eval.gin",
+      "sha": "ed07685c41cdc1862db5483047c29eea43ae730f",
+      "mode": "100644",
+      "bytes": 6678
+    },
+    {
+      "path": "fvlm/dito/configs/export_dito.gin",
+      "sha": "5803834983ff3d7c84d08d5d7b21c11af290a915",
+      "mode": "100644",
+      "bytes": 2603
+    },
+    {
+      "path": "fvlm/dito/demo.py",
+      "sha": "1f8fd0ec5c2da16f63d3240b996b523d85fae43d",
+      "mode": "100644",
+      "bytes": 6034
+    },
+    {
+      "path": "fvlm/dito/embeddings/download.sh",
+      "sha": "5cdf46d9809af7031c4763d789595462b5c159f5",
+      "mode": "100644",
+      "bytes": 746
+    },
+    {
+      "path": "fvlm/dito/train_and_eval.sh",
+      "sha": "8027c8978b6e158be631eb778135c04781b28787",
+      "mode": "100755",
+      "bytes": 844
+    },
+    {
+      "path": "fvlm/export_saved_model.py",
+      "sha": "32156414f6919cdb733254e54a0310d66149c978",
+      "mode": "100644",
+      "bytes": 12022
+    },
+    {
+      "path": "fvlm/losses/__init__",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "fvlm/losses/base_losses.py",
+      "sha": "76b873fb289feb798f3e6d167006e58614b7c2df",
+      "mode": "100644",
+      "bytes": 17422
+    },
+    {
+      "path": "fvlm/losses/maskrcnn_losses.py",
+      "sha": "e05387897c8e69dd833349398b6c2f440878157f",
+      "mode": "100644",
+      "bytes": 24853
+    },
+    {
+      "path": "fvlm/losses/multitask_losses.py",
+      "sha": "f91a651b5d7a4cc4f144f3312dcba58956793534",
+      "mode": "100644",
+      "bytes": 2303
+    },
+    {
+      "path": "fvlm/losses/optimizers.py",
+      "sha": "f761d0bb280154885018694932dda4b576ea1b0d",
+      "mode": "100644",
+      "bytes": 7545
+    },
+    {
+      "path": "fvlm/metrics/__init__",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "fvlm/metrics/coco_evaluator.py",
+      "sha": "9162ba699f1030c04d36d87ad6f81557eb0f6701",
+      "mode": "100644",
+      "bytes": 13284
+    },
+    {
+      "path": "fvlm/metrics/coco_metrics.py",
+      "sha": "6ceca8cbd7d1db0e019cdf3664a1a2ca557fe095",
+      "mode": "100644",
+      "bytes": 18691
+    },
+    {
+      "path": "fvlm/metrics/coco_utils.py",
+      "sha": "60f76a3d2b0d50b1e1987bbd513533042bd04a81",
+      "mode": "100644",
+      "bytes": 12434
+    },
+    {
+      "path": "fvlm/metrics/metrics.py",
+      "sha": "20fee0ae735a592abce9c6de869763d60a913312",
+      "mode": "100644",
+      "bytes": 6503
+    },
+    {
+      "path": "fvlm/metrics/multitask_metrics.py",
+      "sha": "c209cd836b2cfd2f4f9e11f8be1f9f5e2721d89b",
+      "mode": "100644",
+      "bytes": 3280
+    },
+    {
+      "path": "fvlm/modeling/base.py",
+      "sha": "272fe318b28ac65d01f44f994dfdbdfb90c2e392",
+      "mode": "100644",
+      "bytes": 3819
+    },
+    {
+      "path": "fvlm/modeling/clip_models.py",
+      "sha": "94041068d40b512419669d8414735d8ccaf39df2",
+      "mode": "100644",
+      "bytes": 28632
+    },
+    {
+      "path": "fvlm/modeling/fpn.py",
+      "sha": "fadb074e22aed7b9f468064988efaef4520f2686",
+      "mode": "100644",
+      "bytes": 10076
+    },
+    {
+      "path": "fvlm/modeling/heads.py",
+      "sha": "500ac81ba74da99887f7411497b73f0016b2bfd6",
+      "mode": "100644",
+      "bytes": 16760
+    },
+    {
+      "path": "fvlm/modeling/multitask_model.py",
+      "sha": "44dca71bd7486813b859e520d11ba8148bd0c319",
+      "mode": "100644",
+      "bytes": 3952
+    },
+    {
+      "path": "fvlm/modeling/task_heads.py",
+      "sha": "d086204f9a439992994f744933cb7fed863e5c50",
+      "mode": "100644",
+      "bytes": 20986
+    },
+    {
+      "path": "fvlm/ops/generate_detections.py",
+      "sha": "d57afa9acb5966c0e1698299617da7b30cfedc51",
+      "mode": "100644",
+      "bytes": 11964
+    },
+    {
+      "path": "fvlm/ops/nms.py",
+      "sha": "348007ea2a343105f95ea227faa868412520e2a5",
+      "mode": "100644",
+      "bytes": 9004
+    },
+    {
+      "path": "fvlm/ops/normalized_activation_layers.py",
+      "sha": "6e74e263b93b6eeb8b7b55c506535647f48c1efc",
+      "mode": "100644",
+      "bytes": 9103
+    },
+    {
+      "path": "fvlm/ops/roi_ops.py",
+      "sha": "e5d4c564d342e62123512cf1c6a8068136974a4b",
+      "mode": "100644",
+      "bytes": 7443
+    },
+    {
+      "path": "fvlm/ops/spatial_transform_ops.py",
+      "sha": "2ac33f7ccebe0f6344946ec53c81438a8f5f2c3f",
+      "mode": "100644",
+      "bytes": 27099
+    },
+    {
+      "path": "fvlm/ops/target_ops.py",
+      "sha": "09d952cbf6b8fe0fd60c2362212876b197a45c83",
+      "mode": "100644",
+      "bytes": 13515
+    },
+    {
+      "path": "fvlm/optim/base.py",
+      "sha": "3f25615e16bec1d87e6e21dec5226aa39925de76",
+      "mode": "100644",
+      "bytes": 20685
+    },
+    {
+      "path": "fvlm/optim/momentum.py",
+      "sha": "a8464967d94153ab86fdd76e3a222b125e0cf6a3",
+      "mode": "100644",
+      "bytes": 2288
+    },
+    {
+      "path": "fvlm/output/citrus_r50.jpg",
+      "sha": "d082e876fd11447f3a756705235e07be271514b1",
+      "mode": "100644",
+      "bytes": 225286
+    },
+    {
+      "path": "fvlm/output/citrus_r50x16.jpg",
+      "sha": "f474c5766ff3065ce224e960e09c35a82b8f86ec",
+      "mode": "100644",
+      "bytes": 222187
+    },
+    {
+      "path": "fvlm/output/citrus_r50x4.jpg",
+      "sha": "bdcb665d2324a73907d4e0ca29bdbf3d504351a2",
+      "mode": "100644",
+      "bytes": 223103
+    },
+    {
+      "path": "fvlm/requirements.txt",
+      "sha": "8dc441dd541ae8ee95ffb1c11d688e278472868b",
+      "mode": "100644",
+      "bytes": 291
+    },
+    {
+      "path": "fvlm/rovit/README.md",
+      "sha": "b91d11707bda7db19355e04e613e0da47691a809",
+      "mode": "100644",
+      "bytes": 1450
+    },
+    {
+      "path": "fvlm/rovit/checkpoints/download.sh",
+      "sha": "86ae4b65d596a90462b2f24899b58339a3e53f54",
+      "mode": "100644",
+      "bytes": 732
+    },
+    {
+      "path": "fvlm/rovit/cropped_positional_embedding.py",
+      "sha": "5f45ea7b0f07d42f7f85bf0eb6f36dd0191480aa",
+      "mode": "100644",
+      "bytes": 4774
+    },
+    {
+      "path": "fvlm/rovit/demo.py",
+      "sha": "bb43917d77e1115cf2c9c38392456fcfe9a6c7ae",
+      "mode": "100644",
+      "bytes": 4764
+    },
+    {
+      "path": "fvlm/rovit/embeddings/download.sh",
+      "sha": "2df2acfafc679cd387d4301836ffa599fea55925",
+      "mode": "100644",
+      "bytes": 735
+    },
+    {
+      "path": "fvlm/rovit/focal_contrastive_loss.py",
+      "sha": "b62e5e106312338855296af4d1bb0f597195590d",
+      "mode": "100644",
+      "bytes": 3288
+    },
+    {
+      "path": "fvlm/scripts/download_precomputed_embeddings.sh",
+      "sha": "629c217249d45e836ce1c4a72161d4c957b943b6",
+      "mode": "100644",
+      "bytes": 183
+    },
+    {
+      "path": "fvlm/scripts/export_model.sh",
+      "sha": "f00a554c1630ab446687b98a183281fb7714d0c4",
+      "mode": "100755",
+      "bytes": 825
+    },
+    {
+      "path": "fvlm/scripts/train_and_eval.sh",
+      "sha": "0b67c72e597e04cb232b043aba9d895760d2c40e",
+      "mode": "100755",
+      "bytes": 839
+    },
+    {
+      "path": "fvlm/setup.py",
+      "sha": "392970c56abdb07864c8b689d282f59bd4ce0541",
+      "mode": "100644",
+      "bytes": 787
+    },
+    {
+      "path": "fvlm/train_and_eval.py",
+      "sha": "bf2a76a863d2d978e678cd96b930ca55da051549",
+      "mode": "100644",
+      "bytes": 2142
+    },
+    {
+      "path": "fvlm/utils/__init__",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "fvlm/utils/balanced_positive_negative_sampler.py",
+      "sha": "f8dc87c074cfdaa5fae95221e2e59c72e99b6f75",
+      "mode": "100644",
+      "bytes": 13871
+    },
+    {
+      "path": "fvlm/utils/box_utils.py",
+      "sha": "334808d0d4f7b2ed5d7d2088d7a9b8e53f590e9f",
+      "mode": "100644",
+      "bytes": 20097
+    },
+    {
+      "path": "fvlm/utils/checkpoint_utils.py",
+      "sha": "df0080f74d02e7cdbca3b5ac513d7bbbaa304747",
+      "mode": "100644",
+      "bytes": 16233
+    },
+    {
+      "path": "fvlm/utils/clip_utils.py",
+      "sha": "9d91fae3c5ebc59689d1a5ddf9f4cec371cea045",
+      "mode": "100644",
+      "bytes": 16589
+    },
+    {
+      "path": "fvlm/utils/dataset_utils.py",
+      "sha": "8f8622086bf400e377a29fb8564fba64b291f585",
+      "mode": "100644",
+      "bytes": 2558
+    },
+    {
+      "path": "fvlm/utils/gin_utils.py",
+      "sha": "11bb48d4e2e0fcffd44e834ecb01a7acb6531d7b",
+      "mode": "100644",
+      "bytes": 4432
+    },
+    {
+      "path": "fvlm/utils/mask_utils.py",
+      "sha": "f7c3dc28b01390671bdd60a38d623fd0a9d6de08",
+      "mode": "100644",
+      "bytes": 7460
+    },
+    {
+      "path": "fvlm/utils/model_utils.py",
+      "sha": "3b715161bedea0f9c2d11657b576aaea1b1cd956",
+      "mode": "100644",
+      "bytes": 2061
+    },
+    {
+      "path": "fvlm/utils/saved_model_lib.py",
+      "sha": "ff01cbcd132786f0ed0de46fc98213adaa67e691",
+      "mode": "100644",
+      "bytes": 8878
+    },
+    {
+      "path": "fvlm/utils/task_utils.py",
+      "sha": "c9140c17fad959c23f7a4c89aca16b6945b3bb47",
+      "mode": "100644",
+      "bytes": 3738
+    },
+    {
+      "path": "fvlm/utils/tensorboard.py",
+      "sha": "f8985fa72b6e0d390a151be34befb123470dc417",
+      "mode": "100644",
+      "bytes": 1243
+    },
+    {
+      "path": "fvlm/utils/trainer_utils.py",
+      "sha": "adb09647bdd88f4dfb20be958c5142b60ecab0b0",
+      "mode": "100644",
+      "bytes": 40656
+    },
+    {
+      "path": "fvlm/utils/types.py",
+      "sha": "8486691ded08a2ef65c392dafee433418b806420",
+      "mode": "100644",
+      "bytes": 2808
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
 }

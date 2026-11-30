@@ -1,0 +1,6 @@
+Original source: https://github.com/google-research/google-research
+Resolved source: https://github.com/google-research/google-research
+Imported upstream SHA: 215d34f3e54ac2151a866002fdbe6243a6a04631
+Branch: master
+Scope: fvlm
+Snapshot checked on: 2026-11-30
