@@ -1,0 +1,6 @@
+Original source: https://github.com/chwilms/SOS
+Resolved source: https://github.com/chwilms/SOS
+Imported upstream SHA: b0641eeb10269f209b9e709e9e08cf13e7059fe2
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30

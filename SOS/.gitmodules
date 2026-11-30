@@ -1,0 +1,6 @@
+[submodule "SOS_SAM"]
+	path = SOS_SAM
+	url = https://github.com/chwilms/SOS_segment-anything
+[submodule "SOS_MASKRCNN"]
+	path = SOS_MASKRCNN
+	url = https://github.com/chwilms/SOS_detectron2
