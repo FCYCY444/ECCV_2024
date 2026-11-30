@@ -1,0 +1,6 @@
+Original source: https://github.com/saksham-s/lift
+Resolved source: https://github.com/saksham-s/lift
+Imported upstream SHA: fd6d929a7c2108905c89d76ebf80e16f03877139
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30

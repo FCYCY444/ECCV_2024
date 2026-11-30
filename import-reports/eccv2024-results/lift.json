@@ -1,0 +1,222 @@
+{
+  "folder": "lift",
+  "repo": "saksham-s/lift",
+  "resolved_repo": "saksham-s/lift",
+  "status": "imported",
+  "upstream_commit": "fd6d929a7c2108905c89d76ebf80e16f03877139",
+  "ref": "main",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "dc35dcf42b4edbd0075c8d64aee272ebc76c2051dd39c626c5b65c59e7839f34",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 33,
+  "code_file_count": 22,
+  "source_bytes": 953779,
+  "example_file": "eval_davis.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "65ce9e2121d9d1c003d69ba191349f50f70866ab",
+      "mode": "100644",
+      "bytes": 1069
+    },
+    {
+      "path": "README.md",
+      "sha": "f96feccfd4f0b9c77712146eca0854a140c85cc4",
+      "mode": "100644",
+      "bytes": 5556
+    },
+    {
+      "path": "TokenCut/DOWNLOAD_DATA.md",
+      "sha": "831af65cd45ba58cec6dbd0ef66f94a8c590b5d1",
+      "mode": "100644",
+      "bytes": 3809
+    },
+    {
+      "path": "TokenCut/LICENSE",
+      "sha": "e7a15e184339168e96a6f77c5cb637db6e9dae08",
+      "mode": "100644",
+      "bytes": 1062
+    },
+    {
+      "path": "TokenCut/datasets.py",
+      "sha": "880bf4cdddfd055abc24f32ad6974c4c8b0e165b",
+      "mode": "100755",
+      "bytes": 17237
+    },
+    {
+      "path": "TokenCut/object_discovery.py",
+      "sha": "ea98690fbb80b40128862582321e2b6e5caee06a",
+      "mode": "100644",
+      "bytes": 3373
+    },
+    {
+      "path": "TokenCut/visualizations.py",
+      "sha": "6f4908ec518521286b940adf62abe467f29be334",
+      "mode": "100755",
+      "bytes": 2247
+    },
+    {
+      "path": "assets/LiFT_teaser_small.png",
+      "sha": "45c8f72270298a59ccbf5ecc27838058e8320102",
+      "mode": "100644",
+      "bytes": 620418
+    },
+    {
+      "path": "assets/sample.jpg",
+      "sha": "fc009902fbfaa59c1cb658564dec80a93c72fe25",
+      "mode": "100644",
+      "bytes": 166544
+    },
+    {
+      "path": "davis2017-evaluation/LICENSE",
+      "sha": "4d78d712384dfa446e09ad7247cb339efcae3779",
+      "mode": "100644",
+      "bytes": 1551
+    },
+    {
+      "path": "davis2017-evaluation/README.md",
+      "sha": "1543d030cfa78c1b8a5cc43527342cd4f2cc58f4",
+      "mode": "100644",
+      "bytes": 3486
+    },
+    {
+      "path": "davis2017-evaluation/davis2017/__init__.py",
+      "sha": "2fb263ea94c650a6ac55ef374f2cea1b8c96a1a5",
+      "mode": "100644",
+      "bytes": 62
+    },
+    {
+      "path": "davis2017-evaluation/davis2017/davis.py",
+      "sha": "d831be61d5ce240374c099405cbbc62fb1249f3d",
+      "mode": "100644",
+      "bytes": 5514
+    },
+    {
+      "path": "davis2017-evaluation/davis2017/evaluation.py",
+      "sha": "7bfb80f86ada4b217995058852b23649c4e87efb",
+      "mode": "100644",
+      "bytes": 6143
+    },
+    {
+      "path": "davis2017-evaluation/davis2017/metrics.py",
+      "sha": "2bb2724177cc21de5470233b29bb0360d848a823",
+      "mode": "100644",
+      "bytes": 6823
+    },
+    {
+      "path": "davis2017-evaluation/davis2017/results.py",
+      "sha": "9d2ba2fb1b4d3ffd237af9cf2f81c5f99d4af9fc",
+      "mode": "100644",
+      "bytes": 1236
+    },
+    {
+      "path": "davis2017-evaluation/davis2017/utils.py",
+      "sha": "b0978bebd89b2895df398d4c9da1d43a9b19a5e7",
+      "mode": "100644",
+      "bytes": 6009
+    },
+    {
+      "path": "davis2017-evaluation/evaluation_codalab.py",
+      "sha": "694bf9b2a1dc0f395ab05cfc04457cf07e8cbb89",
+      "mode": "100644",
+      "bytes": 4122
+    },
+    {
+      "path": "davis2017-evaluation/evaluation_method.py",
+      "sha": "9f488ae03df645f5e85f3fbed5d5f667543b5d5c",
+      "mode": "100644",
+      "bytes": 3491
+    },
+    {
+      "path": "davis2017-evaluation/setup.cfg",
+      "sha": "b70416f8a70b87842f0b43982381d1c9b688a0f1",
+      "mode": "100644",
+      "bytes": 968
+    },
+    {
+      "path": "davis2017-evaluation/setup.py",
+      "sha": "c698403bb545529403a13414e3c759c6d9feed12",
+      "mode": "100644",
+      "bytes": 483
+    },
+    {
+      "path": "eval_davis.py",
+      "sha": "513c01105cde1af503c1bb472d78699f87590a58",
+      "mode": "100644",
+      "bytes": 6184
+    },
+    {
+      "path": "eval_obj_disc.py",
+      "sha": "4a37ca88872f37809abd16a568ce9a288f894a32",
+      "mode": "100644",
+      "bytes": 12429
+    },
+    {
+      "path": "eval_spair.py",
+      "sha": "5bb3c7272a64beeb8cb6ea6e10b9d02d35381c02",
+      "mode": "100644",
+      "bytes": 13418
+    },
+    {
+      "path": "eval_video_segmentation.py",
+      "sha": "b7af5a2bade98314d505d221db99be58d0683f17",
+      "mode": "100644",
+      "bytes": 9176
+    },
+    {
+      "path": "eval_visualize_feats.py",
+      "sha": "71985218fb77d702c5b6489f5fd87de821749e1d",
+      "mode": "100644",
+      "bytes": 11726
+    },
+    {
+      "path": "extractor.py",
+      "sha": "5664349c1c7d3e2c13f30c13c1285b3f1bc2981b",
+      "mode": "100644",
+      "bytes": 18220
+    },
+    {
+      "path": "lift.py",
+      "sha": "00c668fdb102197578a788b8f006972281b70959",
+      "mode": "100644",
+      "bytes": 4073
+    },
+    {
+      "path": "lift_extractor.py",
+      "sha": "5b8e08d040a21d7c931fa3630e790f79eb34fd1b",
+      "mode": "100644",
+      "bytes": 6026
+    },
+    {
+      "path": "lift_utils.py",
+      "sha": "25a1151a52c5ecebf98305a7709a2d3c05b99c61",
+      "mode": "100644",
+      "bytes": 1425
+    },
+    {
+      "path": "pretrained/place_pretrained_lift_models_here.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "eb931c3d967e58a27a99129dd293933f64dee6e1",
+      "mode": "100644",
+      "bytes": 89
+    },
+    {
+      "path": "train_lift.py",
+      "sha": "2213a7febe10fdcba6fec368ff81016e83e59d0a",
+      "mode": "100644",
+      "bytes": 9810
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
