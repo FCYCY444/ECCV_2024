@@ -1,0 +1,228 @@
+{
+  "folder": "VCP-CLIP",
+  "repo": "xiaozhen228/VCP-CLIP",
+  "resolved_repo": "xiaozhen228/VCP-CLIP",
+  "status": "imported",
+  "upstream_commit": "f87a3f6dafe1641fd6b88130393032af3ac0cf65",
+  "ref": "main",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "8fc641e95c805fd7d46ec1105863a08e2cdcc93ab1207844906c82cce1f50194",
+  "scope_paths": [],
+  "license_label": "MIT (explicit README declaration)",
+  "source_file_count": 34,
+  "code_file_count": 19,
+  "source_bytes": 13548686,
+  "example_file": "test.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "README.md",
+      "sha": "26cc45b2c6d0ea70e65c5efc1dac599fe71e25e0",
+      "mode": "100644",
+      "bytes": 8001
+    },
+    {
+      "path": "dataset/datasets200/MVTec.py",
+      "sha": "f534ea93ce297f77e8fdbfda75454ed1243c85f8",
+      "mode": "100644",
+      "bytes": 5843
+    },
+    {
+      "path": "dataset/datasets200/VisA.py",
+      "sha": "ff1f052f10acf6a192e3f951ccfddfde2518fa25",
+      "mode": "100644",
+      "bytes": 5299
+    },
+    {
+      "path": "dataset/make_dataset_new.py",
+      "sha": "d6b89e72f7e122b00d11fd4e67145c6798e244d9",
+      "mode": "100644",
+      "bytes": 1065
+    },
+    {
+      "path": "dataset/make_meta.py",
+      "sha": "f69dd47146ce3d9559d9acb010585a23ca056600",
+      "mode": "100644",
+      "bytes": 3353
+    },
+    {
+      "path": "dataset/mvisa/data/meta_mvtec.json",
+      "sha": "7ce99ade50205168370659fc5f59a7e8cba00fab",
+      "mode": "100644",
+      "bytes": 1601501
+    },
+    {
+      "path": "dataset/mvisa/data/meta_visa.json",
+      "sha": "cb354f302a741daf4b89856f48966878ed326b95",
+      "mode": "100644",
+      "bytes": 3134222
+    },
+    {
+      "path": "figures/Framework.png",
+      "sha": "cefac2518e9bba94f7d3f0dc9db0b9d573965316",
+      "mode": "100644",
+      "bytes": 4988887
+    },
+    {
+      "path": "figures/GIF_1.gif",
+      "sha": "fda1eb9642b54f0094d1aa1097ce4f37ce4fde95",
+      "mode": "100644",
+      "bytes": 493211
+    },
+    {
+      "path": "figures/GIF_2.gif",
+      "sha": "3532b1d871b26ed512a3fd552ddfb6e5ac2e43f2",
+      "mode": "100644",
+      "bytes": 388327
+    },
+    {
+      "path": "figures/GIF_3.gif",
+      "sha": "64a9ceebccee005625e5f4a524b6adace46ec857",
+      "mode": "100644",
+      "bytes": 159948
+    },
+    {
+      "path": "figures/GIF_4.gif",
+      "sha": "66ef5eece9fb009547059c95c6f9fa75c763bc64",
+      "mode": "100644",
+      "bytes": 246144
+    },
+    {
+      "path": "figures/GIF_5.gif",
+      "sha": "3089a4f3fe4c18079f272f779969629b23123772",
+      "mode": "100644",
+      "bytes": 419867
+    },
+    {
+      "path": "figures/GIF_6.gif",
+      "sha": "2ce8e05e904de68d221e7e7260d6cccde11684c7",
+      "mode": "100644",
+      "bytes": 603077
+    },
+    {
+      "path": "models/bpe_simple_vocab_16e6.txt.gz",
+      "sha": "7b5088a527f720063f044eb928eee315f63b2fc0",
+      "mode": "100644",
+      "bytes": 1356917
+    },
+    {
+      "path": "models/model_CLIP.py",
+      "sha": "eb23bff45b751cb0ced0fa1a751b532d473d2ce7",
+      "mode": "100644",
+      "bytes": 20233
+    },
+    {
+      "path": "models/model_configs/ViT-B-16.json",
+      "sha": "395eea77ec3907c0611531aba63459b193e67b9c",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "models/model_configs/ViT-L-14-336.json",
+      "sha": "8d1f74c2639c3a3705df9865b9c08215675ddc97",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "models/model_configs/ViT-L-14.json",
+      "sha": "d4a4bbb1dd4ed4edb317d3ace4f3ad13b211c241",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "models/model_configs/ViT-L-16.json",
+      "sha": "82a1cedfa290adacbbdc02bc5d589734c22d41d3",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "models/post_vcp.py",
+      "sha": "ad4f409ed8c1cf7cde126ed4cee93b8f13c51b77",
+      "mode": "100644",
+      "bytes": 2235
+    },
+    {
+      "path": "models/pre_vcp.py",
+      "sha": "21545cac37f87dddb877ad9c24f61845d49d4ceb",
+      "mode": "100644",
+      "bytes": 2562
+    },
+    {
+      "path": "models/prompt_ensemble.py",
+      "sha": "baa907831f4c04963c18ba74b8b144e8eaf85c5c",
+      "mode": "100644",
+      "bytes": 2843
+    },
+    {
+      "path": "models/simple_tokenizer.py",
+      "sha": "48510b0e4b45c3d45fe76d487d7cff03808553af",
+      "mode": "100644",
+      "bytes": 4797
+    },
+    {
+      "path": "models/transformer.py",
+      "sha": "08de2b1cb96d3e2d2d1e2574424e7d2b1e56941f",
+      "mode": "100644",
+      "bytes": 27046
+    },
+    {
+      "path": "models/utils.py",
+      "sha": "51e80c5e296b24cae130ab0459baf268e0db7673",
+      "mode": "100644",
+      "bytes": 2223
+    },
+    {
+      "path": "test.py",
+      "sha": "56aff518951d14c9875fbc48e078a6164a3fa94e",
+      "mode": "100644",
+      "bytes": 16393
+    },
+    {
+      "path": "test.sh",
+      "sha": "ed210cc1702effb889c4b931bb19894e65e5058d",
+      "mode": "100644",
+      "bytes": 2169
+    },
+    {
+      "path": "train.py",
+      "sha": "7280916377cf32491a5946ab78a1e8dcdb579714",
+      "mode": "100644",
+      "bytes": 17047
+    },
+    {
+      "path": "train.sh",
+      "sha": "909dd1e6426577e482d103058e8cb68f385dbacc",
+      "mode": "100644",
+      "bytes": 1245
+    },
+    {
+      "path": "utils/dataset.py",
+      "sha": "30bdf1fb5fafb235df4258b198e4f722b5a8a054",
+      "mode": "100644",
+      "bytes": 13667
+    },
+    {
+      "path": "utils/evaluate.py",
+      "sha": "8c644468a04857194dc9cdd284e1dbf9d5004ab4",
+      "mode": "100644",
+      "bytes": 10563
+    },
+    {
+      "path": "utils/loss.py",
+      "sha": "11b0c1daf409607180e4442b8710ac1eef1068c3",
+      "mode": "100644",
+      "bytes": 4159
+    },
+    {
+      "path": "utils/tools.py",
+      "sha": "13fcfe4c948a1367280b30f7478b77083bcb2dcd",
+      "mode": "100644",
+      "bytes": 4660
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

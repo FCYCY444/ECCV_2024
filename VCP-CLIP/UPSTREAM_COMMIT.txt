@@ -1,0 +1,6 @@
+Original source: https://github.com/xiaozhen228/VCP-CLIP
+Resolved source: https://github.com/xiaozhen228/VCP-CLIP
+Imported upstream SHA: f87a3f6dafe1641fd6b88130393032af3ac0cf65
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30
