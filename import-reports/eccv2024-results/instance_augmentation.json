@@ -1,0 +1,450 @@
+{
+  "folder": "instance_augmentation",
+  "repo": "kupynOrest/instance_augmentation",
+  "resolved_repo": "kupynOrest/instance_augmentation",
+  "status": "imported",
+  "upstream_commit": "8f7647688e8ce8d12841bfcb2ce977b4574e807d",
+  "ref": "main",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "194d3f95823aebc4737f572357ee2ee240fda58279bd2bec7a767afe25a5e0e9",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 71,
+  "code_file_count": 42,
+  "source_bytes": 2548197,
+  "example_file": "setup.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".flake8",
+      "sha": "66831b4139d3ffce21db4b5685535e3d3ec4662b",
+      "mode": "100644",
+      "bytes": 82
+    },
+    {
+      "path": ".gitignore",
+      "sha": "9ae2089d3a132ee87b2f1e55fea8201a57410505",
+      "mode": "100644",
+      "bytes": 3103
+    },
+    {
+      "path": ".pre-commit-config.yaml",
+      "sha": "a4dd157b432ea0175c0270ca3f5f51441e520107",
+      "mode": "100755",
+      "bytes": 316
+    },
+    {
+      "path": "LICENSE",
+      "sha": "a3e5d89d4f8f5c2ca6e3092af1443447550ff63d",
+      "mode": "100644",
+      "bytes": 1068
+    },
+    {
+      "path": "Makefile",
+      "sha": "2247b3f1f08403508cb59c7907e7bc37268ff6c9",
+      "mode": "100644",
+      "bytes": 1036
+    },
+    {
+      "path": "README.md",
+      "sha": "8d79d629dd558982754c8ffd455fe268bee2a596",
+      "mode": "100644",
+      "bytes": 5321
+    },
+    {
+      "path": "environment.yml",
+      "sha": "c88c5cc36317e7797f466e1b8df5237d1a2e21fe",
+      "mode": "100644",
+      "bytes": 115
+    },
+    {
+      "path": "examples/generate_duts.py",
+      "sha": "74df00343787cba72214ec1169451f210ab9ef12",
+      "mode": "100644",
+      "bytes": 819
+    },
+    {
+      "path": "examples/vizualize_images.py",
+      "sha": "4233213ea81e0ee249ef43fe7e124374201f2bea",
+      "mode": "100644",
+      "bytes": 1491
+    },
+    {
+      "path": "images/mp.jpeg",
+      "sha": "39d83b04d08687c84e9ffe69f4073fcb5a0f1636",
+      "mode": "100644",
+      "bytes": 61478
+    },
+    {
+      "path": "images/mp_1.png",
+      "sha": "83f7726d35083765b088e4eebb94a8b64190b62b",
+      "mode": "100644",
+      "bytes": 554080
+    },
+    {
+      "path": "images/mp_2.png",
+      "sha": "74b30c80a9742bab829c8fa4e398018f76a85313",
+      "mode": "100644",
+      "bytes": 558281
+    },
+    {
+      "path": "instance_augmentation/__init__.py",
+      "sha": "c3415fab1caf4bf17e29f72d37949a693c4780e7",
+      "mode": "100644",
+      "bytes": 53
+    },
+    {
+      "path": "instance_augmentation/augment.py",
+      "sha": "052cb1deb056ebe6cdd3e15e4e5774d43cad986b",
+      "mode": "100644",
+      "bytes": 8754
+    },
+    {
+      "path": "instance_augmentation/config/coco_dataset.yaml",
+      "sha": "8e4894a14bd394cb945b07c756c67bc2354200ff",
+      "mode": "100644",
+      "bytes": 751
+    },
+    {
+      "path": "instance_augmentation/config/coco_dataset_anonymize_cars.yaml",
+      "sha": "b4e9f6708d368db59b085bcddefc5d0f8b40b437",
+      "mode": "100644",
+      "bytes": 957
+    },
+    {
+      "path": "instance_augmentation/config/coco_dataset_anonymize_people.yaml",
+      "sha": "685bd4ba82b71d904188fd81ef58b1c787baa496",
+      "mode": "100644",
+      "bytes": 886
+    },
+    {
+      "path": "instance_augmentation/config/voc_dataset.yaml",
+      "sha": "1496792c25b51b3c20c2bbd186430251ca997956",
+      "mode": "100644",
+      "bytes": 810
+    },
+    {
+      "path": "instance_augmentation/db_wrapper.py",
+      "sha": "a4efc05177e34fcc9f144dbc0a0b829b448956ff",
+      "mode": "100644",
+      "bytes": 823
+    },
+    {
+      "path": "instance_augmentation/generate_dataset.py",
+      "sha": "93607e307049ec21d97a681dfde05211f1ca3d91",
+      "mode": "100644",
+      "bytes": 569
+    },
+    {
+      "path": "instance_augmentation/pipeline/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "instance_augmentation/pipeline/converters/__init__.py",
+      "sha": "8df55e03f6497790a1cd2b96d581243953962aa5",
+      "mode": "100644",
+      "bytes": 298
+    },
+    {
+      "path": "instance_augmentation/pipeline/converters/base_converter.py",
+      "sha": "366b5b769b73e2bf1f2c12d6cf523115816667e9",
+      "mode": "100644",
+      "bytes": 851
+    },
+    {
+      "path": "instance_augmentation/pipeline/converters/duts_converter.py",
+      "sha": "00414d127a2568e160b44003f519930d0afe8fcb",
+      "mode": "100644",
+      "bytes": 1389
+    },
+    {
+      "path": "instance_augmentation/pipeline/converters/image_saver.py",
+      "sha": "d3d43ed15e6afb8a782ecf04350a6166854abe85",
+      "mode": "100644",
+      "bytes": 1336
+    },
+    {
+      "path": "instance_augmentation/pipeline/converters/metadata_saver.py",
+      "sha": "e03e9e0d2c6cc8c627baf88042d1b924094a69a6",
+      "mode": "100644",
+      "bytes": 2042
+    },
+    {
+      "path": "instance_augmentation/pipeline/converters/yolo_converter.py",
+      "sha": "0b491eb72b893d073a77f55f99d02a43a2772d3e",
+      "mode": "100644",
+      "bytes": 2005
+    },
+    {
+      "path": "instance_augmentation/pipeline/dataset_generator.py",
+      "sha": "68272740471332755e1525adec211cb19d17fe3b",
+      "mode": "100644",
+      "bytes": 5686
+    },
+    {
+      "path": "instance_augmentation/pipeline/diffusion_pipeline.py",
+      "sha": "75f836a6be4dd07328920288de5ff0c7bfa0c04f",
+      "mode": "100644",
+      "bytes": 7944
+    },
+    {
+      "path": "instance_augmentation/pipeline/dino_config.py",
+      "sha": "9158d5f6260ec74bded95377d382387430d7cd70",
+      "mode": "100644",
+      "bytes": 1006
+    },
+    {
+      "path": "instance_augmentation/pipeline/entities.py",
+      "sha": "a0457aebd9daa5ad7f1bbf76cf2efd19cc13a0a2",
+      "mode": "100644",
+      "bytes": 1964
+    },
+    {
+      "path": "instance_augmentation/pipeline/generation_pipeline.py",
+      "sha": "8a9f74ff546551cadaab9a1a1b77eea07dc5b6d9",
+      "mode": "100644",
+      "bytes": 1208
+    },
+    {
+      "path": "instance_augmentation/pipeline/image_captioner.py",
+      "sha": "500def1214225a2a7e4269ed312b894eddef4338",
+      "mode": "100644",
+      "bytes": 909
+    },
+    {
+      "path": "instance_augmentation/pipeline/image_generator.py",
+      "sha": "94d689a6abd7454bd619dc9f1019238a89bddb9d",
+      "mode": "100644",
+      "bytes": 8535
+    },
+    {
+      "path": "instance_augmentation/pipeline/instance_segmentation.py",
+      "sha": "bfb7b09298b3f600b290bbdebfe35c96ad819822",
+      "mode": "100644",
+      "bytes": 3993
+    },
+    {
+      "path": "instance_augmentation/pipeline/pipeline_factory.py",
+      "sha": "efc1a14e47f1022ff4924d0d3753af88e7e8abf4",
+      "mode": "100644",
+      "bytes": 2948
+    },
+    {
+      "path": "instance_augmentation/pipeline/pipeline_sdxl_inpaint_t2i.py",
+      "sha": "aa4e21cb49715c43cc5d77e5df9dc3bfe9cc26ff",
+      "mode": "100644",
+      "bytes": 81865
+    },
+    {
+      "path": "instance_augmentation/pipeline/postprocessors/__init__.py",
+      "sha": "b61c91ea173b27f1243f0c3587d0362d2b6ba8f3",
+      "mode": "100644",
+      "bytes": 148
+    },
+    {
+      "path": "instance_augmentation/pipeline/postprocessors/base_postprocessor.py",
+      "sha": "cc511d30f63012ccb9e07443c5b83d86fad30084",
+      "mode": "100644",
+      "bytes": 404
+    },
+    {
+      "path": "instance_augmentation/pipeline/postprocessors/detector.py",
+      "sha": "656b2f76e066fa0deeb33043db57dbd467bb438e",
+      "mode": "100644",
+      "bytes": 6553
+    },
+    {
+      "path": "instance_augmentation/pipeline/preprocessors/__init__.py",
+      "sha": "ce7f157f21ad932a0f850d7f954a8f9ec2884721",
+      "mode": "100644",
+      "bytes": 171
+    },
+    {
+      "path": "instance_augmentation/pipeline/preprocessors/base_preprocessor.py",
+      "sha": "e9cf352f61d58bec33cc0e9786b572dbe4564044",
+      "mode": "100644",
+      "bytes": 335
+    },
+    {
+      "path": "instance_augmentation/pipeline/preprocessors/upscale_preprocessor.py",
+      "sha": "4c067428190b356ab846ef0c2f2e1a49f0ef4eb8",
+      "mode": "100644",
+      "bytes": 1526
+    },
+    {
+      "path": "instance_augmentation/pipeline/prompt_manager.py",
+      "sha": "4a3d06dad4109b784694a4ab2016aba7142d7fe3",
+      "mode": "100644",
+      "bytes": 1852
+    },
+    {
+      "path": "instance_augmentation/pipeline/readers/__init__.py",
+      "sha": "59ad22061283564893ca0daf6343160c3d1c2f54",
+      "mode": "100644",
+      "bytes": 277
+    },
+    {
+      "path": "instance_augmentation/pipeline/readers/base_reader.py",
+      "sha": "956e241b6de3a9ad3686f6f361a9f13405837d11",
+      "mode": "100644",
+      "bytes": 760
+    },
+    {
+      "path": "instance_augmentation/pipeline/readers/coco_dataset.py",
+      "sha": "423b1f6749d2166cd226e105cbd22b490768932a",
+      "mode": "100644",
+      "bytes": 5598
+    },
+    {
+      "path": "instance_augmentation/pipeline/readers/custom_dataset.py",
+      "sha": "98a324e02ab752de916e7bd09e4926bf2c0eeb76",
+      "mode": "100644",
+      "bytes": 697
+    },
+    {
+      "path": "instance_augmentation/pipeline/readers/duts_dataset.py",
+      "sha": "ba5e257319df1f4d1f510744b4558023d1ee7cea",
+      "mode": "100644",
+      "bytes": 3206
+    },
+    {
+      "path": "instance_augmentation/pipeline/safety_checker.py",
+      "sha": "18d1de43e4e1d1c5177786f8d8b02ab43ec2b74d",
+      "mode": "100644",
+      "bytes": 853
+    },
+    {
+      "path": "instance_augmentation/pipeline/utils.py",
+      "sha": "00b481e4afefc17961f639658bee63f31d898dc8",
+      "mode": "100644",
+      "bytes": 2680
+    },
+    {
+      "path": "instance_augmentation/pseudolabel_dataset.py",
+      "sha": "ca57bc9abfbf6027cdfc489a4a6a8a586be28ca7",
+      "mode": "100644",
+      "bytes": 5341
+    },
+    {
+      "path": "instance_augmentation/tests/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "instance_augmentation/tests/fixture/coco-4/data/000000000009.jpg",
+      "sha": "83d12e57f215028285cac44d9c088489fb51e8b6",
+      "mode": "100644",
+      "bytes": 224297
+    },
+    {
+      "path": "instance_augmentation/tests/fixture/coco-4/data/000000000025.jpg",
+      "sha": "c819e3a6fd5bfc6f6dcf8993e66a6f6dc052c01b",
+      "mode": "100644",
+      "bytes": 196370
+    },
+    {
+      "path": "instance_augmentation/tests/fixture/coco-4/data/000000000030.jpg",
+      "sha": "a1d30d33cdfb247a88b6fa5c4e34bd2198f97556",
+      "mode": "100644",
+      "bytes": 71463
+    },
+    {
+      "path": "instance_augmentation/tests/fixture/coco-4/data/000000000034.jpg",
+      "sha": "fb58c54bd7d6623432c2fa12e338bd6087411896",
+      "mode": "100644",
+      "bytes": 406018
+    },
+    {
+      "path": "instance_augmentation/tests/fixture/coco-4/labels.json",
+      "sha": "a95e991ab4f70ea56137d07cf73052e62c10f3c5",
+      "mode": "100644",
+      "bytes": 17386
+    },
+    {
+      "path": "instance_augmentation/tests/fixture/configs/coco_4.yaml",
+      "sha": "466eac775ab78fc535b2815b438eb6b27646df3c",
+      "mode": "100644",
+      "bytes": 909
+    },
+    {
+      "path": "instance_augmentation/tests/fixture/configs/mask.yaml",
+      "sha": "3f851dee3562e83a0c2868378610792f76da19e1",
+      "mode": "100644",
+      "bytes": 828
+    },
+    {
+      "path": "instance_augmentation/tests/fixture/dogs_test/1.jpg",
+      "sha": "6b1c71650a63cbc35f742c7e5a810658ed26c856",
+      "mode": "100644",
+      "bytes": 26348
+    },
+    {
+      "path": "instance_augmentation/tests/fixture/dogs_test/2.jpeg",
+      "sha": "d9070f2eccd387e0fa7b9936cf58f3609173745b",
+      "mode": "100644",
+      "bytes": 68852
+    },
+    {
+      "path": "instance_augmentation/tests/fixture/dogs_test/3.jpeg",
+      "sha": "8678ade36e2c3542979cdb71d745bbbf62cef2b2",
+      "mode": "100644",
+      "bytes": 89723
+    },
+    {
+      "path": "instance_augmentation/tests/fixture/pes_patron.jpg",
+      "sha": "c11a9832163726b8512089d194f5433ba0f1fb7d",
+      "mode": "100644",
+      "bytes": 82128
+    },
+    {
+      "path": "instance_augmentation/tests/fixture/pes_patron.png",
+      "sha": "2722ca1f21c14f145713a20242e292cf8c4b8fdd",
+      "mode": "100644",
+      "bytes": 2837
+    },
+    {
+      "path": "instance_augmentation/tests/reader.py",
+      "sha": "7030b1764bac9139221c0fa24f46f34e9a5dff4c",
+      "mode": "100644",
+      "bytes": 1007
+    },
+    {
+      "path": "instance_augmentation/tests/test_pipeline.py",
+      "sha": "40f93db43b9dde3566a827e71ab648d32ea07b52",
+      "mode": "100644",
+      "bytes": 2755
+    },
+    {
+      "path": "mypy.ini",
+      "sha": "37811d346abb4fc3cc5baef1e691dc761a336bc3",
+      "mode": "100644",
+      "bytes": 253
+    },
+    {
+      "path": "pyproject.toml",
+      "sha": "5431fe52c07cdab369c998d5d39736a369a72dae",
+      "mode": "100644",
+      "bytes": 51
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "9c1458490aa57653830beac94fb46c724ea3109c",
+      "mode": "100644",
+      "bytes": 380
+    },
+    {
+      "path": "setup.py",
+      "sha": "e068d2e4157cfcf23e8306ca15491c0d9aa69d45",
+      "mode": "100644",
+      "bytes": 1419
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
