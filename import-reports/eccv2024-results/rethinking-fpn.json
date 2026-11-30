@@ -1,0 +1,3324 @@
+{
+  "folder": "rethinking-fpn",
+  "repo": "AlanLi1997/rethinking-fpn",
+  "resolved_repo": "AlanLi1997/rethinking-fpn",
+  "status": "imported",
+  "upstream_commit": "a7c5ba02a54a4b39c620b56f85b4d89233515c37",
+  "ref": "main",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "1a30bccf0128159b487fe05808fb8039cd6ded575d6d8fddc42b8cb6eb54d0c6",
+  "scope_paths": [],
+  "license_label": "GPL-3.0",
+  "source_file_count": 550,
+  "code_file_count": 188,
+  "source_bytes": 10696807,
+  "example_file": "predict_sn2yolo.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "mode": "100644",
+      "bytes": 35149
+    },
+    {
+      "path": "README-zh-CN.md",
+      "sha": "9471849bc6fc0d30599e9e5deef434d2152b9e7e",
+      "mode": "100644",
+      "bytes": 4446
+    },
+    {
+      "path": "README.md",
+      "sha": "0ef3bc30aba6d1f8703de7e7d14c1256893a32e3",
+      "mode": "100644",
+      "bytes": 4030
+    },
+    {
+      "path": "datasets/coco128/LICENSE",
+      "sha": "9e419e042146a2ce2e354202d4f7d8e4a3d66f31",
+      "mode": "100644",
+      "bytes": 35126
+    },
+    {
+      "path": "datasets/coco128/README.txt",
+      "sha": "7ab912d6e884a5b602a48bcbead6c56046079c84",
+      "mode": "100644",
+      "bytes": 831
+    },
+    {
+      "path": "datasets/coco128/images/train2017/.DS_Store",
+      "sha": "5008ddfcf53c02e82d7eee2e57c38e5672ef89f6",
+      "mode": "100644",
+      "bytes": 6148
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000009.jpg",
+      "sha": "f7fa6ede3cbcf06a506f8ee80e48b60b4d56bc3c",
+      "mode": "100644",
+      "bytes": 62835
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000025.jpg",
+      "sha": "a7e7bd7642db253cf4a326bf9f9c23a0185a451f",
+      "mode": "100644",
+      "bytes": 89652
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000030.jpg",
+      "sha": "bed7440c268c9e3939a135958db1ea7496201941",
+      "mode": "100644",
+      "bytes": 30089
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000034.jpg",
+      "sha": "e14278bdcbebccefce0524b3b9448b3eaa8e6ad0",
+      "mode": "100644",
+      "bytes": 105097
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000036.jpg",
+      "sha": "19e653e6f7d55cc832aa3f1464401955b8baab00",
+      "mode": "100644",
+      "bytes": 66757
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000042.jpg",
+      "sha": "3e22f703103951a03cf9382176ea7c843e66d6eb",
+      "mode": "100644",
+      "bytes": 56556
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000049.jpg",
+      "sha": "7c1bb0b497aa3495b7f84b68882b343c01b6c7c7",
+      "mode": "100644",
+      "bytes": 40899
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000061.jpg",
+      "sha": "b6ca7f0ea4702985caef464a824ba7f62c43c845",
+      "mode": "100644",
+      "bytes": 135566
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000064.jpg",
+      "sha": "a1c06e32fdcce3cac3acc0d43ece16cb74f253fa",
+      "mode": "100644",
+      "bytes": 59706
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000071.jpg",
+      "sha": "316fbf7ceb68ad9f6aaf28b14f9f0de675f5b870",
+      "mode": "100644",
+      "bytes": 57039
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000072.jpg",
+      "sha": "607aa65a44fd4863e6bf67a380bf912883bd4a54",
+      "mode": "100644",
+      "bytes": 83098
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000073.jpg",
+      "sha": "3ea2e920cc6867b02f118a80a3d3fdf126d896d2",
+      "mode": "100644",
+      "bytes": 124117
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000074.jpg",
+      "sha": "965e410f2cdd6dfbcc988f088ca6d05b68e215d8",
+      "mode": "100644",
+      "bytes": 47165
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000077.jpg",
+      "sha": "52394e8c1690bad0b0007736c3d03c554be62960",
+      "mode": "100644",
+      "bytes": 50183
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000078.jpg",
+      "sha": "5b9b72bc5e59d79cbfd149cfa2fe09efda05b1ca",
+      "mode": "100644",
+      "bytes": 73636
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000081.jpg",
+      "sha": "90b5af5b7896c6d29d0e1629b2fa6c616cc0b88b",
+      "mode": "100644",
+      "bytes": 23700
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000086.jpg",
+      "sha": "077903dc5a6f9d57f7f46473841c4108aea07378",
+      "mode": "100644",
+      "bytes": 87717
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000089.jpg",
+      "sha": "5399540c46194308ceb4dbd227e4da35c582b69e",
+      "mode": "100644",
+      "bytes": 41759
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000092.jpg",
+      "sha": "1253d583647883d7362014a445f34db2b7872963",
+      "mode": "100644",
+      "bytes": 29143
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000094.jpg",
+      "sha": "b53aee2264fc7bcd479524a223a0a00f3ae8d492",
+      "mode": "100644",
+      "bytes": 66547
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000109.jpg",
+      "sha": "7ee7a800d97f526cc0515ed142e1fa19a83fa713",
+      "mode": "100644",
+      "bytes": 62103
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000110.jpg",
+      "sha": "4ec5586c905c65388916efb2e7199e679cf742d2",
+      "mode": "100644",
+      "bytes": 56509
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000113.jpg",
+      "sha": "27398d353d649afab92376e87c1495b98adca58d",
+      "mode": "100644",
+      "bytes": 55067
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000127.jpg",
+      "sha": "74e19efcce8d3de143d3aa13b96432de6e0dce5b",
+      "mode": "100644",
+      "bytes": 64488
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000133.jpg",
+      "sha": "38089e9d5732fd5599d7bd4d5a04af8b63c2ca59",
+      "mode": "100644",
+      "bytes": 40373
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000136.jpg",
+      "sha": "b992ef267164a035e732ba2db4f90ab492bf7777",
+      "mode": "100644",
+      "bytes": 31511
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000138.jpg",
+      "sha": "8c92994b52ac7cff574bdb8deab1ab4691f475c6",
+      "mode": "100644",
+      "bytes": 73743
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000142.jpg",
+      "sha": "1fe9a1af01bfe1c5d72135bd1ca9c8886dcd40d5",
+      "mode": "100644",
+      "bytes": 43512
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000143.jpg",
+      "sha": "a6e4f98f929156d5789da852874911dccc44ace3",
+      "mode": "100644",
+      "bytes": 30392
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000144.jpg",
+      "sha": "cbdae28eebbabe19ffedc5af4950b89f4f8e840e",
+      "mode": "100644",
+      "bytes": 117593
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000149.jpg",
+      "sha": "22c2a214910927271101ac1c5b4522816c3e82ba",
+      "mode": "100644",
+      "bytes": 29226
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000151.jpg",
+      "sha": "c67ced5866471906d254c026131d2dd4ec19e9b6",
+      "mode": "100644",
+      "bytes": 107259
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000154.jpg",
+      "sha": "0fa58667d300f467825bae95b37d802db05bf6a4",
+      "mode": "100644",
+      "bytes": 63228
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000164.jpg",
+      "sha": "cf7a20b55ee67ca266af24c9d6311e11f71eb205",
+      "mode": "100644",
+      "bytes": 40901
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000165.jpg",
+      "sha": "b78fd9a86d697ecd49783fa79afc2be891ef3f07",
+      "mode": "100644",
+      "bytes": 64301
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000192.jpg",
+      "sha": "e86e48051c0a4755cfd07567e82dd1e218b91ef7",
+      "mode": "100644",
+      "bytes": 62642
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000194.jpg",
+      "sha": "395efcf12d5031bb9c99a38f1d9e77c0a1905141",
+      "mode": "100644",
+      "bytes": 52676
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000196.jpg",
+      "sha": "5e4ef763920128710026db11e105aaae64691d6d",
+      "mode": "100644",
+      "bytes": 70172
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000201.jpg",
+      "sha": "1391acbdecce566524cc2a4864443628f1bcc717",
+      "mode": "100644",
+      "bytes": 52369
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000208.jpg",
+      "sha": "e22c0cbb479d246573a65965feff8b24e437af72",
+      "mode": "100644",
+      "bytes": 41630
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000241.jpg",
+      "sha": "e780e2c3ec13940fc8c2b3aef89e452b37a12578",
+      "mode": "100644",
+      "bytes": 48024
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000247.jpg",
+      "sha": "c265387ef4bea48d4a18619002de63840650833c",
+      "mode": "100644",
+      "bytes": 48428
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000250.jpg",
+      "sha": "69bf8bc19be81a4c3e02c9a654660b9a0aa61ef8",
+      "mode": "100644",
+      "bytes": 49998
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000257.jpg",
+      "sha": "e86559958e1b086071d3f065ebfcd7762262592e",
+      "mode": "100644",
+      "bytes": 60297
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000260.jpg",
+      "sha": "de3503289b4e0b3284a30d10fc533d0fb2ab6c34",
+      "mode": "100644",
+      "bytes": 26982
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000263.jpg",
+      "sha": "310d2bfeb3f4b399dbfe161347385b74a7fff8c8",
+      "mode": "100644",
+      "bytes": 55292
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000283.jpg",
+      "sha": "d82984b1630e0e684bc3679bc127bc8146d3a003",
+      "mode": "100644",
+      "bytes": 35093
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000294.jpg",
+      "sha": "f4cfdddcb25e36dfe4c7416a16a5bd48c742ff73",
+      "mode": "100644",
+      "bytes": 33028
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000307.jpg",
+      "sha": "01e433743485987d70a95f1f6e14ec8ff897d43f",
+      "mode": "100644",
+      "bytes": 96160
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000308.jpg",
+      "sha": "e28645696fd1d660fbccd633f3cabe9649ebda55",
+      "mode": "100644",
+      "bytes": 60331
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000309.jpg",
+      "sha": "07a1068c1c45f41b3b910d384aec92333f5e061b",
+      "mode": "100644",
+      "bytes": 114443
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000312.jpg",
+      "sha": "44a89ed688ae8a1b49ad123102ca00c07bc9d58c",
+      "mode": "100644",
+      "bytes": 91689
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000315.jpg",
+      "sha": "7fd0086c69037286b55dcf827f154a2c9294d8ce",
+      "mode": "100644",
+      "bytes": 54518
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000321.jpg",
+      "sha": "4d20a483cb6b5f7ee67a82d9d1535bc1f3ad78d6",
+      "mode": "100644",
+      "bytes": 45914
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000322.jpg",
+      "sha": "49933e1426a9026b29c1137400496056cb9fe65f",
+      "mode": "100644",
+      "bytes": 35865
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000326.jpg",
+      "sha": "502ba56e5e6aa272acfee7d0b1bf5a9d65dd23c2",
+      "mode": "100644",
+      "bytes": 22412
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000328.jpg",
+      "sha": "249c306eb82c6f2ed23b9fce1a7210e06f41109c",
+      "mode": "100644",
+      "bytes": 66986
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000332.jpg",
+      "sha": "66ea90390506fc97cee74053924b9a2a63cde476",
+      "mode": "100644",
+      "bytes": 48907
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000338.jpg",
+      "sha": "bfda1a630de3a6b45584eacfd48652fab9152f19",
+      "mode": "100644",
+      "bytes": 36236
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000349.jpg",
+      "sha": "3c0e6a061a94608e925696f5cbbf1881d09be5f6",
+      "mode": "100644",
+      "bytes": 33736
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000357.jpg",
+      "sha": "6e9837485bddf3a74e6bc7300ff52a601fc04906",
+      "mode": "100644",
+      "bytes": 26957
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000359.jpg",
+      "sha": "a14214ffaabba65a1b787b68106938bfb60b2e7a",
+      "mode": "100644",
+      "bytes": 18860
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000360.jpg",
+      "sha": "57c9c73c2c7a8c8fae391141f69c4e005a16fb83",
+      "mode": "100644",
+      "bytes": 35980
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000368.jpg",
+      "sha": "65770541fef4ebbea1453e19b137cd86842a9446",
+      "mode": "100644",
+      "bytes": 116152
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000370.jpg",
+      "sha": "c60cb661a4f2474da6f676462b19a8e4e5ebb565",
+      "mode": "100644",
+      "bytes": 36164
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000382.jpg",
+      "sha": "c0537977163e795766d04555a8fab3cec2233f66",
+      "mode": "100644",
+      "bytes": 33310
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000384.jpg",
+      "sha": "23393111007de7bb2639bad4f2fa0b57ee4fc1a3",
+      "mode": "100644",
+      "bytes": 27793
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000387.jpg",
+      "sha": "028707de7ef9340f8b143ab98280e32f3f15b49f",
+      "mode": "100644",
+      "bytes": 53134
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000389.jpg",
+      "sha": "a2b6b8535954fd834609831aa7924a36f2a13a95",
+      "mode": "100644",
+      "bytes": 51895
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000394.jpg",
+      "sha": "1846647aff261dc5fcac5d6316322bd5cf1f3d15",
+      "mode": "100644",
+      "bytes": 68453
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000395.jpg",
+      "sha": "8f7e4cd5f8508c6aef67afefe26f13e92f791fbb",
+      "mode": "100644",
+      "bytes": 55487
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000397.jpg",
+      "sha": "f21ce58c426749d4a0eadb4137eef6ff6b75f103",
+      "mode": "100644",
+      "bytes": 56346
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000400.jpg",
+      "sha": "98a56829080f3e115d96d672eafea245de20cd8b",
+      "mode": "100644",
+      "bytes": 63846
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000404.jpg",
+      "sha": "0d40bfedac98a914eced23eca9716496d93d5d91",
+      "mode": "100644",
+      "bytes": 41249
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000415.jpg",
+      "sha": "09098888a838f97283c769a6387e304705427f81",
+      "mode": "100644",
+      "bytes": 28284
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000419.jpg",
+      "sha": "e880032772fef7204ca5aa8e67735461997f5188",
+      "mode": "100644",
+      "bytes": 67866
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000428.jpg",
+      "sha": "6c9edb7e796cb9072c0b7c52e9e98f1845411c4e",
+      "mode": "100644",
+      "bytes": 22969
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000431.jpg",
+      "sha": "bae1976275f37b02a66bcd5b94374e593525934d",
+      "mode": "100644",
+      "bytes": 43550
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000436.jpg",
+      "sha": "3f8d12d320960c5cad39cea2f62dd54e585f2f22",
+      "mode": "100644",
+      "bytes": 32998
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000438.jpg",
+      "sha": "8b4bf618c59be542d790cc90e7f8f91e895a7c81",
+      "mode": "100644",
+      "bytes": 58374
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000443.jpg",
+      "sha": "4d46dbeaf9485c82936c854176df62797ba23039",
+      "mode": "100644",
+      "bytes": 37330
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000446.jpg",
+      "sha": "8341bc3bcaab8aab258a607394a458fab2cb6490",
+      "mode": "100644",
+      "bytes": 36624
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000450.jpg",
+      "sha": "1a0cdfb344c4997bfd6fa2c155c427f6e319c5ba",
+      "mode": "100644",
+      "bytes": 49942
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000459.jpg",
+      "sha": "42265f50bd5034c15ca9e6a24f5c88a7e730ebb8",
+      "mode": "100644",
+      "bytes": 36307
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000471.jpg",
+      "sha": "d585589f8d18c048b4014a4e43baf4706ae7459f",
+      "mode": "100644",
+      "bytes": 33837
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000472.jpg",
+      "sha": "2caccb214057c8e42dd620a3830dc20dbcdbb961",
+      "mode": "100644",
+      "bytes": 9286
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000474.jpg",
+      "sha": "2473699df18dcdda73bc0d0d0bd419becd846c56",
+      "mode": "100644",
+      "bytes": 37728
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000486.jpg",
+      "sha": "4ea23b0b74e447ee9480918747494944c9dc9017",
+      "mode": "100644",
+      "bytes": 57241
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000488.jpg",
+      "sha": "76effa7d6eaa802b90ecdd560fd333e31c711248",
+      "mode": "100644",
+      "bytes": 48780
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000490.jpg",
+      "sha": "a715f5681b4bbf45a1e29ead4d72eeb2f33d71c0",
+      "mode": "100644",
+      "bytes": 26278
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000491.jpg",
+      "sha": "5a9837634d9d107b1a4355a868e79cb8d350bae5",
+      "mode": "100644",
+      "bytes": 27309
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000502.jpg",
+      "sha": "070a023f41150a385c62448657cdc86c2e6c9cec",
+      "mode": "100644",
+      "bytes": 82455
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000508.jpg",
+      "sha": "ee12d719b5e2b0de06144548f272c67af9d71430",
+      "mode": "100644",
+      "bytes": 36527
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000510.jpg",
+      "sha": "8b55a687da9fa4c91fc7e54f8e1844656946ccfe",
+      "mode": "100644",
+      "bytes": 76888
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000514.jpg",
+      "sha": "ab52afefd9250519f8a3e8a9c3c45637ffb01531",
+      "mode": "100644",
+      "bytes": 30781
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000520.jpg",
+      "sha": "477928f7320ff7943900f3483ea44a313e22dcbf",
+      "mode": "100644",
+      "bytes": 50302
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000529.jpg",
+      "sha": "7c53c72582104a1ca547e86e8c3a125b8c38a87b",
+      "mode": "100644",
+      "bytes": 61674
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000531.jpg",
+      "sha": "9cfb203d96da192943406c1349f36c103c27f47b",
+      "mode": "100644",
+      "bytes": 33369
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000532.jpg",
+      "sha": "394f48f963011a883a65b8c97df2c00b244a59c2",
+      "mode": "100644",
+      "bytes": 68045
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000536.jpg",
+      "sha": "2b635e0819a9a25f7a6d522164ad69bfc91456b1",
+      "mode": "100644",
+      "bytes": 19624
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000540.jpg",
+      "sha": "f47ec734a89e637c05e68d468fbd3c2e18af2e2a",
+      "mode": "100644",
+      "bytes": 73559
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000542.jpg",
+      "sha": "b1d0148d799f748ea61487d1eeae561ce1e56c7d",
+      "mode": "100644",
+      "bytes": 50365
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000544.jpg",
+      "sha": "098ff97eb2e792dd83577d0dbc238b0c0925a828",
+      "mode": "100644",
+      "bytes": 92299
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000560.jpg",
+      "sha": "f3554b81c2001cadc7c199ec4cb94ef392f15a3f",
+      "mode": "100644",
+      "bytes": 42878
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000562.jpg",
+      "sha": "6a04e0cb3465553abb33e7ba0611e5f96039dbb3",
+      "mode": "100644",
+      "bytes": 14565
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000564.jpg",
+      "sha": "b637c9b991f99949dbc3fa7e5b9bf0bf7f7307e5",
+      "mode": "100644",
+      "bytes": 46726
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000569.jpg",
+      "sha": "477b234f7585dd8057095588631d233b02f1bd59",
+      "mode": "100644",
+      "bytes": 55042
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000572.jpg",
+      "sha": "499341c20e3650d88be46eb55f2f15291784cd58",
+      "mode": "100644",
+      "bytes": 34991
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000575.jpg",
+      "sha": "5af33ee13544bde2f24da60d661d20f43785d668",
+      "mode": "100644",
+      "bytes": 163333
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000581.jpg",
+      "sha": "4e6f31ac58fd34850715299556ac76f8b1cc8f03",
+      "mode": "100644",
+      "bytes": 45065
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000584.jpg",
+      "sha": "807efe3fe0cdc08d79fa809e76bbda6a5818105e",
+      "mode": "100644",
+      "bytes": 48307
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000589.jpg",
+      "sha": "f4ef425c80eb0a5fc3f10fb12ac88bd0e0b4dfe7",
+      "mode": "100644",
+      "bytes": 36369
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000590.jpg",
+      "sha": "b060cc7d31f8e0c8c0deeb801f1b52836fa0336a",
+      "mode": "100644",
+      "bytes": 41324
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000595.jpg",
+      "sha": "bf0d4a569abf322913a88457788dbd0a38cf0856",
+      "mode": "100644",
+      "bytes": 91739
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000597.jpg",
+      "sha": "e69f1933f75129485faa5b18a7f4f76460ff1537",
+      "mode": "100644",
+      "bytes": 31374
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000599.jpg",
+      "sha": "296f0800b48bdd3576fbbea9f7de57a0de998328",
+      "mode": "100644",
+      "bytes": 57584
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000605.jpg",
+      "sha": "9475f78d817a4c775754d081dbfde634b23a4394",
+      "mode": "100644",
+      "bytes": 85596
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000612.jpg",
+      "sha": "565a71e6e52090b4b6a9d173127427e11a1f3cb2",
+      "mode": "100644",
+      "bytes": 78481
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000620.jpg",
+      "sha": "def70dfb4b3f7589fd53306e413b5f54216f71c1",
+      "mode": "100644",
+      "bytes": 51808
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000623.jpg",
+      "sha": "55b19db9c4d1c868846308da62817dc0e344bece",
+      "mode": "100644",
+      "bytes": 30476
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000625.jpg",
+      "sha": "2c9c351c5f6f404e420512742557f81e6e602d99",
+      "mode": "100644",
+      "bytes": 75952
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000626.jpg",
+      "sha": "a132b78860325544854d79d6b38b475650dd90b1",
+      "mode": "100644",
+      "bytes": 38403
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000629.jpg",
+      "sha": "e0f6ffbc2c2f8f5030090bfb0aad4559f679816c",
+      "mode": "100644",
+      "bytes": 77526
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000634.jpg",
+      "sha": "83ee21ba82109faeb090e737c6554eff2a47d85b",
+      "mode": "100644",
+      "bytes": 36504
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000636.jpg",
+      "sha": "85252cd76caebb2b383183ed94d322dbbf6381a9",
+      "mode": "100644",
+      "bytes": 46706
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000641.jpg",
+      "sha": "3c842b86ce456ab0c6ce315791e20bc24c517005",
+      "mode": "100644",
+      "bytes": 63438
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000643.jpg",
+      "sha": "fa5c81f180624511f83b48be7eb18ed6ede5090e",
+      "mode": "100644",
+      "bytes": 31400
+    },
+    {
+      "path": "datasets/coco128/images/train2017/000000000650.jpg",
+      "sha": "8f56d29cf3be6e39cee41ae1cbd4246f9aca30ab",
+      "mode": "100644",
+      "bytes": 33865
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000009.txt",
+      "sha": "18e38e4a0782f19d3ed09993339e67af7b9d177e",
+      "mode": "100644",
+      "bytes": 308
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000025.txt",
+      "sha": "ef1c2a7001f08d6d0d1560a0688f17d86fee5836",
+      "mode": "100644",
+      "bytes": 78
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000030.txt",
+      "sha": "9bc202ade75a4a4ae69d2eec69e8ae91cb69e5b9",
+      "mode": "100644",
+      "bytes": 72
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000034.txt",
+      "sha": "6e29cf7a7367af666d2cff261df3d2cb916d978a",
+      "mode": "100644",
+      "bytes": 39
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000036.txt",
+      "sha": "b113930d997310ba9c20e16a325c839da011e002",
+      "mode": "100644",
+      "bytes": 77
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000042.txt",
+      "sha": "84299af040b4f9abe636036378662ebdc7a8ed7d",
+      "mode": "100644",
+      "bytes": 35
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000049.txt",
+      "sha": "d01ebd818ed126c06950d28852d2b67163611883",
+      "mode": "100644",
+      "bytes": 324
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000061.txt",
+      "sha": "7cc799424db6c45491136e3fb0de98cb8fc9b4c3",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000064.txt",
+      "sha": "4cb1fc398c436661d6a9be42fae8d90ff625a224",
+      "mode": "100644",
+      "bytes": 154
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000071.txt",
+      "sha": "ada8f444a62c406c4cd1864c9119c715c10dd15d",
+      "mode": "100644",
+      "bytes": 604
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000072.txt",
+      "sha": "12f44f4e5e12501fd6521f989083fb7e4388b4ad",
+      "mode": "100644",
+      "bytes": 78
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000073.txt",
+      "sha": "7fa12c465dcd9af8b432f7c474867295803af376",
+      "mode": "100644",
+      "bytes": 76
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000074.txt",
+      "sha": "9454ccdda929e73cedcb425e7ca35255d5f6abfd",
+      "mode": "100644",
+      "bytes": 303
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000077.txt",
+      "sha": "73d9df2920dd9d59425213b167e3a6f4792b65a0",
+      "mode": "100644",
+      "bytes": 283
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000078.txt",
+      "sha": "7c8683c7c98a3d8c838cc4a5cd65902e7d6b81d8",
+      "mode": "100644",
+      "bytes": 39
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000081.txt",
+      "sha": "30538fff8aa34582a9fd70e6ce5e2166b4b8bb6f",
+      "mode": "100644",
+      "bytes": 38
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000086.txt",
+      "sha": "e1b1fb8b922a16b185838346ecf91f0b6a062cfe",
+      "mode": "100644",
+      "bytes": 111
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000089.txt",
+      "sha": "b1c4ae1928616ead9f99e44d54558cefd8921b60",
+      "mode": "100644",
+      "bytes": 386
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000092.txt",
+      "sha": "656884a8609afccb3a2d53c87d158b56518cc0ac",
+      "mode": "100644",
+      "bytes": 78
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000094.txt",
+      "sha": "d7a8d5cd746cba082107313f5e10c871f4742481",
+      "mode": "100644",
+      "bytes": 75
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000109.txt",
+      "sha": "87954921fcffa4bbebf4bbbbc3dabd8ccb3f2ab6",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000110.txt",
+      "sha": "d8ba5962d26eae1adf67b8e7808f7c490968873f",
+      "mode": "100644",
+      "bytes": 914
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000113.txt",
+      "sha": "d798e2c2d950b2b8e8930c99afc205e7e88a4141",
+      "mode": "100644",
+      "bytes": 692
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000127.txt",
+      "sha": "5ffc5cfb1bd173fee183158eee66485171c2fa9e",
+      "mode": "100644",
+      "bytes": 658
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000133.txt",
+      "sha": "63314ea191a9e47ef7f093af7fd2f4223f6be15f",
+      "mode": "100644",
+      "bytes": 77
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000136.txt",
+      "sha": "e20d76976cf001b142d0f6acdfe5c03fd769bb3e",
+      "mode": "100644",
+      "bytes": 145
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000138.txt",
+      "sha": "9af37be0903d9d4a410d6871ff1a75685ae3d0a6",
+      "mode": "100644",
+      "bytes": 267
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000142.txt",
+      "sha": "cb593dac83cb6b4bc3e33be586c1d06eda67ead6",
+      "mode": "100644",
+      "bytes": 140
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000143.txt",
+      "sha": "ff152909a28ad7b63c2d7f74226ad8e108322886",
+      "mode": "100644",
+      "bytes": 287
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000144.txt",
+      "sha": "09bcb22cee284c525b5d18c0a5f10a9373686170",
+      "mode": "100644",
+      "bytes": 116
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000149.txt",
+      "sha": "50e64bf3585b94e7460124f380cb57c78f3aa19d",
+      "mode": "100644",
+      "bytes": 833
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000151.txt",
+      "sha": "c25ebdcff549ba6a7ceae23745229de41811dfcc",
+      "mode": "100644",
+      "bytes": 114
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000154.txt",
+      "sha": "c54ae95a7d01d8f2cfeeb68b4b45cc2709b48844",
+      "mode": "100644",
+      "bytes": 117
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000164.txt",
+      "sha": "da9d7240a0daf1085f1840b9a99a2367e1e805db",
+      "mode": "100644",
+      "bytes": 1527
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000165.txt",
+      "sha": "02971344e46788d4cd0525b2da23c20cadaacb3f",
+      "mode": "100644",
+      "bytes": 154
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000192.txt",
+      "sha": "de72dec65a23e3f9ff00ebd98a5434068bd441df",
+      "mode": "100644",
+      "bytes": 186
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000194.txt",
+      "sha": "bfa102276cebb78808b7d20d58a880ae484e8f7f",
+      "mode": "100644",
+      "bytes": 78
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000196.txt",
+      "sha": "826d3c527d10ff5d8ad567e3407f61de13207637",
+      "mode": "100644",
+      "bytes": 1599
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000201.txt",
+      "sha": "c1f46bd939ee73eb69c8b805613558175a299004",
+      "mode": "100644",
+      "bytes": 306
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000208.txt",
+      "sha": "e3988c5a8817fe5f6cf0599e3b82ab17576d25a5",
+      "mode": "100644",
+      "bytes": 153
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000241.txt",
+      "sha": "dc7d4e926ef04f9dd815078324cdd0eb7ad3009e",
+      "mode": "100644",
+      "bytes": 537
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000247.txt",
+      "sha": "86ee52d1b70865afc4950653b1c5b4890cf9885d",
+      "mode": "100644",
+      "bytes": 302
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000250.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000257.txt",
+      "sha": "677cef76d9c768993a32dec794f33f05959bc81b",
+      "mode": "100644",
+      "bytes": 1238
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000260.txt",
+      "sha": "e7db06500cd4480dc2d134f2541bf374a92b3656",
+      "mode": "100644",
+      "bytes": 246
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000263.txt",
+      "sha": "2e497797ea3e242cbd46a1f944ecf1e1603279d8",
+      "mode": "100644",
+      "bytes": 78
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000283.txt",
+      "sha": "8dafe2bba627ee33c098d10502c5219f448af537",
+      "mode": "100644",
+      "bytes": 195
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000294.txt",
+      "sha": "1fd53baa91b3ced7d801679fa1435c435554c924",
+      "mode": "100644",
+      "bytes": 772
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000307.txt",
+      "sha": "d24eb9ab3fb9527aafe825de570317957e02c70c",
+      "mode": "100644",
+      "bytes": 114
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000308.txt",
+      "sha": "6c47535ba6a8455927c734df6d197d24c1aa0b87",
+      "mode": "100644",
+      "bytes": 497
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000309.txt",
+      "sha": "58d55d221cc3550582a1367b25f83f0b66b69714",
+      "mode": "100644",
+      "bytes": 154
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000312.txt",
+      "sha": "618424b77c20d34c064c10e28683db0137f0b0fa",
+      "mode": "100644",
+      "bytes": 231
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000315.txt",
+      "sha": "936669455969fafcaad163dba0458a5b2b809ce0",
+      "mode": "100644",
+      "bytes": 1458
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000321.txt",
+      "sha": "c1ecab525a8127461e43811f50a466de3161e345",
+      "mode": "100644",
+      "bytes": 114
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000322.txt",
+      "sha": "2ed991bb3827c0c34103e89a5f135e1792b0fc62",
+      "mode": "100644",
+      "bytes": 77
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000326.txt",
+      "sha": "f4875ab9cde1650eff5c9ce90a6c5b4a6cd3922d",
+      "mode": "100644",
+      "bytes": 77
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000328.txt",
+      "sha": "1a54f96cb81d1f6e5cc8f3441549fedd10039abe",
+      "mode": "100644",
+      "bytes": 424
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000332.txt",
+      "sha": "fbc5aaf5a6da1d12e7a0f1a47afc930bbd313030",
+      "mode": "100644",
+      "bytes": 270
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000338.txt",
+      "sha": "2a3493cb28b6953d7a8bfebdd7c873ff0204b3b4",
+      "mode": "100644",
+      "bytes": 226
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000349.txt",
+      "sha": "876a2d162db7e476e94b2130e481bbef11146d55",
+      "mode": "100644",
+      "bytes": 151
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000357.txt",
+      "sha": "55ee3d55a42a2e74ce06efda2761d44f8c40403e",
+      "mode": "100644",
+      "bytes": 634
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000359.txt",
+      "sha": "5b3be12fad1193248fce5f30b903bb3f33ae3dc1",
+      "mode": "100644",
+      "bytes": 140
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000360.txt",
+      "sha": "9f1bde6f3920a51b00c00236cbfa49ff8ee81904",
+      "mode": "100644",
+      "bytes": 105
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000368.txt",
+      "sha": "46543b87f501fd79cf5255be804afbbc9f712fc8",
+      "mode": "100644",
+      "bytes": 486
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000370.txt",
+      "sha": "6cebecd4f2097bddeef93c1c13a67c1b9d9d818b",
+      "mode": "100644",
+      "bytes": 77
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000382.txt",
+      "sha": "1028fa158940a59f869a593c06ed647f137c83b3",
+      "mode": "100644",
+      "bytes": 115
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000384.txt",
+      "sha": "d65c1a40a245774b5676f6b6cf09b8f15ea12d36",
+      "mode": "100644",
+      "bytes": 426
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000387.txt",
+      "sha": "abfe51fadb0878ff27967476198759940385a878",
+      "mode": "100644",
+      "bytes": 116
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000389.txt",
+      "sha": "4f4efc6d1bd2ac446154ba07e8c2269a47eaa6f5",
+      "mode": "100644",
+      "bytes": 526
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000394.txt",
+      "sha": "50299b199625e88681658dba8be794b36289502d",
+      "mode": "100644",
+      "bytes": 78
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000395.txt",
+      "sha": "ba54887a68520b854d267d121b5e88d7b206e051",
+      "mode": "100644",
+      "bytes": 490
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000397.txt",
+      "sha": "66a6f835f2758ffa668abc5fbef26bc266018d41",
+      "mode": "100644",
+      "bytes": 271
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000400.txt",
+      "sha": "1ca7882f9f704a0779588bb8cd86a995886c6c17",
+      "mode": "100644",
+      "bytes": 77
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000404.txt",
+      "sha": "2a64a5baa162575f8a1e165e07aa7bd6bae86dbd",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000415.txt",
+      "sha": "bfc9c94457bcd04c2ead32116c540924e4c33ff7",
+      "mode": "100644",
+      "bytes": 77
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000419.txt",
+      "sha": "e79ecdf8bde212157cf3943dca476cb93a3cb875",
+      "mode": "100644",
+      "bytes": 267
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000428.txt",
+      "sha": "06e4f5de859c2e82dc087b14ea54c2f181cffbfb",
+      "mode": "100644",
+      "bytes": 116
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000431.txt",
+      "sha": "674dbb6d07771d01e4854c3b25a3e18bc234a5bd",
+      "mode": "100644",
+      "bytes": 116
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000436.txt",
+      "sha": "2e0ce656d9f40260954cd312211dbfcb502a5a01",
+      "mode": "100644",
+      "bytes": 77
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000438.txt",
+      "sha": "fdbde7749bb10c583fd5182076f95023a3a58619",
+      "mode": "100644",
+      "bytes": 497
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000443.txt",
+      "sha": "92109a543feda982667f99ef7f2e6f621e30bad1",
+      "mode": "100644",
+      "bytes": 231
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000446.txt",
+      "sha": "23b3b028544f16b6856d2652d2582382b93fc202",
+      "mode": "100644",
+      "bytes": 501
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000450.txt",
+      "sha": "5a56dbf60c29f4e7d1f1a5823287cd1b9e9e0724",
+      "mode": "100644",
+      "bytes": 142
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000459.txt",
+      "sha": "19d38bf518d54078a3fb7cb3c235e2529913dc5d",
+      "mode": "100644",
+      "bytes": 77
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000471.txt",
+      "sha": "395af7e5d5069cf8622c6bf2ad23a89c1cedd96c",
+      "mode": "100644",
+      "bytes": 75
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000472.txt",
+      "sha": "977e68c7e59e0d98046748a3063a89318436ce90",
+      "mode": "100644",
+      "bytes": 38
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000474.txt",
+      "sha": "c14a4fb2b5bf18e5cb229052a64b896992e31898",
+      "mode": "100644",
+      "bytes": 73
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000486.txt",
+      "sha": "1fcf875587f09e72c7bde403ab57c32d0591dea7",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000488.txt",
+      "sha": "b8a25d13ca52a60264cf83e6bd530b7cef360bac",
+      "mode": "100644",
+      "bytes": 374
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000490.txt",
+      "sha": "fb2997acaadac01e5a5948fe5a015175d65e7f87",
+      "mode": "100644",
+      "bytes": 69
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000491.txt",
+      "sha": "a27cc15198f75989e3708d288eab1db694aca87a",
+      "mode": "100644",
+      "bytes": 147
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000502.txt",
+      "sha": "bbdc86fff62178fb49e310d407a50ba2295accc0",
+      "mode": "100644",
+      "bytes": 39
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000508.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000510.txt",
+      "sha": "1a85629226b2b8b187b18d3dcb6fb7b103086398",
+      "mode": "100644",
+      "bytes": 112
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000514.txt",
+      "sha": "ad194da292bc90ac72aa907a8fc096f63dbbddfd",
+      "mode": "100644",
+      "bytes": 39
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000520.txt",
+      "sha": "7192440773d541b13950f970d19bb05bca74ed87",
+      "mode": "100644",
+      "bytes": 421
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000529.txt",
+      "sha": "f2b5ac818345420578ec957ae9f5f6c422f0baf9",
+      "mode": "100644",
+      "bytes": 112
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000531.txt",
+      "sha": "923c4b85755632482c5e91df589ac4858abf9db5",
+      "mode": "100644",
+      "bytes": 569
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000532.txt",
+      "sha": "2554f5d86687caf6f9ecf4853249bfc092b93059",
+      "mode": "100644",
+      "bytes": 305
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000536.txt",
+      "sha": "0d74e07f67722ca851479bc243783a751e6cdd71",
+      "mode": "100644",
+      "bytes": 425
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000540.txt",
+      "sha": "b449ce2c0fdd49eb40aead485ce579f3dca66734",
+      "mode": "100644",
+      "bytes": 744
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000542.txt",
+      "sha": "dd618335d01c7a38f0e92dfcca10c9ff0e36fa1a",
+      "mode": "100644",
+      "bytes": 637
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000544.txt",
+      "sha": "5e496bf26362709c230c13a29e0749f9fcc2a566",
+      "mode": "100644",
+      "bytes": 601
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000560.txt",
+      "sha": "96b0489bd7beaf90b9050c170d50edf8dc766b28",
+      "mode": "100644",
+      "bytes": 194
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000562.txt",
+      "sha": "dff3118eb86032576a756ec6fd2f62f90d756461",
+      "mode": "100644",
+      "bytes": 155
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000564.txt",
+      "sha": "db606676ce3dbe6e370aa8b442e7bfa5952f3724",
+      "mode": "100644",
+      "bytes": 616
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000569.txt",
+      "sha": "24e58cf7b7ff122b1a9f88ec5aeeb0b565245727",
+      "mode": "100644",
+      "bytes": 194
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000572.txt",
+      "sha": "ef2c6cdea57c4e67e48c53bb043ecca9e771702f",
+      "mode": "100644",
+      "bytes": 114
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000575.txt",
+      "sha": "ccf6735df793ef3db3fb0506dede4f98790ad89a",
+      "mode": "100644",
+      "bytes": 39
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000581.txt",
+      "sha": "087be01a63ebff6de64b416b06947ae6edaa22d2",
+      "mode": "100644",
+      "bytes": 36
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000584.txt",
+      "sha": "f63964030891658734816cd3b16c1e9a3773cc70",
+      "mode": "100644",
+      "bytes": 524
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000589.txt",
+      "sha": "ca4cb234d01872162851e7a5e40cc022ab9c661b",
+      "mode": "100644",
+      "bytes": 73
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000590.txt",
+      "sha": "168b8f94d18f83a5764c1c13c9bf32023fdc50c7",
+      "mode": "100644",
+      "bytes": 73
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000595.txt",
+      "sha": "01819f262ca5c3d829e4d4170fd01ca75f8d9a5c",
+      "mode": "100644",
+      "bytes": 39
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000597.txt",
+      "sha": "32017e4c0bd4d500ef8fec8c830ebcd773e2e934",
+      "mode": "100644",
+      "bytes": 268
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000599.txt",
+      "sha": "ff2f3f630a329211d91f3310d9faf166612e20f7",
+      "mode": "100644",
+      "bytes": 192
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000605.txt",
+      "sha": "2c1709b7d2a25ff353e4585386d2d4d6dfe0257a",
+      "mode": "100644",
+      "bytes": 142
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000612.txt",
+      "sha": "b331994d05972bf77d5e75081258c4618f1d19e8",
+      "mode": "100644",
+      "bytes": 417
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000620.txt",
+      "sha": "754e5b625ba3ce0b09d3772f7956ec895a3e98e8",
+      "mode": "100644",
+      "bytes": 78
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000623.txt",
+      "sha": "7edc8ee4fa864f41581e5989dcffb154cfa94d8e",
+      "mode": "100644",
+      "bytes": 141
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000625.txt",
+      "sha": "b36bda6ccc7c7b66b6b91f9baced381af582a669",
+      "mode": "100644",
+      "bytes": 148
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000626.txt",
+      "sha": "a2a458d0eed1e6439e17a388fb68946cf4d1d2bb",
+      "mode": "100644",
+      "bytes": 78
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000629.txt",
+      "sha": "6807f1fa4017c76b207cbf15ac6d3dc42a3ab931",
+      "mode": "100644",
+      "bytes": 38
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000634.txt",
+      "sha": "f774da38180c973b9c59b8c2e472c49f96599b90",
+      "mode": "100644",
+      "bytes": 225
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000636.txt",
+      "sha": "099101be8353d8fea5bb7256e2fdd9683db00638",
+      "mode": "100644",
+      "bytes": 39
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000641.txt",
+      "sha": "a71b1b1033a4e27c73312144e0921007e6587070",
+      "mode": "100644",
+      "bytes": 454
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000643.txt",
+      "sha": "7ed5931918ab3349f1d9b2c26a7a56d41fdb57dc",
+      "mode": "100644",
+      "bytes": 717
+    },
+    {
+      "path": "datasets/coco128/labels/train2017/000000000650.txt",
+      "sha": "ff36a9be9ed0137600c27572e2dc3e3a9d51812a",
+      "mode": "100644",
+      "bytes": 77
+    },
+    {
+      "path": "figs/all-archi.pdf",
+      "sha": "b8769c0c4bab05266eee33a7b96fa641e768815b",
+      "mode": "100644",
+      "bytes": 117144
+    },
+    {
+      "path": "figs/esd.pdf",
+      "sha": "e5f00cd68df09d0b2bcf8505bda69dc291c05614",
+      "mode": "100644",
+      "bytes": 43172
+    },
+    {
+      "path": "figs/gsconve.pdf",
+      "sha": "bc9cade720c4cc808cbb85c4af0a1c6edfb2a806",
+      "mode": "100644",
+      "bytes": 52304
+    },
+    {
+      "path": "figs/sni.pdf",
+      "sha": "5526ca1798e196bf590ba54001e11e509abf4a11",
+      "mode": "100644",
+      "bytes": 182084
+    },
+    {
+      "path": "figs/sni.png",
+      "sha": "ef30546014c48223b1fe2f8171aa631e7ef275bb",
+      "mode": "100644",
+      "bytes": 296026
+    },
+    {
+      "path": "figs/sniex.jpg",
+      "sha": "a44f6175998fa01e487f3b596e0b30d3012c47d1",
+      "mode": "100644",
+      "bytes": 192765
+    },
+    {
+      "path": "figs/sniex.pdf",
+      "sha": "667d332a9e2baae4153953004c4c9c4a0be056be",
+      "mode": "100644",
+      "bytes": 55554
+    },
+    {
+      "path": "predict_sn2yolo.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "fbf5aaacfa1c0b665ef67a853d5c18f941b5cd8d",
+      "mode": "100644",
+      "bytes": 1143
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/.gitignore",
+      "sha": "27170de02a62c85ea8db2e29fd3b3ac6410c3de5",
+      "mode": "100644",
+      "bytes": 15
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/LICENSE",
+      "sha": "a3af31a852e4ac4e597e19d9dd4ff1f0abdf746a",
+      "mode": "100644",
+      "bytes": 1069
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/README.md",
+      "sha": "df09df7eee1f65d481435069826eaee478d04e17",
+      "mode": "100644",
+      "bytes": 1362
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/_init_paths.py",
+      "sha": "bdc926d2875cbbca36d6490686d5e2011a65d096",
+      "mode": "100644",
+      "bytes": 312
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/cfgs/res101.yml",
+      "sha": "bb041e166bf0b0ccb8e46ce4452e41d1959a0ad7",
+      "mode": "100644",
+      "bytes": 363
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/cfgs/res101_ls.yml",
+      "sha": "f0e581756787aa9472f20326ea964c57ead4ed9e",
+      "mode": "100644",
+      "bytes": 439
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/cfgs/res50.yml",
+      "sha": "66b40ad3587e4fac98d23bda7317e382e7d96266",
+      "mode": "100644",
+      "bytes": 347
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/cfgs/vgg16.yml",
+      "sha": "bf6df83285620771c964ebdbf61771ffab375dca",
+      "mode": "100644",
+      "bytes": 287
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/demo.py",
+      "sha": "6113857367bd6cdbd6657f424ae84b9f11f879e0",
+      "mode": "100644",
+      "bytes": 9566
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/datasets/VOCdevkit-matlab-wrapper/get_voc_opts.m",
+      "sha": "629597a1f1d1f978f0065f7b57b4c9eae1957f87",
+      "mode": "100644",
+      "bytes": 231
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/datasets/VOCdevkit-matlab-wrapper/voc_eval.m",
+      "sha": "1911a0e39b91ba8e2a2c1157b8c93e5e65829141",
+      "mode": "100644",
+      "bytes": 1332
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/datasets/VOCdevkit-matlab-wrapper/xVOCap.m",
+      "sha": "7e8024fd1400adcddbcffc988bbc99e2399b7781",
+      "mode": "100644",
+      "bytes": 248
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/datasets/__init__.py",
+      "sha": "7ba6a65c52798566f77fff479f6e62fd89ca35ce",
+      "mode": "100644",
+      "bytes": 248
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/datasets/coco.py",
+      "sha": "97df5976d85ba3537a0975a12a6b28e2e0d1c0cd",
+      "mode": "100644",
+      "bytes": 12051
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/datasets/ds_utils.py",
+      "sha": "fd5ca4bb9d87157c6e0b9061e1b7d4391ffd5c91",
+      "mode": "100644",
+      "bytes": 1402
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/datasets/factory.py",
+      "sha": "0efe9609b4fcd4313d39f74c185b4f43f08bac78",
+      "mode": "100644",
+      "bytes": 2670
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/datasets/imagenet.py",
+      "sha": "c82cb6b8a6291abf2dd8fae5430b7c24b28e30e9",
+      "mode": "100644",
+      "bytes": 8293
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/datasets/imdb.py",
+      "sha": "366940380e55fb05192b8d51482149843b2fcb04",
+      "mode": "100644",
+      "bytes": 9109
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/datasets/pascal_voc.py",
+      "sha": "097a34265acdc8114712fc9f93fff85027071638",
+      "mode": "100644",
+      "bytes": 14772
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/datasets/pascal_voc_rbg.py",
+      "sha": "241257f6f4e6bfbf6c094531fedefab01afb8c5a",
+      "mode": "100644",
+      "bytes": 11236
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/datasets/tools/mcg_munge.py",
+      "sha": "1392aa308a91ee940b5cab0ca2adf5a9fbc111d7",
+      "mode": "100644",
+      "bytes": 1451
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/datasets/vg.py",
+      "sha": "97ebe875d23ad3dd86cbc790bce3d95124173d72",
+      "mode": "100644",
+      "bytes": 16678
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/datasets/vg_eval.py",
+      "sha": "740f0b073831ef3a196567e89dfa5c1fa90d3f14",
+      "mode": "100644",
+      "bytes": 4153
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/datasets/voc_eval.py",
+      "sha": "3010d40fedaf6b54711f6c673acd1cc3e89fb251",
+      "mode": "100644",
+      "bytes": 6658
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/make.sh",
+      "sha": "9a3ccfe56ba8228db82c5e88882fc147e295da53",
+      "mode": "100644",
+      "bytes": 1004
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/fpn/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/fpn/fpn.py",
+      "sha": "f506d70fdfb793b49a4e52544f3e2a1f273618c6",
+      "mode": "100644",
+      "bytes": 11894
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/fpn/resnet.py",
+      "sha": "2537d5a7f59ff90597d939b6bc52f23221ac65d5",
+      "mode": "100644",
+      "bytes": 10294
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/nms/.gitignore",
+      "sha": "15a165d427164752e6ca66d787cf8dbf21a87cd5",
+      "mode": "100644",
+      "bytes": 15
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/nms/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/nms/_ext/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/nms/_ext/nms/__init__.py",
+      "sha": "d73a031ae02611d3e5d2dbb69aa3b9e9acb25cf7",
+      "mode": "100644",
+      "bytes": 302
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/nms/build.py",
+      "sha": "93fb0fed7fd373448f0840bdf07d92c10cdd3777",
+      "mode": "100644",
+      "bytes": 812
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/nms/make.sh",
+      "sha": "07c8f3ef0ffb754ef076d3bd5a67d1786d2c67bc",
+      "mode": "100644",
+      "bytes": 209
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/nms/nms_gpu.py",
+      "sha": "be4e5c3c81fefd213e5a89f63bac36543c571e1c",
+      "mode": "100644",
+      "bytes": 259
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/nms/nms_kernel.cu",
+      "sha": "038a59012f60ebdf1182ecb778eb3b01a69bc5ed",
+      "mode": "100644",
+      "bytes": 5064
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/nms/nms_wrapper.py",
+      "sha": "0937245508b0ffdbad5a7f663b62acbedc3871fe",
+      "mode": "100644",
+      "bytes": 635
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/nms/src/nms_cuda.h",
+      "sha": "e85559a49b7869bf4fdd039192734aa56ebd6f87",
+      "mode": "100644",
+      "bytes": 272
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/nms/src/nms_cuda_kernel.cu",
+      "sha": "d572684f48a1d1e7bada5cf7975c183ff56733f3",
+      "mode": "100644",
+      "bytes": 5623
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/nms/src/nms_cuda_kernel.h",
+      "sha": "ae6f83e4e3eab61b328c3f0c7e35c34632ca0a08",
+      "mode": "100644",
+      "bytes": 206
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_align/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_align/_ext/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_align/_ext/roi_align/__init__.py",
+      "sha": "c48069106650df1d8ba09179fab84a5b3d09168f",
+      "mode": "100644",
+      "bytes": 308
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_align/build.py",
+      "sha": "ea5afccd49fbfd1dda2e3b918a9b84d1d1115cb4",
+      "mode": "100644",
+      "bytes": 834
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_align/functions/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_align/functions/roi_align.py",
+      "sha": "b6ebcdba6ebb33b3c5b8b28cdf404110557b4090",
+      "mode": "100644",
+      "bytes": 1760
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_align/make.sh",
+      "sha": "49b80b7a8bf373db7c133a42cf400c5afc636626",
+      "mode": "100644",
+      "bytes": 211
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_align/modules/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_align/modules/roi_align.py",
+      "sha": "f0e3b376204b179dc20e1580cc01e59759d7f2ab",
+      "mode": "100644",
+      "bytes": 1654
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_align/src/roi_align_cuda.c",
+      "sha": "0644fc600770f1fb6e665e743589f6c961440d01",
+      "mode": "100644",
+      "bytes": 2425
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_align/src/roi_align_cuda.h",
+      "sha": "97bd08d9c7c3a0ba424cbc2e5a59de030bff17e8",
+      "mode": "100644",
+      "bytes": 369
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_align/src/roi_align_kernel.cu",
+      "sha": "1ddc6bc66f43dc728527fc38d52414464e6fc9f2",
+      "mode": "100644",
+      "bytes": 7732
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_align/src/roi_align_kernel.h",
+      "sha": "bf8f1672e0fab9f33695f499c26ffb571ca6ffad",
+      "mode": "100644",
+      "bytes": 1263
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_crop/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_crop/_ext/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_crop/_ext/crop_resize/__init__.py",
+      "sha": "95ca19953007c0a62708abe1327b118ac8808ef4",
+      "mode": "100644",
+      "bytes": 310
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_crop/_ext/roi_crop/__init__.py",
+      "sha": "35d40549aedb1821e1b1870aac48316451c352b0",
+      "mode": "100644",
+      "bytes": 307
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_crop/build.py",
+      "sha": "f3771bb7f11919cef757e292b92dd7672b010f12",
+      "mode": "100644",
+      "bytes": 843
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_crop/functions/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_crop/functions/crop_resize.py",
+      "sha": "1916c8fb74c9d1483d988c0e3504f5ac2c08cd09",
+      "mode": "100644",
+      "bytes": 1545
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_crop/functions/gridgen.py",
+      "sha": "5fbbed342fa527b018613281b5b88f4eed359695",
+      "mode": "100644",
+      "bytes": 2233
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_crop/functions/roi_crop.py",
+      "sha": "5092f6e96c6a134409d202db2837a89de0eaeab3",
+      "mode": "100644",
+      "bytes": 1002
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_crop/make.sh",
+      "sha": "b7d7960059409457315e2e701d509157bf60e884",
+      "mode": "100644",
+      "bytes": 219
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_crop/modules/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_crop/modules/gridgen.py",
+      "sha": "e9be08312d37b1333d320106848da46058068b1d",
+      "mode": "100644",
+      "bytes": 16532
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_crop/modules/roi_crop.py",
+      "sha": "f5f1c7f13b8a67ced6d1c87e0cb8c6d9944709b9",
+      "mode": "100644",
+      "bytes": 287
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_crop/src/roi_crop.c",
+      "sha": "81f5fb44abf660b28411ba688cf6d61ca84c87e7",
+      "mode": "100644",
+      "bytes": 22258
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_crop/src/roi_crop.h",
+      "sha": "2e13180548ad3387a31cbd9a56a5a52063798d91",
+      "mode": "100644",
+      "bytes": 659
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_crop/src/roi_crop_cuda.c",
+      "sha": "a6d8d803e7cb260955428a323ebe9717cc3bdbd9",
+      "mode": "100644",
+      "bytes": 6735
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_crop/src/roi_crop_cuda.h",
+      "sha": "29085ef287ee25b668e1eed5208af7ae083b03fa",
+      "mode": "100644",
+      "bytes": 481
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_crop/src/roi_crop_cuda_kernel.cu",
+      "sha": "b1c20e4ce93f828e21ec473587043b05cb2ec030",
+      "mode": "100644",
+      "bytes": 17168
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_crop/src/roi_crop_cuda_kernel.h",
+      "sha": "5c06c073d5b35b233cd8a290ca862a6afe57089c",
+      "mode": "100644",
+      "bytes": 2816
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_pooling/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_pooling/_ext/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_pooling/_ext/roi_pooling/__init__.py",
+      "sha": "9da23b18fcd03b395f4f477589e88469316a5b32",
+      "mode": "100644",
+      "bytes": 310
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_pooling/build.py",
+      "sha": "d6ecaf08ad20dff47f6466b72f7ce437716ae230",
+      "mode": "100644",
+      "bytes": 810
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_pooling/functions/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_pooling/functions/roi_pool.py",
+      "sha": "b7d22abd3cebe55c9a2d3c67d65835b1029df00a",
+      "mode": "100644",
+      "bytes": 1773
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_pooling/modules/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_pooling/modules/roi_pool.py",
+      "sha": "96c85c40ba9c15eef41652aa438b1c8441f3d96b",
+      "mode": "100644",
+      "bytes": 518
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_pooling/modules/roi_pool_py.py",
+      "sha": "e37b0a7ea676c6fb635d2eeb7246b5bf79cefe83",
+      "mode": "100644",
+      "bytes": 2174
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_pooling/src/roi_pooling.c",
+      "sha": "47a754d66f3a907e6eab06873da272775a778330",
+      "mode": "100644",
+      "bytes": 4104
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_pooling/src/roi_pooling.h",
+      "sha": "06052deb8a86c5cc91d39dd229d08f0cab9b6ad1",
+      "mode": "100644",
+      "bytes": 178
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_pooling/src/roi_pooling_cuda.c",
+      "sha": "32eb3f7747c061e29ef8c0ec03162e434c0edb50",
+      "mode": "100644",
+      "bytes": 2836
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_pooling/src/roi_pooling_cuda.h",
+      "sha": "c08881e8601a2780ab4a71c8573d4abb0f2e030f",
+      "mode": "100644",
+      "bytes": 420
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_pooling/src/roi_pooling_kernel.cu",
+      "sha": "813bc5dae574c01c612ffa43861d32ce2eb3e638",
+      "mode": "100644",
+      "bytes": 9573
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/roi_pooling/src/roi_pooling_kernel.h",
+      "sha": "f6e68eb0da6491eb2b98687db170eb7c5a8b7431",
+      "mode": "100644",
+      "bytes": 767
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/rpn/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/rpn/anchor_target_layer_fpn.py",
+      "sha": "215dc99d92265b02fddcdcca01ddaa74ed86820b",
+      "mode": "100644",
+      "bytes": 8323
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/rpn/bbox_transform.py",
+      "sha": "450de0f56ef8c78040e8100befa99d09301c510f",
+      "mode": "100644",
+      "bytes": 9288
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/rpn/generate_anchors.py",
+      "sha": "a53081002f6ce104f10d3e0bdf36cba1d88be037",
+      "mode": "100644",
+      "bytes": 7621
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/rpn/proposal_layer_fpn.py",
+      "sha": "859216d79c8784d0341f64b35dd4de6d2db69eba",
+      "mode": "100644",
+      "bytes": 5587
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/rpn/proposal_target_layer.py",
+      "sha": "4db4dd52c56b639259f283c5bdb827b59b555668",
+      "mode": "100644",
+      "bytes": 9467
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/rpn/rpn_fpn.py",
+      "sha": "82a11ad074b46a140af0f69fc6cf6bdaca74d81a",
+      "mode": "100644",
+      "bytes": 5501
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/utils/.gitignore",
+      "sha": "15a165d427164752e6ca66d787cf8dbf21a87cd5",
+      "mode": "100644",
+      "bytes": 15
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/utils/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/utils/bbox.pyx",
+      "sha": "7a1bc896548c15576a8052967049104b07e17565",
+      "mode": "100644",
+      "bytes": 3431
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/utils/blob.py",
+      "sha": "479fc589df44ee59dece26ff882c226b18400a05",
+      "mode": "100644",
+      "bytes": 1560
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/utils/config.py",
+      "sha": "df919ea2c8d39128a9702d763834176f1d039873",
+      "mode": "100644",
+      "bytes": 12040
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/utils/logger.py",
+      "sha": "1cb034a854bdf022967b306e2f9d3856b7de2afd",
+      "mode": "100644",
+      "bytes": 2467
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/model/utils/net_utils.py",
+      "sha": "dc804a32de4b5691538df791ca792f0504095875",
+      "mode": "100644",
+      "bytes": 10439
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/pycocotools/__init__.py",
+      "sha": "3f7d85bba884ea8f83fc6ab2a1e6ade80d98d4d9",
+      "mode": "100644",
+      "bytes": 21
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/pycocotools/_mask.c",
+      "sha": "02becd380dfe7ef02682b1a33b6ff7541add6fe1",
+      "mode": "100644",
+      "bytes": 704913
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/pycocotools/_mask.pyx",
+      "sha": "d065837f99bf74df027aac4e035b24a53a342988",
+      "mode": "100644",
+      "bytes": 11440
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/pycocotools/coco.py",
+      "sha": "dc9972baf44648889ef1bd9fbf3a0d37c098ebe3",
+      "mode": "100644",
+      "bytes": 18386
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/pycocotools/cocoeval.py",
+      "sha": "7a4b4adc3e5dd7c59d50ea0fd346805d6e4b0227",
+      "mode": "100644",
+      "bytes": 24143
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/pycocotools/mask.py",
+      "sha": "40853ba0d395f444eb83c9be0148b2de12177ee9",
+      "mode": "100644",
+      "bytes": 4591
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/pycocotools/maskApi.c",
+      "sha": "85e397918278126ce11f225dc109efbeb8a9394f",
+      "mode": "100644",
+      "bytes": 8249
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/pycocotools/maskApi.h",
+      "sha": "ebc7892da38289b459d6be824e1f849878bd4069",
+      "mode": "100644",
+      "bytes": 2176
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/roi_data_layer/__init__.py",
+      "sha": "7ba6a65c52798566f77fff479f6e62fd89ca35ce",
+      "mode": "100644",
+      "bytes": 248
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/roi_data_layer/minibatch.py",
+      "sha": "a111f6873c84b354692180a2bec27c550a30c9ee",
+      "mode": "100644",
+      "bytes": 2921
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/roi_data_layer/roibatchLoader.py",
+      "sha": "fc4687a192ab671a7d8696619b98ac1103fea5fb",
+      "mode": "100644",
+      "bytes": 8511
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/roi_data_layer/roidb.py",
+      "sha": "df50e60c98d59c1d5839d19534d69edb629333a2",
+      "mode": "100644",
+      "bytes": 4100
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/lib/setup.py",
+      "sha": "425e9cf80abae4639c03a12cbc9dd5ff2969e0ee",
+      "mode": "100644",
+      "bytes": 4929
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/test_net.py",
+      "sha": "b259c7ea265662a1667b4f657c14b6572e9cea47",
+      "mode": "100644",
+      "bytes": 11713
+    },
+    {
+      "path": "slimneck_v2/for_fpn/fpnpytorch/trainval_net.py",
+      "sha": "a06d2e3629d454256cacaec7dcf8bda7134f1d85",
+      "mode": "100644",
+      "bytes": 15069
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/.github/ISSUE_TEMPLATE/bug-report.yml",
+      "sha": "8b5a964ce765ddaff8b0a21e5b790aa77f8ec711",
+      "mode": "100644",
+      "bytes": 2956
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/.github/ISSUE_TEMPLATE/config.yml",
+      "sha": "4504611f83caa431ed34ab5ead7a891b7b47c9f7",
+      "mode": "100644",
+      "bytes": 387
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/.github/ISSUE_TEMPLATE/feature-request.yml",
+      "sha": "627ffb158dc279eada92e64b87eb52e8fbbb0145",
+      "mode": "100644",
+      "bytes": 1821
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/.github/ISSUE_TEMPLATE/question.yml",
+      "sha": "258e26baaaea111cbf37efaf27cd6cf5cbf15831",
+      "mode": "100644",
+      "bytes": 1169
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/.github/dependabot.yml",
+      "sha": "ab54fc791b69ea16c4d5244c3a524c9c76ad8b79",
+      "mode": "100644",
+      "bytes": 764
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/.github/translate-readme.yml",
+      "sha": "e3dbace376409cdbfae51b3c23bbe97238a7c0a5",
+      "mode": "100644",
+      "bytes": 700
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/.github/workflows/ci.yaml",
+      "sha": "788ffa7308e86685a12f0de0084b940c0738f3c7",
+      "mode": "100644",
+      "bytes": 4709
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/.github/workflows/cla.yml",
+      "sha": "f69926020dabf8db93b3cba3677e175cbb38b7eb",
+      "mode": "100644",
+      "bytes": 1458
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/.github/workflows/docker.yaml",
+      "sha": "4d32b1c76366772ac63812157fb25880ab437381",
+      "mode": "100644",
+      "bytes": 1563
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/.gitignore",
+      "sha": "ee44a4fe172e6e9eccb557551acbca309638c9c8",
+      "mode": "100644",
+      "bytes": 2116
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/.pre-commit-config.yaml",
+      "sha": "480127f24b4f28e2dfd794f72c7f26f9168082f9",
+      "mode": "100644",
+      "bytes": 1596
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/CITATION.cff",
+      "sha": "fd26c573e01b7694893dbb5fe38eb0b8d746e16e",
+      "mode": "100644",
+      "bytes": 611
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/CONTRIBUTING.md",
+      "sha": "6ecaae7a4dc57c2c960e955d079e057360e448c5",
+      "mode": "100644",
+      "bytes": 5613
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/LICENSE",
+      "sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "mode": "100644",
+      "bytes": 35149
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/MANIFEST.in",
+      "sha": "f37cd800db95a3dc46afc10c124a9992c3f75a89",
+      "mode": "100644",
+      "bytes": 140
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/README.md",
+      "sha": "4e314c293784f11ae6785101d7825014dc6f110b",
+      "mode": "100644",
+      "bytes": 22374
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/README.zh-CN.md",
+      "sha": "78eaa8dafb704e70ceee33ed1eac8088d3536be0",
+      "mode": "100644",
+      "bytes": 20431
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/docker/Dockerfile",
+      "sha": "ea2ac78941653b1d08e8734eb4d8b80097422797",
+      "mode": "100644",
+      "bytes": 2477
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/docker/Dockerfile-arm64",
+      "sha": "fa6ecb849b1dc35eba627c661ed29f226a3f5d26",
+      "mode": "100644",
+      "bytes": 1751
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/docker/Dockerfile-cpu",
+      "sha": "c13330a40ff56d281ec0fc4205b5f4eefc602413",
+      "mode": "100644",
+      "bytes": 1740
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/docs/CNAME",
+      "sha": "773aac86c4a69ad9574e6148c3c4cf9b041814a2",
+      "mode": "100644",
+      "bytes": 20
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/docs/README.md",
+      "sha": "3b3e30611f11888638eff085674a348417cb80f2",
+      "mode": "100644",
+      "bytes": 3798
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/docs/app.md",
+      "sha": "8532f23aaec935a617e933def52e63ed6d27409b",
+      "mode": "100644",
+      "bytes": 1366
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/docs/assets/favicon.ico",
+      "sha": "b71e7ec58990df7ba6cc96f6dc0e77998c8ca9a4",
+      "mode": "100644",
+      "bytes": 5430
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/docs/cli.md",
+      "sha": "d5b8e9322dde28257d2ea274226c08ed091c7388",
+      "mode": "100644",
+      "bytes": 7117
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/docs/config.md",
+      "sha": "09226d61fee8af3d3002d83567c82a923a0bee3a",
+      "mode": "100644",
+      "bytes": 16508
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/docs/engine.md",
+      "sha": "848ff8186d93f073d069e0ba0e67faab21cef768",
+      "mode": "100644",
+      "bytes": 2576
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/docs/hub.md",
+      "sha": "d87f92ce23085b221d2b0034d899e38746200c7c",
+      "mode": "100644",
+      "bytes": 4727
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/docs/index.md",
+      "sha": "3fa3b5fe53c2369f0a193d24b9dcb0cf67caa738",
+      "mode": "100644",
+      "bytes": 5373
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/docs/predict.md",
+      "sha": "ba47f76f50a1126a3ee2815f2a8d65f4621902d7",
+      "mode": "100644",
+      "bytes": 3089
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/docs/python.md",
+      "sha": "22a88d7a8ab2d69d0dfb980a10c4d68518eff822",
+      "mode": "100644",
+      "bytes": 5109
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/docs/quickstart.md",
+      "sha": "ac5e79106ea3deb906e739fd6f2d159dc6a1f425",
+      "mode": "100644",
+      "bytes": 2660
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/docs/reference/base_pred.md",
+      "sha": "5a61c507077aed1a8fa42cc456e5e75d606a5e80",
+      "mode": "100644",
+      "bytes": 275
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/docs/reference/base_trainer.md",
+      "sha": "687bdf8ae395a764cc570513e1a1222cfe96c4ef",
+      "mode": "100644",
+      "bytes": 278
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/docs/reference/base_val.md",
+      "sha": "37b7d9ca652c51f23bcd711192dc2f64f50c11f3",
+      "mode": "100644",
+      "bytes": 274
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/docs/reference/exporter.md",
+      "sha": "4ce31e1049e0fd4bc2a07593f5ce5ff977b41ab5",
+      "mode": "100644",
+      "bytes": 72
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/docs/reference/model.md",
+      "sha": "6edc97bb0713ee2a3be47cbb4798a79c50a57dba",
+      "mode": "100644",
+      "bytes": 34
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/docs/reference/nn.md",
+      "sha": "0c7b1a8fe0c68f06c71369ff032f00d8005922a7",
+      "mode": "100644",
+      "bytes": 459
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/docs/reference/ops.md",
+      "sha": "ab0d46ee79927c4e3f837cdf6331efc602167fea",
+      "mode": "100644",
+      "bytes": 2896
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/docs/reference/results.md",
+      "sha": "e222ec43251c407fbbba59e8f2f322e27841b914",
+      "mode": "100644",
+      "bytes": 204
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/docs/stylesheets/style.css",
+      "sha": "fc10c4fda26e1f7baadd3dd7d08c6106fcc4bf52",
+      "mode": "100644",
+      "bytes": 684
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/docs/tasks/classification.md",
+      "sha": "a6e7a998c60ad2fc4ff30199ca93e6bedec03212",
+      "mode": "100644",
+      "bytes": 5551
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/docs/tasks/detection.md",
+      "sha": "4a7df4b3e7df7f297d6f835f271c7ddff2741255",
+      "mode": "100644",
+      "bytes": 5554
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/docs/tasks/segmentation.md",
+      "sha": "977819e490913f87ed6798e38c841bc6789a021a",
+      "mode": "100644",
+      "bytes": 5636
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/examples/tutorial.ipynb",
+      "sha": "fd3e4ba20828d8b96aba4662ad11f141525b6f9d",
+      "mode": "100644",
+      "bytes": 42964
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/mkdocs.yml",
+      "sha": "249701ca3e2ffa860b455a331e6e00f2a8e2a496",
+      "mode": "100644",
+      "bytes": 2441
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/models-cfg/SYolo.yaml",
+      "sha": "f18076859ad188e8b9855e38d6c887e890729286",
+      "mode": "100644",
+      "bytes": 3275
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/models-cfg/sn2-yolov10.yaml",
+      "sha": "303eafb4e2f20b401ff35ebdbcd7654fae7eaf29",
+      "mode": "100644",
+      "bytes": 13
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/models-cfg/sn2-yolov5n.yaml",
+      "sha": "ea01c3ebfc91a4a11bff44b6c2405ebbc5862780",
+      "mode": "100644",
+      "bytes": 1235
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/models-cfg/sn2-yolov7t.yaml",
+      "sha": "8144387cd65a2d73e767b0e6cb2b8c1ff3ea75b1",
+      "mode": "100644",
+      "bytes": 3088
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/models-cfg/sn2-yolov8n.yaml",
+      "sha": "425c1d6c1ca6ce561573aa3a0c1e5bdac7c2fd0f",
+      "mode": "100644",
+      "bytes": 1277
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/models-cfg/sn2-yolov9.yaml",
+      "sha": "303eafb4e2f20b401ff35ebdbcd7654fae7eaf29",
+      "mode": "100644",
+      "bytes": 13
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/models-cfg/yolov5n-ihp.yaml",
+      "sha": "dde21eea75e84a02216a6320de26b7b15808b1da",
+      "mode": "100644",
+      "bytes": 915
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/requirements.txt",
+      "sha": "fbf5aaacfa1c0b665ef67a853d5c18f941b5cd8d",
+      "mode": "100644",
+      "bytes": 1143
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/setup.cfg",
+      "sha": "d7c4cb3e1a4d34291816835b071ba0d75243d79b",
+      "mode": "100644",
+      "bytes": 1727
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/setup.py",
+      "sha": "109ce5ecb1a1940f4608a7fff2a693150346c47e",
+      "mode": "100644",
+      "bytes": 2520
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/tests/test_cli.py",
+      "sha": "65dc3679f76a940b5339741500830c7a1567c165",
+      "mode": "100644",
+      "bytes": 2036
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/tests/test_engine.py",
+      "sha": "2755655285b6767fadd717334f7dc2a218053c10",
+      "mode": "100644",
+      "bytes": 2806
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/tests/test_python.py",
+      "sha": "d553068772e1081df4f1919bb0e460b5409acf8d",
+      "mode": "100644",
+      "bytes": 3528
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/train_sn2yolo.py",
+      "sha": "9ac84561d7ea3920af187bda0e84c71e0cc5fe1a",
+      "mode": "100644",
+      "bytes": 488
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/__init__.py",
+      "sha": "ac914877eea051a6851896f2c16163807f3566f7",
+      "mode": "100644",
+      "bytes": 290
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/assets/bus.jpg",
+      "sha": "b43e311165c785f000eb7493ff8fb662d06a3f83",
+      "mode": "100644",
+      "bytes": 487438
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/assets/zidane.jpg",
+      "sha": "92d72ea124760ce5dbf9425e3aa8f371e7481328",
+      "mode": "100644",
+      "bytes": 168949
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/hub/__init__.py",
+      "sha": "4f190396eb0618970fba2ba4f88dd8e178697ecb",
+      "mode": "100644",
+      "bytes": 4465
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/hub/auth.py",
+      "sha": "e38f228bca451467b2a622a378a469ddef1d0c13",
+      "mode": "100644",
+      "bytes": 2483
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/hub/session.py",
+      "sha": "b441bebe270e1fcd858906c0afe4a2f2da1395da",
+      "mode": "100644",
+      "bytes": 4655
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/hub/utils.py",
+      "sha": "1b925399b951a666305684f390d82b3d900515a1",
+      "mode": "100644",
+      "bytes": 6660
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/models/README.md",
+      "sha": "7d726576fa52c402217d98845d41dec0a7ea969d",
+      "mode": "100644",
+      "bytes": 1871
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/models/v3/yolov3-spp.yaml",
+      "sha": "5d6794f1d02e16563355c26aab7c96967941c92e",
+      "mode": "100644",
+      "bytes": 1434
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/models/v3/yolov3-tiny.yaml",
+      "sha": "d7921d37800c92832c52ba506a902ac82ea96a24",
+      "mode": "100644",
+      "bytes": 1135
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/models/v3/yolov3.yaml",
+      "sha": "3ecb642457ebfa2dea684ea714837da4a879ada9",
+      "mode": "100644",
+      "bytes": 1425
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/models/v5/yolov5l.yaml",
+      "sha": "ca3a85d364e84c90cf6df6457ecd51791baa7040",
+      "mode": "100644",
+      "bytes": 1267
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/models/v5/yolov5m.yaml",
+      "sha": "fddcc63b744a717f3e12cebd4508fbd3778bd188",
+      "mode": "100644",
+      "bytes": 1269
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/models/v5/yolov5n.yaml",
+      "sha": "259e1cf4bd4ad9f8391f2876273b7c82849c42db",
+      "mode": "100644",
+      "bytes": 1269
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/models/v5/yolov5s.yaml",
+      "sha": "9e63349f9aa68d654bc9e55a19102e704ca32de9",
+      "mode": "100644",
+      "bytes": 1270
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/models/v5/yolov5x.yaml",
+      "sha": "8217affcb61800e70f29bd30b08fb980c9254b19",
+      "mode": "100644",
+      "bytes": 1269
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/models/v8/cls/yolov8l-cls.yaml",
+      "sha": "bf981a8434cb9ae0d66f31c539fbfa2cbdda2dc7",
+      "mode": "100644",
+      "bytes": 629
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/models/v8/cls/yolov8m-cls.yaml",
+      "sha": "7e91894ce7613efc0cf9fbac8b3800825e42a927",
+      "mode": "100644",
+      "bytes": 629
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/models/v8/cls/yolov8n-cls.yaml",
+      "sha": "29be2264b9f8e801d8b1dc044dd8c4cdf4cdc700",
+      "mode": "100644",
+      "bytes": 629
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/models/v8/cls/yolov8s-cls.yaml",
+      "sha": "00ddc55afe8ae8b4693399af29869ee50e6c50d3",
+      "mode": "100644",
+      "bytes": 629
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/models/v8/cls/yolov8x-cls.yaml",
+      "sha": "46c75d5a2a04b59632aa25c52602a9ada162c0e9",
+      "mode": "100644",
+      "bytes": 629
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/models/v8/seg/yolov8l-seg.yaml",
+      "sha": "235dc761eb3680955c33887000dc6ba8e32c8cd4",
+      "mode": "100644",
+      "bytes": 1209
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/models/v8/seg/yolov8m-seg.yaml",
+      "sha": "17c07f6bb0089de42190d467676c2434eed64bdc",
+      "mode": "100644",
+      "bytes": 1209
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/models/v8/seg/yolov8n-seg.yaml",
+      "sha": "ffecc9d9ba366d075a8655dba84ebd117a14afaf",
+      "mode": "100644",
+      "bytes": 1213
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/models/v8/seg/yolov8s-seg.yaml",
+      "sha": "dc828a1cd290871a6304e3cce47289d21c397c93",
+      "mode": "100644",
+      "bytes": 1213
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/models/v8/seg/yolov8x-seg.yaml",
+      "sha": "0572283c987401b0f1a270a9a129f40fa0f51860",
+      "mode": "100644",
+      "bytes": 1209
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/models/v8/yolov8l.yaml",
+      "sha": "9ec170c3099bcf2d240fa61e0bf6b682c030d356",
+      "mode": "100644",
+      "bytes": 1199
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/models/v8/yolov8m.yaml",
+      "sha": "f97cf052afaa838952eab418fbbad7c15ce8610c",
+      "mode": "100644",
+      "bytes": 1199
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/models/v8/yolov8n.yaml",
+      "sha": "83cf0801e257c69cec7fb46c0307b55dcc3acaeb",
+      "mode": "100644",
+      "bytes": 1203
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/models/v8/yolov8s.yaml",
+      "sha": "0c96d945cd33bb9228d09295cafccd45f5be13f7",
+      "mode": "100644",
+      "bytes": 1203
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/models/v8/yolov8x.yaml",
+      "sha": "20e4070dd3813f808bfb85e307b78e0cc93b36dd",
+      "mode": "100644",
+      "bytes": 1199
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/models/v8/yolov8x6.yaml",
+      "sha": "8ffcdeae3a7831bb0fabb498e4ae580b3f223ee6",
+      "mode": "100644",
+      "bytes": 1569
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/nn/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/nn/autobackend.py",
+      "sha": "f2f1b1013831545cbe23cc4adb7dee6127a7119e",
+      "mode": "100644",
+      "bytes": 20525
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/nn/autoshape.py",
+      "sha": "30c61102f509df0d28c4833842aa9c0bdb665b4f",
+      "mode": "100644",
+      "bytes": 11853
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/nn/modules.py",
+      "sha": "130339de151a87a32bfe31e75a9e5a0a45f74dbd",
+      "mode": "100644",
+      "bytes": 22649
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/nn/tasks.py",
+      "sha": "5ff21670c67952d0518f2765dfa6f7a631f2ef6c",
+      "mode": "100644",
+      "bytes": 18900
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/__init__.py",
+      "sha": "7dd9e46eae099cdd327f08d48b5cb2a99bad1ca1",
+      "mode": "100644",
+      "bytes": 59
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/cli.py",
+      "sha": "7dc297e724187e819104b651864f4167c75e41a1",
+      "mode": "100644",
+      "bytes": 5956
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/configs/__init__.py",
+      "sha": "1eda761a9459655e6d4f3313c503a54abf258e3d",
+      "mode": "100644",
+      "bytes": 1212
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/configs/default.yaml",
+      "sha": "67c0c1b5ff588227c72c9666421af25efbe20f1f",
+      "mode": "100644",
+      "bytes": 5470
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/configs/hydra_patch.py",
+      "sha": "5d50f987e328a7e7184b60482f8a0b0fb21238bb",
+      "mode": "100644",
+      "bytes": 3760
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/data/__init__.py",
+      "sha": "ebf4293ae14a912b1f4aa93c602c29da880b17f4",
+      "mode": "100644",
+      "bytes": 262
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/data/augment.py",
+      "sha": "1b5b85eadc3053798db1f8f374b566cc37f85278",
+      "mode": "100644",
+      "bytes": 30711
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/data/base.py",
+      "sha": "d702b1be4ae5efcee0e5d300ca54e3687deaacde",
+      "mode": "100644",
+      "bytes": 8547
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/data/build.py",
+      "sha": "144d01e2562f04a248c761059196b81705d2604f",
+      "mode": "100644",
+      "bytes": 4967
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/data/dataloaders/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/data/dataloaders/stream_loaders.py",
+      "sha": "1637322756637f053cbfa17e87880228c53cacbe",
+      "mode": "100644",
+      "bytes": 13173
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/data/dataloaders/v5augmentations.py",
+      "sha": "0595d7a9298cc961441bebafa5149d5ff5679010",
+      "mode": "100644",
+      "bytes": 17247
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/data/dataloaders/v5loader.py",
+      "sha": "54aa5e42518cd56cc45f1884bdda1b8e6ebf536e",
+      "mode": "100644",
+      "bytes": 55344
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/data/dataset.py",
+      "sha": "218a385240860f704895ca41b6790f0939d4251b",
+      "mode": "100644",
+      "bytes": 9605
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/data/dataset_wrappers.py",
+      "sha": "46a8eee090ab75c5342ca1375298c55a4ea399d2",
+      "mode": "100644",
+      "bytes": 1330
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/data/scripts/download_weights.sh",
+      "sha": "59d37faec76674603f4df49e9b7a301f6f7f6c51",
+      "mode": "100644",
+      "bytes": 635
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/data/scripts/get_coco.sh",
+      "sha": "8648f7faa2b151867368341ed76269b2774f53de",
+      "mode": "100644",
+      "bytes": 1720
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/data/scripts/get_coco128.sh",
+      "sha": "be3ccaf09a1bd350f0ac79dba10a1b72acd462c3",
+      "mode": "100644",
+      "bytes": 613
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/data/scripts/get_imagenet.sh",
+      "sha": "b0e4a6d817e3434a977af73552f3d66dd251364e",
+      "mode": "100644",
+      "bytes": 1666
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/data/utils.py",
+      "sha": "c5cf4ac0995261744b26b82e88f3c9ef27710adf",
+      "mode": "100644",
+      "bytes": 13304
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/engine/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/engine/exporter.py",
+      "sha": "896fc088faabecde2f3d95184e229d142395b358",
+      "mode": "100644",
+      "bytes": 40297
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/engine/model.py",
+      "sha": "c7eff562e022c7945ce1042e1ee249f272ea3a1c",
+      "mode": "100644",
+      "bytes": 9078
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/engine/predictor.py",
+      "sha": "af951f845287c585de2d0deaedde9e14a08236fd",
+      "mode": "100644",
+      "bytes": 13261
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/engine/results.py",
+      "sha": "cf20e8d7b0b982125ab881fff3c9d48159fda2f9",
+      "mode": "100644",
+      "bytes": 9580
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/engine/trainer.py",
+      "sha": "6ee15fab1f57d2d185b432df546abc3e9b05beb1",
+      "mode": "100644",
+      "bytes": 25807
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/engine/validator.py",
+      "sha": "91ba0092101a075c7ee8252a78dd216919173991",
+      "mode": "100644",
+      "bytes": 8999
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/utils/__init__.py",
+      "sha": "b0d6308468bdf158248db4eb99ec4e93d41a12e7",
+      "mode": "100644",
+      "bytes": 15641
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/utils/autobatch.py",
+      "sha": "cac167dccd9b9ea79d43e76a016606ab47e3c120",
+      "mode": "100644",
+      "bytes": 3010
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/utils/callbacks/__init__.py",
+      "sha": "c64adb3bbfc20ca1e0da147b2c7f5afd182dd050",
+      "mode": "100644",
+      "bytes": 63
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/utils/callbacks/base.py",
+      "sha": "689bf158cf947e9abcc699a3523a0700756bcbd6",
+      "mode": "100644",
+      "bytes": 3182
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/utils/callbacks/clearml.py",
+      "sha": "7a0297995eed8cfa7f08d0f6e0436a7f4d0bef54",
+      "mode": "100644",
+      "bytes": 1872
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/utils/callbacks/comet.py",
+      "sha": "0f6d4f2a0ebb1370cb839d95c348553b6ee8fb34",
+      "mode": "100644",
+      "bytes": 1596
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/utils/callbacks/hub.py",
+      "sha": "2f9163e6f2a9e4986467a43aa754451564601a55",
+      "mode": "100644",
+      "bytes": 2584
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/utils/callbacks/tensorboard.py",
+      "sha": "86a230e276f77e97738c50c59b0683c392b22c01",
+      "mode": "100644",
+      "bytes": 723
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/utils/checks.py",
+      "sha": "f3e27c5d692455d551d4a576246b6aa18743c7b3",
+      "mode": "100644",
+      "bytes": 10817
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/utils/dist.py",
+      "sha": "c3b3bbba06ea7acc590ae9165213318db9d410a5",
+      "mode": "100644",
+      "bytes": 2278
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/utils/downloads.py",
+      "sha": "263845cbc904eb623e2a8fd4fae97584cab7afe3",
+      "mode": "100644",
+      "bytes": 6625
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/utils/files.py",
+      "sha": "7360ca77b8189c86a27fb4be786bfe0ca526a1e7",
+      "mode": "100644",
+      "bytes": 3818
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/utils/instance.py",
+      "sha": "965a616fd6b917a26c6f932d87b0a87842f9f52b",
+      "mode": "100644",
+      "bytes": 11360
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/utils/loss.py",
+      "sha": "0c6e3c06f74eb01ae6941eeff6bbbffee10386e4",
+      "mode": "100644",
+      "bytes": 2261
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/utils/metrics.py",
+      "sha": "cd8a88a64a507c63886aa3ab8cf2f4f652788da7",
+      "mode": "100644",
+      "bytes": 22673
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/utils/ops.py",
+      "sha": "4e213eca706c458747680754d40930c1275fab42",
+      "mode": "100644",
+      "bytes": 28031
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/utils/plotting.py",
+      "sha": "39b889ea8e74b8391c1487e6683bd9ceb1dad3c6",
+      "mode": "100644",
+      "bytes": 14641
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/utils/tal.py",
+      "sha": "98481ad53af41e431d2809281cf253462bc8cc1e",
+      "mode": "100644",
+      "bytes": 9580
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/utils/torch_utils.py",
+      "sha": "13b24f04ae8f29c9d872ada329deaadfd8f6a43c",
+      "mode": "100644",
+      "bytes": 15783
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/v8/__init__.py",
+      "sha": "05b65c7d561805346c24f98b9309496e6eaa197c",
+      "mode": "100644",
+      "bytes": 220
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/v8/classify/__init__.py",
+      "sha": "89b00236689e62c79c5ad20a2733c7c08e4813e0",
+      "mode": "100644",
+      "bytes": 274
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/v8/classify/predict.py",
+      "sha": "612adbb92984013ce5096408020c67c1d5f936da",
+      "mode": "100644",
+      "bytes": 2832
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/v8/classify/train.py",
+      "sha": "a68aad5ab29a4e3cafa38b1247004d34a9531179",
+      "mode": "100644",
+      "bytes": 6144
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/v8/classify/val.py",
+      "sha": "f33ecdf4df3bdb3be51d9aaf2d11f29b8f05cd49",
+      "mode": "100644",
+      "bytes": 2126
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/v8/detect/__init__.py",
+      "sha": "2aaa30d4d9df9cc07e51c29697de99fae5086595",
+      "mode": "100644",
+      "bytes": 175
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/v8/detect/predict.py",
+      "sha": "94a0d890f5937f2f5e2057cb9a379dfa109e6e64",
+      "mode": "100644",
+      "bytes": 3929
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/v8/detect/train.py",
+      "sha": "ea817a9df1f7c2d2af96ea5b3f5bc56edf231fdd",
+      "mode": "100644",
+      "bytes": 9553
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/v8/detect/val.py",
+      "sha": "6ec867db5a52c85476f3d3cde3943cd739f84e0e",
+      "mode": "100644",
+      "bytes": 11868
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/v8/segment/__init__.py",
+      "sha": "e74ca22f3d8fb0d6bb1217844c9c37df0395fb08",
+      "mode": "100644",
+      "bytes": 184
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/v8/segment/predict.py",
+      "sha": "17af7135f55f29a7a1d577b2ef21102d8ffa65e4",
+      "mode": "100644",
+      "bytes": 4710
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/v8/segment/train.py",
+      "sha": "845f3dc3d3533e5dd1d429e4542e3509d6160ebb",
+      "mode": "100644",
+      "bytes": 6948
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/ultralytics/yolo/v8/segment/val.py",
+      "sha": "762f54080de3942afc28b83f0d7d2b1d2030a02c",
+      "mode": "100644",
+      "bytes": 12343
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov5-v8/val_sn2yolo.py",
+      "sha": "160b4bb4900ba57fb1f39f1880b0e7e24ad5c6da",
+      "mode": "100644",
+      "bytes": 384
+    },
+    {
+      "path": "slimneck_v2/for_yolo/sn2-yolov9-11/README.md",
+      "sha": "74d27a78bfcc4c3cc74a8be3989df6823bc0d864",
+      "mode": "100644",
+      "bytes": 14
+    },
+    {
+      "path": "train_sn2fpn.py",
+      "sha": "fc51f2bd946fb19f9fa5ea17a41276804f2d09f8",
+      "mode": "100644",
+      "bytes": 15275
+    },
+    {
+      "path": "train_sn2yolo.py",
+      "sha": "12f7c96156f0decfe2517fe979706c8addde832d",
+      "mode": "100644",
+      "bytes": 664
+    },
+    {
+      "path": "val_fpn.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "val_yolo.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

@@ -1,0 +1,6 @@
+Original source: https://github.com/AlanLi1997/rethinking-fpn
+Resolved source: https://github.com/AlanLi1997/rethinking-fpn
+Imported upstream SHA: a7c5ba02a54a4b39c620b56f85b4d89233515c37
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30
