@@ -1,0 +1,528 @@
+{
+  "folder": "UniFS",
+  "repo": "jin-s13/UniFS",
+  "resolved_repo": "jin-s13/UniFS",
+  "status": "imported",
+  "upstream_commit": "bee4f0a86849dbc2b8bf950c43adb0bde99f6606",
+  "ref": "main",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "77140e2addb204972b92e2d1c42df3800cb510a0363378fdbe682261e2c0bf15",
+  "scope_paths": [],
+  "license_label": "Custom non-commercial redistribution permission (README)",
+  "source_file_count": 84,
+  "code_file_count": 64,
+  "source_bytes": 3076711,
+  "example_file": "main.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "README.md",
+      "sha": "ee6e81a892341f76768d05a68913cac5d1734ab5",
+      "mode": "100644",
+      "bytes": 3368
+    },
+    {
+      "path": "assets/arch.png",
+      "sha": "2b742511d1c22b364b0be970d690f42bc3f84b82",
+      "mode": "100644",
+      "bytes": 269798
+    },
+    {
+      "path": "assets/vis.png",
+      "sha": "aa7a49ef6483fe89b17a9499231c3315ed5915c3",
+      "mode": "100644",
+      "bytes": 574778
+    },
+    {
+      "path": "assets/vis_ablation.png",
+      "sha": "8cc8db74a531036a038c094cce4362519cd8b68a",
+      "mode": "100644",
+      "bytes": 1759215
+    },
+    {
+      "path": "configs/Base-RCNN.yaml",
+      "sha": "8ffdb4c50f5565392d0edb72b41da4be0f9dbc4b",
+      "mode": "100755",
+      "bytes": 368
+    },
+    {
+      "path": "configs/_base_/misc_pairs.py",
+      "sha": "735c870f8da4e1a636d23f354223e296b028e938",
+      "mode": "100644",
+      "bytes": 8360
+    },
+    {
+      "path": "configs/points_unify/Base-RCNN.yaml",
+      "sha": "0c852528847527af448cac84c1d4981a5a4b3aad",
+      "mode": "100755",
+      "bytes": 1174
+    },
+    {
+      "path": "configs/points_unify/dcfs_det_r101_base.yaml",
+      "sha": "2d327e40a5b8619abe836071737b511b52ccb039",
+      "mode": "100755",
+      "bytes": 539
+    },
+    {
+      "path": "configs/points_unify/dcfs_fsod_r101_novel_10shot_seedx.yaml",
+      "sha": "0d33613f4d3c22bcac60c2d9efe2e4f23a5b1c84",
+      "mode": "100755",
+      "bytes": 640
+    },
+    {
+      "path": "configs/points_unify/dcfs_fsod_r101_novel_1shot_seedx.yaml",
+      "sha": "6cd61535de56e751ac2c6e38e01b54cdfdae8520",
+      "mode": "100755",
+      "bytes": 638
+    },
+    {
+      "path": "configs/points_unify/dcfs_fsod_r101_novel_2shot_seedx.yaml",
+      "sha": "a14a97c99f01b6d5d4b292b00bbf821f5efbd518",
+      "mode": "100755",
+      "bytes": 638
+    },
+    {
+      "path": "configs/points_unify/dcfs_fsod_r101_novel_30shot_seedx.yaml",
+      "sha": "f62d95b5671e116b093f66f6f7c48d5274171a47",
+      "mode": "100755",
+      "bytes": 640
+    },
+    {
+      "path": "configs/points_unify/dcfs_fsod_r101_novel_3shot_seedx.yaml",
+      "sha": "dfe67c47f97f703e7869c706f190af58cceaae23",
+      "mode": "100755",
+      "bytes": 639
+    },
+    {
+      "path": "configs/points_unify/dcfs_fsod_r101_novel_5shot_seedx.yaml",
+      "sha": "7532c39209062c6f74162d19d7f42bb2276bec47",
+      "mode": "100755",
+      "bytes": 682
+    },
+    {
+      "path": "configs/points_unify/dcfs_gfsod_r101_novel_10shot_seedx.yaml",
+      "sha": "0ee3642d7b207115dc96dbde9e507a25fe926570",
+      "mode": "100755",
+      "bytes": 637
+    },
+    {
+      "path": "configs/points_unify/dcfs_gfsod_r101_novel_1shot_seedx.yaml",
+      "sha": "ef59f25e8b821fffaff9661aa573e8ccc3f6a1be",
+      "mode": "100755",
+      "bytes": 636
+    },
+    {
+      "path": "configs/points_unify/dcfs_gfsod_r101_novel_2shot_seedx.yaml",
+      "sha": "ddea75d0c0127ebb58ebb8c3eaa9a2d99e1735cc",
+      "mode": "100755",
+      "bytes": 636
+    },
+    {
+      "path": "configs/points_unify/dcfs_gfsod_r101_novel_30shot_seedx.yaml",
+      "sha": "e3b9468559d5725612264a9a6569c7e734ce29ab",
+      "mode": "100755",
+      "bytes": 637
+    },
+    {
+      "path": "configs/points_unify/dcfs_gfsod_r101_novel_3shot_seedx.yaml",
+      "sha": "b56b18d7492bd923343dfa2596a8051f37e68a47",
+      "mode": "100755",
+      "bytes": 636
+    },
+    {
+      "path": "configs/points_unify/dcfs_gfsod_r101_novel_5shot_seedx.yaml",
+      "sha": "753239c9306f99c7fe102de47fb0d9f54b4a579f",
+      "mode": "100755",
+      "bytes": 636
+    },
+    {
+      "path": "dcfs/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "dcfs/checkpoint/__init__.py",
+      "sha": "b43ad2512a8206e0f4b4fe133605d457b9e384d2",
+      "mode": "100755",
+      "bytes": 93
+    },
+    {
+      "path": "dcfs/checkpoint/detection_checkpoint.py",
+      "sha": "219d6e200cc1b1590e7dda1b672360d8fc869abb",
+      "mode": "100644",
+      "bytes": 2404
+    },
+    {
+      "path": "dcfs/config/__init__.py",
+      "sha": "51a619be318abcb45d601bd30eeb94ef54fa6a35",
+      "mode": "100755",
+      "bytes": 248
+    },
+    {
+      "path": "dcfs/config/compat.py",
+      "sha": "16f538dc24a1b826bfc8d7ca3efba1c47ee03410",
+      "mode": "100644",
+      "bytes": 8400
+    },
+    {
+      "path": "dcfs/config/config.py",
+      "sha": "e493733e4080905bbe69d5ffffecaf6ef023cf0c",
+      "mode": "100644",
+      "bytes": 3189
+    },
+    {
+      "path": "dcfs/config/defaults.py",
+      "sha": "585c640dcf8c79cdd33e15a7cc5a5e23fc215d9d",
+      "mode": "100755",
+      "bytes": 1282
+    },
+    {
+      "path": "dcfs/data/__init__.py",
+      "sha": "c87af0915a3bb7b8f119f68916eadc56bb73f5ce",
+      "mode": "100644",
+      "bytes": 77
+    },
+    {
+      "path": "dcfs/data/builtin.py",
+      "sha": "46954c21d5507e7ad250fc4f45feca82057a6793",
+      "mode": "100644",
+      "bytes": 5863
+    },
+    {
+      "path": "dcfs/data/builtin_meta.py",
+      "sha": "11019061e91121c0a04cc325ae5c7c13cac07536",
+      "mode": "100644",
+      "bytes": 15267
+    },
+    {
+      "path": "dcfs/data/detection_utils.py",
+      "sha": "b235a041607321bcc23ef02461d8a890b6952a79",
+      "mode": "100644",
+      "bytes": 21804
+    },
+    {
+      "path": "dcfs/data/meta_coco.py",
+      "sha": "ccbbf35f5eb56eed4633f1a4604ef6203c525d66",
+      "mode": "100644",
+      "bytes": 4457
+    },
+    {
+      "path": "dcfs/data/meta_voc.py",
+      "sha": "cddbd21907690b840e05ee5937f8045c5531991d",
+      "mode": "100644",
+      "bytes": 5411
+    },
+    {
+      "path": "dcfs/dataloader/__init__.py",
+      "sha": "4cb114c573f5ece94dc73ebf6169e7e2bf02ea6b",
+      "mode": "100644",
+      "bytes": 509
+    },
+    {
+      "path": "dcfs/dataloader/build.py",
+      "sha": "c05ef85d4928955f31f9f9c1e12869371cb029a2",
+      "mode": "100644",
+      "bytes": 18930
+    },
+    {
+      "path": "dcfs/dataloader/dataset_mapper.py",
+      "sha": "8538227f8cc941f4e2aee5f324b14eb1c6ce12c8",
+      "mode": "100644",
+      "bytes": 10871
+    },
+    {
+      "path": "dcfs/dataloader/paired_sampler.py",
+      "sha": "9e6be7b740d8a3cf34bfd83e7a2c757134ac619d",
+      "mode": "100644",
+      "bytes": 2522
+    },
+    {
+      "path": "dcfs/engine/__init__.py",
+      "sha": "cc78970d48420261e61afd2a328b29371a0e365f",
+      "mode": "100755",
+      "bytes": 116
+    },
+    {
+      "path": "dcfs/engine/defaults.py",
+      "sha": "1a4b0b7de9ba5de1e4dedb01727a68e0d6acad87",
+      "mode": "100755",
+      "bytes": 19361
+    },
+    {
+      "path": "dcfs/engine/hooks.py",
+      "sha": "2b93b4deabef6c3ae880e7d1f3249e13f2b1daf2",
+      "mode": "100644",
+      "bytes": 3273
+    },
+    {
+      "path": "dcfs/evaluation/__init__.py",
+      "sha": "d69ceb82ffc2d17d946f23b7f2d37cdb38415889",
+      "mode": "100755",
+      "bytes": 326
+    },
+    {
+      "path": "dcfs/evaluation/archs/__init__.py",
+      "sha": "a160255344655dd88fda4c338cbf621168164796",
+      "mode": "100644",
+      "bytes": 60
+    },
+    {
+      "path": "dcfs/evaluation/archs/resnet.py",
+      "sha": "e34cb32b00eeee4e246be1f1ac0c4dd86d167ac9",
+      "mode": "100644",
+      "bytes": 13580
+    },
+    {
+      "path": "dcfs/evaluation/calibration_layer.py",
+      "sha": "7738e6692ecd20b992b96cf7d412c3ff938e5f97",
+      "mode": "100644",
+      "bytes": 5963
+    },
+    {
+      "path": "dcfs/evaluation/coco_evaluation.py",
+      "sha": "f5a911966f5e649b1c53ba60a6097987d4cf07e0",
+      "mode": "100755",
+      "bytes": 19904
+    },
+    {
+      "path": "dcfs/evaluation/evaluator.py",
+      "sha": "7f3b8d70b4677c8e869aea2eba7cd881c0b3225f",
+      "mode": "100755",
+      "bytes": 9394
+    },
+    {
+      "path": "dcfs/evaluation/pascal_voc_evaluation.py",
+      "sha": "671e499e84ae5e3eb6128ed4eb3ab38187bc9af6",
+      "mode": "100755",
+      "bytes": 12043
+    },
+    {
+      "path": "dcfs/evaluation/testing.py",
+      "sha": "455623452589baa04ea32368957d86efdcbc0316",
+      "mode": "100755",
+      "bytes": 2308
+    },
+    {
+      "path": "dcfs/modeling/__init__.py",
+      "sha": "625ac440bafb5c5211ec31352a9f987546036c2d",
+      "mode": "100644",
+      "bytes": 209
+    },
+    {
+      "path": "dcfs/modeling/loss/__init__.py",
+      "sha": "31e42dbc6fcfcd3388a920983df739e048e46c0a",
+      "mode": "100644",
+      "bytes": 29
+    },
+    {
+      "path": "dcfs/modeling/loss/rle_loss.py",
+      "sha": "01dc2cd7cbdc2eb70446b07b4cc73ea186a16ea3",
+      "mode": "100644",
+      "bytes": 3496
+    },
+    {
+      "path": "dcfs/modeling/meta_arch/__init__.py",
+      "sha": "fd7bc8dc8653f4122213d7d893bbe9893e66fad5",
+      "mode": "100644",
+      "bytes": 181
+    },
+    {
+      "path": "dcfs/modeling/meta_arch/build.py",
+      "sha": "665851f05a0dc43c76b76149e106dba45fc98d28",
+      "mode": "100644",
+      "bytes": 485
+    },
+    {
+      "path": "dcfs/modeling/meta_arch/deform_rcnn.py",
+      "sha": "b316959ebea2662a0026416bdf12fcf0ea3ad8de",
+      "mode": "100644",
+      "bytes": 5410
+    },
+    {
+      "path": "dcfs/modeling/meta_arch/gdl.py",
+      "sha": "1e6940e15fe5324f7d605dcde157ef09488c67e9",
+      "mode": "100644",
+      "bytes": 1034
+    },
+    {
+      "path": "dcfs/modeling/meta_arch/rcnn.py",
+      "sha": "c52fa50b5632a08c58510b7ea732d6632186c06a",
+      "mode": "100644",
+      "bytes": 5127
+    },
+    {
+      "path": "dcfs/modeling/meta_arch/unify_point_helper.py",
+      "sha": "e4c61b207b591a69f4bedb9bc04fc57a3ee493d8",
+      "mode": "100644",
+      "bytes": 9412
+    },
+    {
+      "path": "dcfs/modeling/meta_arch/unify_points_rcnn.py",
+      "sha": "471da8a821476b965f81fe63c8382d147a158025",
+      "mode": "100644",
+      "bytes": 14835
+    },
+    {
+      "path": "dcfs/modeling/roi_heads/__init__.py",
+      "sha": "3f211787a7cf5a944e8bfffcb0416aba86f3a40f",
+      "mode": "100644",
+      "bytes": 491
+    },
+    {
+      "path": "dcfs/modeling/roi_heads/box_head.py",
+      "sha": "d2d77a7f56e5ede086d9aaff7145938b990f2d36",
+      "mode": "100644",
+      "bytes": 3082
+    },
+    {
+      "path": "dcfs/modeling/roi_heads/deform_fast_rcnn.py",
+      "sha": "faad7978eb338adcfa605d9db3ffce983964f483",
+      "mode": "100644",
+      "bytes": 19117
+    },
+    {
+      "path": "dcfs/modeling/roi_heads/deform_roi_heads.py",
+      "sha": "1b51ee482e0a195140a84ddbd48af78baed60a77",
+      "mode": "100644",
+      "bytes": 17492
+    },
+    {
+      "path": "dcfs/modeling/roi_heads/fast_rcnn.py",
+      "sha": "0cff821508e2e38a7fc8e1ea7de4f9fae243ae4f",
+      "mode": "100644",
+      "bytes": 20039
+    },
+    {
+      "path": "dcfs/modeling/roi_heads/keypoint_head.py",
+      "sha": "83c0414502655370431d0f48d8e9f3b26ffb1c19",
+      "mode": "100644",
+      "bytes": 11155
+    },
+    {
+      "path": "dcfs/modeling/roi_heads/mask_head.py",
+      "sha": "255b10e77255190dd5bd6c232452faf26f5a5545",
+      "mode": "100644",
+      "bytes": 10334
+    },
+    {
+      "path": "dcfs/modeling/roi_heads/poins_fast_rcnn.py",
+      "sha": "bc2bdd9fd2761adfa1286c6281a8f019c845ba61",
+      "mode": "100644",
+      "bytes": 31737
+    },
+    {
+      "path": "dcfs/modeling/roi_heads/points_roi_heads.py",
+      "sha": "4d73fcca227c04a88ab9f7352e72b5afdd27acb7",
+      "mode": "100644",
+      "bytes": 12349
+    },
+    {
+      "path": "dcfs/modeling/roi_heads/roi_heads.py",
+      "sha": "8d3697b5b59f732c39cdbbc49333e253a2eacd5d",
+      "mode": "100644",
+      "bytes": 23561
+    },
+    {
+      "path": "dcfs/modeling/roi_heads/unify_points_roi_heads.py",
+      "sha": "8b2ccb4b7be9200acb1685d934763fcd50e91966",
+      "mode": "100644",
+      "bytes": 21626
+    },
+    {
+      "path": "dcfs/solver/__init__.py",
+      "sha": "2bf5224b2b91da28d85f8a446e7333eebec05631",
+      "mode": "100644",
+      "bytes": 181
+    },
+    {
+      "path": "dcfs/solver/build.py",
+      "sha": "1294ebbfce9554bc227368c57702fbb07be0f16f",
+      "mode": "100644",
+      "bytes": 6235
+    },
+    {
+      "path": "dcfs/solver/lr_scheduler.py",
+      "sha": "d0ae2c6451ca4c39e6388f55739b8d6badc8bce1",
+      "mode": "100644",
+      "bytes": 4132
+    },
+    {
+      "path": "demo/__init__.py",
+      "sha": "ad62aa4ab12697f61d06d0f7c59d6a659b5276a0",
+      "mode": "100644",
+      "bytes": 33
+    },
+    {
+      "path": "demo/demo.py",
+      "sha": "32bee494782187661c9240030dabd04b48b00e62",
+      "mode": "100644",
+      "bytes": 7077
+    },
+    {
+      "path": "demo/demo.sh",
+      "sha": "a8b7260cefe43c58ee0f6c6451785a9c8a34db48",
+      "mode": "100644",
+      "bytes": 171
+    },
+    {
+      "path": "demo/predictor.py",
+      "sha": "0a3e26d28d389229b486781d1ae4867064d2d3a0",
+      "mode": "100644",
+      "bytes": 7835
+    },
+    {
+      "path": "demo/unify_point_helper.py",
+      "sha": "36f1e61be90706c7dc3d0c08c9553c0959cf5d1f",
+      "mode": "100644",
+      "bytes": 9515
+    },
+    {
+      "path": "main.py",
+      "sha": "88d0b5c10ab53533b274aa627311bdc07d182dde",
+      "mode": "100755",
+      "bytes": 3476
+    },
+    {
+      "path": "prepare.sh",
+      "sha": "58d18f59f2bf76ddf7860f087f9a8c853f2a29a5",
+      "mode": "100644",
+      "bytes": 115
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "b98f5c3a582364b4605d39860b872a26d70e8192",
+      "mode": "100644",
+      "bytes": 22
+    },
+    {
+      "path": "run/run_unify.sh",
+      "sha": "a261e35ac607fc054cf1478c3f6d0b915f1b6073",
+      "mode": "100755",
+      "bytes": 5248
+    },
+    {
+      "path": "tools/create_config.py",
+      "sha": "3d31b8d67810bfb3abf52304c07eace9234b86b7",
+      "mode": "100755",
+      "bytes": 2487
+    },
+    {
+      "path": "tools/extract_results.py",
+      "sha": "a879fb171cbecd7ed541dbf055273e91ecd9265c",
+      "mode": "100644",
+      "bytes": 1898
+    },
+    {
+      "path": "tools/model_surgery.py",
+      "sha": "d39081b9f96bc616d963606c4faa2f8e03146542",
+      "mode": "100755",
+      "bytes": 4135
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
