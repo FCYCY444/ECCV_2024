@@ -1,0 +1,6 @@
+Original source: https://github.com/blisgard/BucketedRankingBasedLosses
+Resolved source: https://github.com/blisgard/BucketedRankingBasedLosses
+Imported upstream SHA: fc0ff20f02cff9bce7c329e1b019c263af7f714c
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30
