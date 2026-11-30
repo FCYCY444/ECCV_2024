@@ -1,0 +1,6 @@
+Original source: https://github.com/facebookresearch/ProMerge
+Resolved source: https://github.com/facebookresearch/ProMerge
+Imported upstream SHA: a5246d6bbbea2cb954d1379fac82a2e4a809dc07
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30

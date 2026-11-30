@@ -1,0 +1,198 @@
+{
+  "folder": "ProMerge",
+  "repo": "facebookresearch/ProMerge",
+  "resolved_repo": "facebookresearch/ProMerge",
+  "status": "imported",
+  "upstream_commit": "a5246d6bbbea2cb954d1379fac82a2e4a809dc07",
+  "ref": "main",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "a51cdf864a2c6a055d6d56145f5048b15e7a68b4222a1b8ecad312b3715c0cc1",
+  "scope_paths": [],
+  "license_label": "CC-BY-NC-SA-4.0; third-party exceptions",
+  "source_file_count": 29,
+  "code_file_count": 7,
+  "source_bytes": 2324771,
+  "example_file": "promerge/annotations.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "sha": "3232ed665566ec047ce55a929db1581dbda266a1",
+      "mode": "100644",
+      "bytes": 3537
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha": "75b95766b4f4f1d86dee4f6ee052d8346fa1ed30",
+      "mode": "100644",
+      "bytes": 1250
+    },
+    {
+      "path": "LICENSE",
+      "sha": "cbe5ad1670406e4402217edfb82d2c56af7e8631",
+      "mode": "100644",
+      "bytes": 20849
+    },
+    {
+      "path": "README.md",
+      "sha": "e0f3f2fb187e8994c03a2726063c3ab3a36776f8",
+      "mode": "100644",
+      "bytes": 5139
+    },
+    {
+      "path": "assets/example_images/000000311928.jpg",
+      "sha": "ffac45d497b879464839550a78620fcf58fdb377",
+      "mode": "100644",
+      "bytes": 170917
+    },
+    {
+      "path": "assets/example_images/COCO_train2014_000000225071.jpg",
+      "sha": "6f7c58c92652a2d424d69349793d4dcabd8eddbc",
+      "mode": "100644",
+      "bytes": 163769
+    },
+    {
+      "path": "assets/example_images/COCO_train2014_000000369631.jpg",
+      "sha": "661d6434f4f81c39f0013ab8d38d32b5e032c6a1",
+      "mode": "100644",
+      "bytes": 114706
+    },
+    {
+      "path": "assets/example_images/COCO_train2014_000000483418.jpg",
+      "sha": "bb5bbd0ece5b9ba93d2b20ccf5b6a81571bc0aca",
+      "mode": "100644",
+      "bytes": 159880
+    },
+    {
+      "path": "assets/example_images/COCO_val2014_000000467776.jpg",
+      "sha": "66877fae454f0544deb997f2e6741247d8c11fb1",
+      "mode": "100644",
+      "bytes": 263452
+    },
+    {
+      "path": "assets/example_images/tmp",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644",
+      "bytes": 1
+    },
+    {
+      "path": "assets/example_outputs/000000311928_final.jpg",
+      "sha": "f85f38239ab2714267546984eba371e9a50cfed8",
+      "mode": "100644",
+      "bytes": 39158
+    },
+    {
+      "path": "assets/example_outputs/COCO_train2014_000000225071_final.jpg",
+      "sha": "702291bfa33abf65c45a300e18088f4b9cb16dfa",
+      "mode": "100644",
+      "bytes": 52130
+    },
+    {
+      "path": "assets/example_outputs/COCO_train2014_000000369631_final.jpg",
+      "sha": "07c2f15488a1a3d682c9b3ef49d4757c9a7249c8",
+      "mode": "100644",
+      "bytes": 23335
+    },
+    {
+      "path": "assets/example_outputs/COCO_train2014_000000483418_final.jpg",
+      "sha": "176f533eec112aceb3c111bf954784f3c2afb4a9",
+      "mode": "100644",
+      "bytes": 34435
+    },
+    {
+      "path": "assets/example_outputs/COCO_val2014_000000467776_final.jpg",
+      "sha": "f9ff914b75aff450d91bc71fb1edc61c706a3edc",
+      "mode": "100644",
+      "bytes": 61190
+    },
+    {
+      "path": "assets/example_outputs/tmp",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644",
+      "bytes": 1
+    },
+    {
+      "path": "assets/overview.png",
+      "sha": "c47e79fe8fb29eb60e1e4ee4dcfc2c2fab53a154",
+      "mode": "100644",
+      "bytes": 859238
+    },
+    {
+      "path": "promerge/__pycache__/annotations.cpython-310.pyc",
+      "sha": "efa9b891c569b364a93375c44f7a20185500ea01",
+      "mode": "100644",
+      "bytes": 2606
+    },
+    {
+      "path": "promerge/__pycache__/crf.cpython-310.pyc",
+      "sha": "6edd5575f93c89fef742731c5fce210f83bc5d93",
+      "mode": "100644",
+      "bytes": 1377
+    },
+    {
+      "path": "promerge/__pycache__/dino.cpython-310.pyc",
+      "sha": "46afde3f6745d622062d8a6f225d56180dacafeb",
+      "mode": "100644",
+      "bytes": 12033
+    },
+    {
+      "path": "promerge/__pycache__/utils.cpython-310.pyc",
+      "sha": "bc3f9c359e8524cb6d6f16b0820f0ea8fa34db3a",
+      "mode": "100644",
+      "bytes": 3564
+    },
+    {
+      "path": "promerge/annotations.py",
+      "sha": "c26211c8c64b99e35cd48f090b0edc620762d2fa",
+      "mode": "100644",
+      "bytes": 3114
+    },
+    {
+      "path": "promerge/annotations_out/dino480_bipartition0.2_stride4_fgIncl0.1_iouFilter0.8_intersectionMerge0.5_dinoMerge0.1_crfIOU0.5_ccmaskarea0.5_subset200_merge_ioa_tau0.1_datasetimages_promerge_dir.json",
+      "sha": "2665da704239391064b369ee74a55251654cabd0",
+      "mode": "100644",
+      "bytes": 287683
+    },
+    {
+      "path": "promerge/crf.py",
+      "sha": "d0eb16a79e7f6ae4e61ada81050ced05234dee82",
+      "mode": "100644",
+      "bytes": 1226
+    },
+    {
+      "path": "promerge/dino.py",
+      "sha": "0a0d491661795a74a730d0c18592074683960591",
+      "mode": "100644",
+      "bytes": 13350
+    },
+    {
+      "path": "promerge/foreground_filtering.py",
+      "sha": "8a5d6d87d9888e29d590e5a72ccda6b8a9e6c40b",
+      "mode": "100644",
+      "bytes": 5898
+    },
+    {
+      "path": "promerge/promerge.py",
+      "sha": "7b6eca08da206cd2250d0a66f5ae5b2589878b3c",
+      "mode": "100644",
+      "bytes": 16658
+    },
+    {
+      "path": "promerge/run_script.sh",
+      "sha": "90ee95746f7c336d706ebbe02bb29339891d19cc",
+      "mode": "100755",
+      "bytes": 492
+    },
+    {
+      "path": "promerge/utils.py",
+      "sha": "dee34e5df46868d24dfd366b06ff40fae4f0e4dd",
+      "mode": "100644",
+      "bytes": 3783
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
