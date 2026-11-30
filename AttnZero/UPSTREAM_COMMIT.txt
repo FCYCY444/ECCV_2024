@@ -1,0 +1,6 @@
+Original source: https://github.com/lliai/AttnZero
+Resolved source: https://github.com/lliai/AttnZero
+Imported upstream SHA: 671d8f8595ff94232730666c749c4715dba97472
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30

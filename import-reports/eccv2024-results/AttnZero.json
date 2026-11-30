@@ -1,0 +1,3804 @@
+{
+  "folder": "AttnZero",
+  "repo": "lliai/AttnZero",
+  "resolved_repo": "lliai/AttnZero",
+  "status": "imported",
+  "upstream_commit": "671d8f8595ff94232730666c749c4715dba97472",
+  "ref": "main",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "da35b4ac0328d17f821d241852a62dc88c5edfce2ce6fdb0ec98db41fa262937",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 630,
+  "code_file_count": 554,
+  "source_bytes": 6925353,
+  "example_file": "attn-bench-101/prepare_gt.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "82f927558a3dff0ea8c20858856e70779fd02c93",
+      "mode": "100644",
+      "bytes": 3139
+    },
+    {
+      "path": "ECCV2024_AttnZero_poster_page-0001.jpg",
+      "sha": "efbaaaee9f2742c7739fd8ef92b9d95dc7f87a13",
+      "mode": "100644",
+      "bytes": 4226639
+    },
+    {
+      "path": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "README.md",
+      "sha": "04b1db41985fb77a3308c51219ede19302437f4d",
+      "mode": "100644",
+      "bytes": 5135
+    },
+    {
+      "path": "attn-bench-101/README.md",
+      "sha": "d6a7c6f6996ceb49ffa1b37a9311f770d2a2d26f",
+      "mode": "100644",
+      "bytes": 401
+    },
+    {
+      "path": "attn-bench-101/autoatten/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "attn-bench-101/autoatten/attentions/__init__.py",
+      "sha": "0c50bbcb7402cdcafd121d55bf761b2f58935647",
+      "mode": "100644",
+      "bytes": 29
+    },
+    {
+      "path": "attn-bench-101/autoatten/attentions/auto_attention.py",
+      "sha": "590ae10e15c2ad4a88f502448a86c3a0a19cdce4",
+      "mode": "100644",
+      "bytes": 11407
+    },
+    {
+      "path": "attn-bench-101/autoatten/attentions/flatten_attention.py",
+      "sha": "d5364a9a1dcb1141f17258e5e8f70cc2ce4ccaac",
+      "mode": "100644",
+      "bytes": 7
+    },
+    {
+      "path": "attn-bench-101/autoatten/attentions/primal_attention.py",
+      "sha": "c416901c74ec4a14834aa4a9d14d8626db876632",
+      "mode": "100644",
+      "bytes": 8
+    },
+    {
+      "path": "attn-bench-101/autoatten/core/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "attn-bench-101/autoatten/core/benchmark.py",
+      "sha": "e1b9526fc10d938c2011d5e13a5e4ba5699f7a71",
+      "mode": "100644",
+      "bytes": 5837
+    },
+    {
+      "path": "attn-bench-101/autoatten/core/builders.py",
+      "sha": "f8fe2371d7a7937614b0ca6bda4f4f2cbc0bae4f",
+      "mode": "100644",
+      "bytes": 817
+    },
+    {
+      "path": "attn-bench-101/autoatten/core/checkpoint.py",
+      "sha": "ca8c7e5814a8c2bec5e08fbba6138f842d4f2da7",
+      "mode": "100644",
+      "bytes": 4413
+    },
+    {
+      "path": "attn-bench-101/autoatten/core/config.py",
+      "sha": "cd2cde37000de32ce43e50fc02feda99181d58ff",
+      "mode": "100644",
+      "bytes": 9675
+    },
+    {
+      "path": "attn-bench-101/autoatten/core/distributed.py",
+      "sha": "c3e4b4c6c45ae7a272af542b1ca94b0432be89b6",
+      "mode": "100644",
+      "bytes": 3813
+    },
+    {
+      "path": "attn-bench-101/autoatten/core/io.py",
+      "sha": "99bde8cb6715655f08d081ac495ce9935bf5ebef",
+      "mode": "100644",
+      "bytes": 2310
+    },
+    {
+      "path": "attn-bench-101/autoatten/core/logging.py",
+      "sha": "2ca46c58b7cd6fd36f32fc13f2a49dd3a5773fda",
+      "mode": "100644",
+      "bytes": 5657
+    },
+    {
+      "path": "attn-bench-101/autoatten/core/meters.py",
+      "sha": "a7625e42c7953ac8728adb2cc4801e7d09be42a8",
+      "mode": "100644",
+      "bytes": 9882
+    },
+    {
+      "path": "attn-bench-101/autoatten/core/net.py",
+      "sha": "f33d91afacdc96267714a65eb34ef5d623c19078",
+      "mode": "100644",
+      "bytes": 3428
+    },
+    {
+      "path": "attn-bench-101/autoatten/core/optimizer.py",
+      "sha": "d96d67c98b176e8c0b80c59e6119eb1990e31af3",
+      "mode": "100644",
+      "bytes": 3345
+    },
+    {
+      "path": "attn-bench-101/autoatten/core/timer.py",
+      "sha": "b927b3df081788e413f315466e4ab59ab6c65073",
+      "mode": "100644",
+      "bytes": 938
+    },
+    {
+      "path": "attn-bench-101/autoatten/core/trainer.py",
+      "sha": "1a3ddd40dfbc8b9cc041e88ce54eb1c387ce3b75",
+      "mode": "100644",
+      "bytes": 9589
+    },
+    {
+      "path": "attn-bench-101/autoatten/datasets/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "attn-bench-101/autoatten/datasets/base.py",
+      "sha": "b680ff722fe4481421b8eee1e621ac8b9390c86d",
+      "mode": "100644",
+      "bytes": 1528
+    },
+    {
+      "path": "attn-bench-101/autoatten/datasets/chaoyang.py",
+      "sha": "8f12eeafed15f1c868f6b52abb0de6312f599821",
+      "mode": "100644",
+      "bytes": 823
+    },
+    {
+      "path": "attn-bench-101/autoatten/datasets/cifar100.py",
+      "sha": "0f864d4333e5d39b8a296fca812b062c68139569",
+      "mode": "100644",
+      "bytes": 649
+    },
+    {
+      "path": "attn-bench-101/autoatten/datasets/flowers.py",
+      "sha": "001e1841864a1cb2b0065565c85f72180a9ee0dd",
+      "mode": "100644",
+      "bytes": 1113
+    },
+    {
+      "path": "attn-bench-101/autoatten/datasets/imagenet.py",
+      "sha": "49c6a4bf311d4e01397ed9041d18c97107b710dd",
+      "mode": "100644",
+      "bytes": 2449
+    },
+    {
+      "path": "attn-bench-101/autoatten/datasets/loader.py",
+      "sha": "ced906950c7e75018980fa4396360e7c8266f62b",
+      "mode": "100644",
+      "bytes": 2724
+    },
+    {
+      "path": "attn-bench-101/autoatten/datasets/tiny_imagenet.py",
+      "sha": "5989591d54235d913b328d6a2c7b82d513adb201",
+      "mode": "100644",
+      "bytes": 2759
+    },
+    {
+      "path": "attn-bench-101/autoatten/datasets/transforms.py",
+      "sha": "9acc882f83d65da68dc6dfc792a42d749d6cd8be",
+      "mode": "100644",
+      "bytes": 3431
+    },
+    {
+      "path": "attn-bench-101/autoatten/losses/AB.py",
+      "sha": "243348bc937928dfd1d4e4bc2c2531741a0b4669",
+      "mode": "100644",
+      "bytes": 1213
+    },
+    {
+      "path": "attn-bench-101/autoatten/losses/AT.py",
+      "sha": "e2150b4409446e8098564bf9d8e20a24861f7f65",
+      "mode": "100644",
+      "bytes": 931
+    },
+    {
+      "path": "attn-bench-101/autoatten/losses/AutoKD.py",
+      "sha": "e9fc704b264da95a21209f55bf31fd1eebd0d827",
+      "mode": "100644",
+      "bytes": 17497
+    },
+    {
+      "path": "attn-bench-101/autoatten/losses/CC.py",
+      "sha": "e425bd23b9d5f8c7fb655dfa16cbac9fd70d5b82",
+      "mode": "100644",
+      "bytes": 1383
+    },
+    {
+      "path": "attn-bench-101/autoatten/losses/FSP.py",
+      "sha": "ae973ae37c5a73fcd30b878a3249fc5d104d1053",
+      "mode": "100644",
+      "bytes": 1626
+    },
+    {
+      "path": "attn-bench-101/autoatten/losses/FT.py",
+      "sha": "7288801449a11e04e9be34fe592f2e667b137d48",
+      "mode": "100644",
+      "bytes": 982
+    },
+    {
+      "path": "attn-bench-101/autoatten/losses/FitNet.py",
+      "sha": "92f6f133621c846f3611a4ebb73840e914aa076a",
+      "mode": "100644",
+      "bytes": 10264
+    },
+    {
+      "path": "attn-bench-101/autoatten/losses/ICKD.py",
+      "sha": "a57ca19569a425041b13a9cbf055231d714df9ec",
+      "mode": "100644",
+      "bytes": 1901
+    },
+    {
+      "path": "attn-bench-101/autoatten/losses/KD.py",
+      "sha": "960b0483d5b84ae22f619d0a0e5979b7513b1edb",
+      "mode": "100644",
+      "bytes": 5088
+    },
+    {
+      "path": "attn-bench-101/autoatten/losses/KDSVD.py",
+      "sha": "57ec4a17a8b6f746d66271ed0946e1f03460f1bf",
+      "mode": "100644",
+      "bytes": 2337
+    },
+    {
+      "path": "attn-bench-101/autoatten/losses/NST.py",
+      "sha": "de1c2636893c7ff80dbd354f50d8a4ecea05584c",
+      "mode": "100644",
+      "bytes": 1405
+    },
+    {
+      "path": "attn-bench-101/autoatten/losses/PKT.py",
+      "sha": "444f2b52795857520254e60d7c3f97b13633f9c7",
+      "mode": "100644",
+      "bytes": 1737
+    },
+    {
+      "path": "attn-bench-101/autoatten/losses/RKD.py",
+      "sha": "19e560033d7ba2fd4494921361068257b5b696a7",
+      "mode": "100644",
+      "bytes": 1697
+    },
+    {
+      "path": "attn-bench-101/autoatten/losses/RMI.py",
+      "sha": "2631350e45e6aa8d9e94dabcb3ddaa07568dd958",
+      "mode": "100644",
+      "bytes": 8203
+    },
+    {
+      "path": "attn-bench-101/autoatten/losses/SP.py",
+      "sha": "5c9088e2ee57138f15496acc7c35c0c4851896a6",
+      "mode": "100644",
+      "bytes": 909
+    },
+    {
+      "path": "attn-bench-101/autoatten/losses/VID.py",
+      "sha": "885c9df43d5a8c8a6af4b2e8d8852ca899054ccd",
+      "mode": "100644",
+      "bytes": 1913
+    },
+    {
+      "path": "attn-bench-101/autoatten/losses/__init__.py",
+      "sha": "9a0197830e65cec8d9b59e29ede7ff46493e4d0c",
+      "mode": "100644",
+      "bytes": 1251
+    },
+    {
+      "path": "attn-bench-101/autoatten/models/__init__.py",
+      "sha": "772e8e9aeaa6bd550e2f3c0489547b562fe2014d",
+      "mode": "100644",
+      "bytes": 51
+    },
+    {
+      "path": "attn-bench-101/autoatten/models/autoatten_deit.py",
+      "sha": "31137239c2f3f7415d0242522889297447e8d7c4",
+      "mode": "100644",
+      "bytes": 27524
+    },
+    {
+      "path": "attn-bench-101/autoatten/models/autoatten_pvt.py",
+      "sha": "2f65bd767002374c5d660dfbebde35a8b693b9b7",
+      "mode": "100644",
+      "bytes": 10435
+    },
+    {
+      "path": "attn-bench-101/autoatten/models/autoatten_pvt_v2.py",
+      "sha": "3aa2ad1a9b405e7df6968481bc840eec9929390e",
+      "mode": "100644",
+      "bytes": 13743
+    },
+    {
+      "path": "attn-bench-101/autoatten/models/autoatten_swin.py",
+      "sha": "a66f007a3e4780ee53a944c5fd8eca135941105d",
+      "mode": "100644",
+      "bytes": 25813
+    },
+    {
+      "path": "attn-bench-101/autoatten/models/autoformer.py",
+      "sha": "b02c34795952cb710fd0b9cc40f21364d176d305",
+      "mode": "100644",
+      "bytes": 9838
+    },
+    {
+      "path": "attn-bench-101/autoatten/models/build.py",
+      "sha": "a4ee698bc37b6f98aa460edf158a30d14ef549fd",
+      "mode": "100644",
+      "bytes": 3226
+    },
+    {
+      "path": "attn-bench-101/autoatten/models/deit.py",
+      "sha": "c763f0ef0e4518138831920ce22714efd149356a",
+      "mode": "100644",
+      "bytes": 41710
+    },
+    {
+      "path": "attn-bench-101/autoatten/operators/__init__.py",
+      "sha": "82c3ec093efd5c0e7ba094f47e6a05c2de684b8c",
+      "mode": "100644",
+      "bytes": 93
+    },
+    {
+      "path": "attn-bench-101/autoatten/operators/binary_ops.py",
+      "sha": "b5b8639f548d9f260836781ee3089c1062821a37",
+      "mode": "100644",
+      "bytes": 4382
+    },
+    {
+      "path": "attn-bench-101/autoatten/operators/graph_ops.py",
+      "sha": "71d9e7a0964dc76cd57a7b6cebb2e4699d85e5dd",
+      "mode": "100644",
+      "bytes": 5944
+    },
+    {
+      "path": "attn-bench-101/autoatten/operators/graph_ops_copy.py",
+      "sha": "a0724fab21974988303744537730e587c69903ec",
+      "mode": "100644",
+      "bytes": 33425
+    },
+    {
+      "path": "attn-bench-101/autoatten/operators/unary_ops.py",
+      "sha": "0119027ac11d4e383bda6f6baa80fae5b712a1ea",
+      "mode": "100644",
+      "bytes": 6724
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/__init__.py",
+      "sha": "544441c399174e779a786466d305aec0cf3c4540",
+      "mode": "100644",
+      "bytes": 893
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/EZNAS.py",
+      "sha": "64f3d8751f041cfe6b48ef70d19287c47bd7166f",
+      "mode": "100644",
+      "bytes": 1848
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/__init__.py",
+      "sha": "b10e10f51dc69bf84dbf705d55ff2cce9e2096c6",
+      "mode": "100644",
+      "bytes": 2897
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/auto_prox.py",
+      "sha": "88916b7e572ef50a67c201ef5c98210a34800446",
+      "mode": "100644",
+      "bytes": 3691
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/bn_score.py",
+      "sha": "eaa2d34a673d606c3c114c4a16dd880dcda59015",
+      "mode": "100644",
+      "bytes": 2279
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/condnum.py",
+      "sha": "13f42c81a06e627792c1e042ac952cc60603fbd7",
+      "mode": "100644",
+      "bytes": 1673
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/diswot.py",
+      "sha": "274b0d92ab22e8cf1e2e120abf59608f57763c24",
+      "mode": "100644",
+      "bytes": 5882
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/dss.py",
+      "sha": "833a11b2e1efc59f21143039f489da4a73dd2ae3",
+      "mode": "100644",
+      "bytes": 975
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/entropy.py",
+      "sha": "16af5aa41d678592d698a887ff88c1645fc17dca",
+      "mode": "100644",
+      "bytes": 2596
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/epe_nas.py",
+      "sha": "cd56853ced1944ee0201c18b021ecb014d3f5864",
+      "mode": "100644",
+      "bytes": 3723
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/fisher.py",
+      "sha": "eaacd2296978fb61c4ee86ff5611b2c2359e06d2",
+      "mode": "100644",
+      "bytes": 4377
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/grad_angle.py",
+      "sha": "1250e1d8a51f637ec9a552ea72aeeffb23d814f3",
+      "mode": "100644",
+      "bytes": 1904
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/grad_conflict.py",
+      "sha": "2cff45371c9d863f11769bfce8ab850ec4beafc0",
+      "mode": "100644",
+      "bytes": 1660
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/grad_norm.py",
+      "sha": "fb3ee335a1662bb037d4d8100320a2d32d02bcb7",
+      "mode": "100644",
+      "bytes": 1471
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/grasp.py",
+      "sha": "fdbe7444d9ffe01a006152a43425156dcd7fc5d9",
+      "mode": "100644",
+      "bytes": 3642
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/hessian_trace.py",
+      "sha": "cee0520b7dbaade2dc7ebe8adce91f1b3f8365a6",
+      "mode": "100644",
+      "bytes": 2423
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/jacobian_trace.py",
+      "sha": "e84c2a49e3bd519eeb440d7f2d3e4d61629d0edf",
+      "mode": "100644",
+      "bytes": 2901
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/jacov.py",
+      "sha": "509ee0de65eb947ec83798a1c844f678974aaa9d",
+      "mode": "100644",
+      "bytes": 1841
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/knas.py",
+      "sha": "072831f994783d7368127ccff849fbe7f16e56b8",
+      "mode": "100644",
+      "bytes": 2079
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/l2_norm.py",
+      "sha": "a39ec661f7db4e71d9d8e44c950bd1d2ce03238b",
+      "mode": "100644",
+      "bytes": 943
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/linear_region.py",
+      "sha": "64dd5c0a2f416ecadf571f2ed7b53065a345cb3f",
+      "mode": "100644",
+      "bytes": 6043
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/logits_entropy.py",
+      "sha": "050a4d10ee5eea090c17e71d829fb1f8009b0664",
+      "mode": "100644",
+      "bytes": 784
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/logsynflow.py",
+      "sha": "9e04a2c46c1e3c4d49504c934fc41c1ebe050548",
+      "mode": "100644",
+      "bytes": 2425
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/mixup.py",
+      "sha": "95736018079677f81c7078d9396d69f4f4756422",
+      "mode": "100644",
+      "bytes": 2497
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/model_stats.py",
+      "sha": "efc6d9bb64d1b1c7789a00f2aef75a532dbbbdc6",
+      "mode": "100644",
+      "bytes": 373
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/nst.py",
+      "sha": "4e3cf47a6a92faf07b0e4d3d6bd8bf58da46aa9a",
+      "mode": "100644",
+      "bytes": 3101
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/ntk.py",
+      "sha": "57079693e630d79806199cac8c5b734cbe3c89bb",
+      "mode": "100644",
+      "bytes": 3472
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/ntk_trace.py",
+      "sha": "cb8ab02b840039434d795e5a9c9d20cffb615c91",
+      "mode": "100644",
+      "bytes": 1637
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/nwot.py",
+      "sha": "17b55502ee114ffa925353f8aac3cc8e289c6263",
+      "mode": "100644",
+      "bytes": 3111
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/plain.py",
+      "sha": "3272c48086106ef652af1981a783e2ca87e83b37",
+      "mode": "100644",
+      "bytes": 1616
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/size.py",
+      "sha": "90bb18d3174cc17a908027304c78b0e9e156f37c",
+      "mode": "100644",
+      "bytes": 1130
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/snip.py",
+      "sha": "edad74dd07fb9d75d8e113dce3671b105f669306",
+      "mode": "100644",
+      "bytes": 2441
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/synflow.py",
+      "sha": "a31ef81fc84d89a9be9cf9506b0f8e3cfcec655f",
+      "mode": "100644",
+      "bytes": 2384
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/tvt.py",
+      "sha": "12f36dd4d09c8712a104f8d6622930bd857d1138",
+      "mode": "100644",
+      "bytes": 5701
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/zen.py",
+      "sha": "67980b05e8a43b0b452c02956d1a2a6cfa8230af",
+      "mode": "100644",
+      "bytes": 3288
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/measures/zico.py",
+      "sha": "5f0a949a0155210eacae4673bb9e72df7afaf00a",
+      "mode": "100644",
+      "bytes": 1616
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/p_utils.py",
+      "sha": "9613267ee20d157932076cdf68c43026cbcf8766",
+      "mode": "100644",
+      "bytes": 5266
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/pruners/predictive.py",
+      "sha": "3878605838884cccd307a6a19b53483a420ee7a4",
+      "mode": "100644",
+      "bytes": 6100
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/utils/autograd_hacks.py",
+      "sha": "919125b183c57b0084ab315fce37eefe058fe544",
+      "mode": "100644",
+      "bytes": 10585
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/utils/convert_act.py",
+      "sha": "ef8c22de01c5639113e47c97dcb76c39c94409e1",
+      "mode": "100644",
+      "bytes": 4612
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/utils/logmodule.py",
+      "sha": "c204760392aabcbefbfb47b4fb330fa8622b179f",
+      "mode": "100644",
+      "bytes": 4016
+    },
+    {
+      "path": "attn-bench-101/autoatten/predictor/utils/rank_consistency.py",
+      "sha": "9af1d5c9089819db1b5ede4d4a1bdc24893e5740",
+      "mode": "100644",
+      "bytes": 4474
+    },
+    {
+      "path": "attn-bench-101/autoatten/utils/autograd_hacks.py",
+      "sha": "919125b183c57b0084ab315fce37eefe058fe544",
+      "mode": "100644",
+      "bytes": 10585
+    },
+    {
+      "path": "attn-bench-101/autoatten/utils/convert_act.py",
+      "sha": "ef8c22de01c5639113e47c97dcb76c39c94409e1",
+      "mode": "100644",
+      "bytes": 4612
+    },
+    {
+      "path": "attn-bench-101/autoatten/utils/logmodule.py",
+      "sha": "d919b8a73adea4e775ad61acb813fe2835a4fb11",
+      "mode": "100644",
+      "bytes": 4074
+    },
+    {
+      "path": "attn-bench-101/autoatten/utils/rank_consistency.py",
+      "sha": "b56fd0779393c6f07d0fc3e6f2b6bf63310ebf6f",
+      "mode": "100644",
+      "bytes": 5605
+    },
+    {
+      "path": "attn-bench-101/configs/autoformer/autoatten_autoformer_t_c100.yaml",
+      "sha": "d7bf1698131e51dba80ec9aca027a971c66063ea",
+      "mode": "100644",
+      "bytes": 770
+    },
+    {
+      "path": "attn-bench-101/configs/autoformer/autoatten_autoformer_t_flower.yaml",
+      "sha": "f766e2e474d588c81f4374b12520f70b66fd2b11",
+      "mode": "100644",
+      "bytes": 768
+    },
+    {
+      "path": "attn-bench-101/configs/deit/autoatten_deit_t_c100.yaml",
+      "sha": "11863b9defb5256e81b4cc02f24f3ceff1e6756a",
+      "mode": "100644",
+      "bytes": 529
+    },
+    {
+      "path": "attn-bench-101/configs/deit/autoatten_deit_t_flower.yaml",
+      "sha": "eb6171c7b2ab2b046f82d85fbf4013b355e19bf6",
+      "mode": "100644",
+      "bytes": 527
+    },
+    {
+      "path": "attn-bench-101/configs/pvt/autoatten_pvt_t_c100.yaml",
+      "sha": "d37b21e405e42c9b05ab3a7b248ea7a55324578e",
+      "mode": "100644",
+      "bytes": 575
+    },
+    {
+      "path": "attn-bench-101/configs/pvt/autoatten_pvt_t_flower.yaml",
+      "sha": "d1efa2d14dcb49f2681b7d01b7f2ae136f8bbe05",
+      "mode": "100644",
+      "bytes": 576
+    },
+    {
+      "path": "attn-bench-101/configs/pvt_v2/autoatten_pvt_v2_t_c100.yaml",
+      "sha": "4c333b4c294551232d4d9d2ee6b0ada55f333d0f",
+      "mode": "100644",
+      "bytes": 580
+    },
+    {
+      "path": "attn-bench-101/configs/pvt_v2/autoatten_pvt_v2_t_flower.yaml",
+      "sha": "7cb137fabe6b94159a0a1a5ddeac775b59db1f7a",
+      "mode": "100644",
+      "bytes": 577
+    },
+    {
+      "path": "attn-bench-101/configs/swin/autoatten_swin_t_win_56_c100.yaml",
+      "sha": "a150dc25bf03130e023dbcb28604a5bf20c58860",
+      "mode": "100644",
+      "bytes": 649
+    },
+    {
+      "path": "attn-bench-101/configs/swin/autoatten_swin_t_win_56_flower.yaml",
+      "sha": "320411ae2ce99cc4de8d7d06558669d96f3ec99b",
+      "mode": "100644",
+      "bytes": 646
+    },
+    {
+      "path": "attn-bench-101/prepare_gt.py",
+      "sha": "ac9d1b61fe8495817500b89e93f731c9e8a0fa51",
+      "mode": "100644",
+      "bytes": 4800
+    },
+    {
+      "path": "attn-bench-101/run_net.py",
+      "sha": "f6b195f99c4de99e08378dd6713c333a4eceb054",
+      "mode": "100644",
+      "bytes": 1821
+    },
+    {
+      "path": "detection/README.md",
+      "sha": "b62b478f4bb715a90df6c06b84bc990e9fc98b12",
+      "mode": "100644",
+      "bytes": 555
+    },
+    {
+      "path": "detection/analyze_results.py",
+      "sha": "293487a5d6130052f43348ca43dd18c09725225b",
+      "mode": "100644",
+      "bytes": 7077
+    },
+    {
+      "path": "detection/autoatten/operators/__init__.py",
+      "sha": "1e54adc74183f5c36661684e2bfcde0510009ee5",
+      "mode": "100644",
+      "bytes": 94
+    },
+    {
+      "path": "detection/autoatten/operators/binary_ops.py",
+      "sha": "b5b8639f548d9f260836781ee3089c1062821a37",
+      "mode": "100644",
+      "bytes": 4382
+    },
+    {
+      "path": "detection/autoatten/operators/graph_ops.py",
+      "sha": "9f52d412d8851fa582b9fe4033dfa172c8bb22c9",
+      "mode": "100644",
+      "bytes": 8738
+    },
+    {
+      "path": "detection/autoatten/operators/unary_ops.py",
+      "sha": "0119027ac11d4e383bda6f6baa80fae5b712a1ea",
+      "mode": "100644",
+      "bytes": 6724
+    },
+    {
+      "path": "detection/autoatten_pvt.py",
+      "sha": "4fdf101b4e62b34528eeab1d91420c8b821b2f8d",
+      "mode": "100644",
+      "bytes": 14872
+    },
+    {
+      "path": "detection/benchmark.py",
+      "sha": "1285b68b831353c04432c863de82eff373a3ed98",
+      "mode": "100644",
+      "bytes": 3857
+    },
+    {
+      "path": "detection/configs/Agent-PVT/mask_rcnn_agent_pvt_s_fpn_1x_coco.py",
+      "sha": "eb76d617d1866170fe9ab0ccd2e34336bd917711",
+      "mode": "100644",
+      "bytes": 1352
+    },
+    {
+      "path": "detection/configs/Agent-PVT/mask_rcnn_agent_pvt_t_fpn_1x_coco.py",
+      "sha": "3ad4a314b77a342792de8956ee4c86dde128f5ab",
+      "mode": "100644",
+      "bytes": 1352
+    },
+    {
+      "path": "detection/configs/AutoAtten-PVT/mask_rcnn_autoatten_pvt_s_fpn_1x_coco.py",
+      "sha": "d4b34b213be6a26c435f85003410e7c1f348fd92",
+      "mode": "100644",
+      "bytes": 1489
+    },
+    {
+      "path": "detection/configs/AutoAtten-PVT/mask_rcnn_autoatten_pvt_t_fpn_1x_coco.py",
+      "sha": "fc885673fdf0cd8ff8d1472fa743984d2586172a",
+      "mode": "100644",
+      "bytes": 1488
+    },
+    {
+      "path": "detection/configs/PVT/atss_pvt_v2_b2_fpn_3x_mstrain_fp16.py",
+      "sha": "01019af829f61c9b53309c750946234443965785",
+      "mode": "100644",
+      "bytes": 4254
+    },
+    {
+      "path": "detection/configs/PVT/atss_pvt_v2_b2_li_fpn_3x_mstrain_fp16.py",
+      "sha": "fd655abead98e6dd6956adbdf1e2be07f64e2126",
+      "mode": "100644",
+      "bytes": 4263
+    },
+    {
+      "path": "detection/configs/PVT/cascade_mask_rcnn_pvt_v2_b2_fpn_3x_mstrain_fp16.py",
+      "sha": "9a821a6a5d49a9ffdd09b04f473c962c3a7927ac",
+      "mode": "100644",
+      "bytes": 5668
+    },
+    {
+      "path": "detection/configs/PVT/cascade_mask_rcnn_pvt_v2_b2_li_fpn_3x_mstrain_fp16.py",
+      "sha": "40280bc734ffcf155e3e69c5dc0acb378ae83ab0",
+      "mode": "100644",
+      "bytes": 5677
+    },
+    {
+      "path": "detection/configs/PVT/detr_pvt_s_8x2_50ep_coco.py",
+      "sha": "1f97bc4d088526060cbefd188acb44a5646e4c4f",
+      "mode": "100644",
+      "bytes": 4524
+    },
+    {
+      "path": "detection/configs/PVT/detr_r50_8x2_50ep_coco_baseline.py",
+      "sha": "a663bb67648d4f27e72123825dda65112636d118",
+      "mode": "100644",
+      "bytes": 4653
+    },
+    {
+      "path": "detection/configs/PVT/gfl_pvt_v2_b2_fpn_3x_mstrain_fp16.py",
+      "sha": "54019f4d69a55835d00b38b9daaad9f45b074434",
+      "mode": "100644",
+      "bytes": 4068
+    },
+    {
+      "path": "detection/configs/PVT/gfl_pvt_v2_b2_li_fpn_3x_mstrain_fp16.py",
+      "sha": "c859ee9da93a15cb29fc268f5ac9a49052b4b3b3",
+      "mode": "100644",
+      "bytes": 4077
+    },
+    {
+      "path": "detection/configs/PVT/mask_rcnn_pvt_l_fpn_1x_coco.py",
+      "sha": "ba01071ad9deb05a261658c0ba47ca578b74ed9d",
+      "mode": "100644",
+      "bytes": 761
+    },
+    {
+      "path": "detection/configs/PVT/mask_rcnn_pvt_m_fpn_1x_coco.py",
+      "sha": "ddcf2e9a0d6dbfa93922ac5c5a68a61fd15a9990",
+      "mode": "100644",
+      "bytes": 680
+    },
+    {
+      "path": "detection/configs/PVT/mask_rcnn_pvt_s_fpn_1x_coco.py",
+      "sha": "de2cb1cfe79c4cd366d7b6d318bbf05ce447669b",
+      "mode": "100644",
+      "bytes": 645
+    },
+    {
+      "path": "detection/configs/PVT/mask_rcnn_pvt_t_fpn_1x_coco.py",
+      "sha": "3840c7260c227685a59dac6ba7c4422d3eec7879",
+      "mode": "100644",
+      "bytes": 642
+    },
+    {
+      "path": "detection/configs/PVT/mask_rcnn_pvt_v2_b0_fpn_1x_coco.py",
+      "sha": "47582d492cfeee84821feff15bdf485e8a9484a8",
+      "mode": "100644",
+      "bytes": 644
+    },
+    {
+      "path": "detection/configs/PVT/mask_rcnn_pvt_v2_b1_fpn_1x_coco.py",
+      "sha": "68fbcb1321e11dd2389bb649c8bd2c8a1c1f255a",
+      "mode": "100644",
+      "bytes": 645
+    },
+    {
+      "path": "detection/configs/PVT/mask_rcnn_pvt_v2_b2_fpn_1x_coco.py",
+      "sha": "fb8bd5192e4a0df0121f1b7a8e54456f1fcbe23c",
+      "mode": "100644",
+      "bytes": 645
+    },
+    {
+      "path": "detection/configs/PVT/mask_rcnn_pvt_v2_b2_fpn_3x_mstrain.py",
+      "sha": "39bd4c624fc51f4206c07ffbb4228c6d6b2e6ded",
+      "mode": "100644",
+      "bytes": 2843
+    },
+    {
+      "path": "detection/configs/PVT/mask_rcnn_pvt_v2_b2_li_fpn_1x_coco.py",
+      "sha": "5fb7b1d0146dba98bbd695eff46b869f1f382708",
+      "mode": "100644",
+      "bytes": 654
+    },
+    {
+      "path": "detection/configs/PVT/mask_rcnn_pvt_v2_b2_li_fpn_3x_mstrain.py",
+      "sha": "607f617779215f1adf1417c5a59ca4562c6d30c0",
+      "mode": "100644",
+      "bytes": 3092
+    },
+    {
+      "path": "detection/configs/PVT/mask_rcnn_pvt_v2_b3_fpn_1x_coco.py",
+      "sha": "ea17797d347db655afb6655c115be80b5b7868a4",
+      "mode": "100644",
+      "bytes": 645
+    },
+    {
+      "path": "detection/configs/PVT/mask_rcnn_pvt_v2_b4_fpn_1x_coco.py",
+      "sha": "3033caf11797bc06ababd619d82769a79dd1dc72",
+      "mode": "100644",
+      "bytes": 729
+    },
+    {
+      "path": "detection/configs/PVT/mask_rcnn_pvt_v2_b5_fpn_1x_coco.py",
+      "sha": "9ddb3abcc1b2ff92fd32b24a836761f923215adc",
+      "mode": "100644",
+      "bytes": 729
+    },
+    {
+      "path": "detection/configs/PVT/retinanet_pvt_l_fpn_1x_coco.py",
+      "sha": "d6e5a270028632f49fbe2f44b5766efcce6c5023",
+      "mode": "100644",
+      "bytes": 910
+    },
+    {
+      "path": "detection/configs/PVT/retinanet_pvt_m_fpn_1x_coco.py",
+      "sha": "0e3faa125ee7b64ba666996da494dc2df4be2b07",
+      "mode": "100644",
+      "bytes": 696
+    },
+    {
+      "path": "detection/configs/PVT/retinanet_pvt_s_fpn_1x_coco.py",
+      "sha": "bfb7cffb532773238739f0b097518dfce6ad611c",
+      "mode": "100644",
+      "bytes": 693
+    },
+    {
+      "path": "detection/configs/PVT/retinanet_pvt_s_fpn_1x_coco_640.py",
+      "sha": "44190c18eb54a1f8830f5da46806212a4965604b",
+      "mode": "100644",
+      "bytes": 2355
+    },
+    {
+      "path": "detection/configs/PVT/retinanet_pvt_t_fpn_1x_coco.py",
+      "sha": "6cd6e8141adebed5c7bbb6479e1b3c79d3f16ab8",
+      "mode": "100644",
+      "bytes": 690
+    },
+    {
+      "path": "detection/configs/PVT/retinanet_pvt_v2_b0_fpn_1x_coco.py",
+      "sha": "34d0ec8e32f774d1260c4734a14e852256ba6ea8",
+      "mode": "100644",
+      "bytes": 704
+    },
+    {
+      "path": "detection/configs/PVT/retinanet_pvt_v2_b1_fpn_1x_coco.py",
+      "sha": "d747b1ef8a1b598eb0ab93da17a3ad4d8399e2d0",
+      "mode": "100644",
+      "bytes": 705
+    },
+    {
+      "path": "detection/configs/PVT/retinanet_pvt_v2_b2_fpn_1x_coco.py",
+      "sha": "ded8bd6998cb7a408b86b4bc8b4a09abae3f3f7e",
+      "mode": "100644",
+      "bytes": 705
+    },
+    {
+      "path": "detection/configs/PVT/retinanet_pvt_v2_b2_li_fpn_1x_coco.py",
+      "sha": "2e8f4c9ccf2eebe827658a357e1c89606be223b4",
+      "mode": "100644",
+      "bytes": 714
+    },
+    {
+      "path": "detection/configs/PVT/retinanet_pvt_v2_b3_fpn_1x_coco.py",
+      "sha": "2b90c185d4f76d0d3f9eeb562d960851462e5620",
+      "mode": "100644",
+      "bytes": 705
+    },
+    {
+      "path": "detection/configs/PVT/retinanet_pvt_v2_b4_fpn_1x_coco.py",
+      "sha": "d748e9f16dc4ee6c0c8572f22c0f8533a516dd0d",
+      "mode": "100644",
+      "bytes": 788
+    },
+    {
+      "path": "detection/configs/PVT/retinanet_pvt_v2_b5_fpn_1x_coco.py",
+      "sha": "1623efb45a4752d52dcabe89cc3b815eb67bc47c",
+      "mode": "100644",
+      "bytes": 789
+    },
+    {
+      "path": "detection/configs/PVT/sparse_rcnn_pvt_v2_b2_fpn_300_proposals_crop_mstrain_480-800_3x_coco.py",
+      "sha": "1c3af8b980375785b361c0078e3e12131203e9fc",
+      "mode": "100644",
+      "bytes": 5121
+    },
+    {
+      "path": "detection/configs/PVT/sparse_rcnn_pvt_v2_b2_li_fpn_300_proposals_crop_mstrain_480-800_3x_coco.py",
+      "sha": "b14d846cf249b8bb094c0102f8f72f9e036f9119",
+      "mode": "100644",
+      "bytes": 5124
+    },
+    {
+      "path": "detection/configs/_base_/datasets/cityscapes_detection.py",
+      "sha": "e341b59d6fa6265c2d17dc32aae2341871670a3d",
+      "mode": "100644",
+      "bytes": 1937
+    },
+    {
+      "path": "detection/configs/_base_/datasets/cityscapes_instance.py",
+      "sha": "4e3c34e2c85b4fc2ba854e1b409af70dc2c34e94",
+      "mode": "100644",
+      "bytes": 1963
+    },
+    {
+      "path": "detection/configs/_base_/datasets/coco_detection.py",
+      "sha": "149f590bb45fa65c29fd4c005e4a237d7dd2e117",
+      "mode": "100644",
+      "bytes": 1711
+    },
+    {
+      "path": "detection/configs/_base_/datasets/coco_instance.py",
+      "sha": "9901a858414465d19d8ec6ced316b460166176b4",
+      "mode": "100644",
+      "bytes": 1737
+    },
+    {
+      "path": "detection/configs/_base_/datasets/coco_instance_semantic.py",
+      "sha": "6c8bf07b278f615e7ff5e67490d7a92068574b5b",
+      "mode": "100644",
+      "bytes": 1922
+    },
+    {
+      "path": "detection/configs/_base_/datasets/deepfashion.py",
+      "sha": "308b4b2ac4d9e3516ba4a57e9d3b6af91e97f24b",
+      "mode": "100644",
+      "bytes": 1888
+    },
+    {
+      "path": "detection/configs/_base_/datasets/lvis_v0.5_instance.py",
+      "sha": "207e0053c24d73e05e78c764d05e65c102675320",
+      "mode": "100644",
+      "bytes": 786
+    },
+    {
+      "path": "detection/configs/_base_/datasets/lvis_v1_instance.py",
+      "sha": "be791edd79495dce88d010eea63e33d398f242b0",
+      "mode": "100644",
+      "bytes": 736
+    },
+    {
+      "path": "detection/configs/_base_/datasets/voc0712.py",
+      "sha": "ae09acdd5c9580217815300abbad9f08b71b37ed",
+      "mode": "100644",
+      "bytes": 1916
+    },
+    {
+      "path": "detection/configs/_base_/datasets/wider_face.py",
+      "sha": "d1d649be42bca2955fb56a784fe80bcc2fdce4e1",
+      "mode": "100644",
+      "bytes": 2011
+    },
+    {
+      "path": "detection/configs/_base_/default_runtime.py",
+      "sha": "55097c5b242da66c9735c0b45cd84beefab487b1",
+      "mode": "100644",
+      "bytes": 368
+    },
+    {
+      "path": "detection/configs/_base_/models/cascade_mask_rcnn_pvtv2_b2_fpn.py",
+      "sha": "3c20bf919e82700977696b10687cb839b09a6cba",
+      "mode": "100644",
+      "bytes": 6822
+    },
+    {
+      "path": "detection/configs/_base_/models/cascade_mask_rcnn_r50_fpn.py",
+      "sha": "9ef6673c2d08f3c43a96cf08ce1710b19865acd4",
+      "mode": "100644",
+      "bytes": 6912
+    },
+    {
+      "path": "detection/configs/_base_/models/cascade_rcnn_r50_fpn.py",
+      "sha": "cde2a96c41b49d463a480e505ff5abe04a68db32",
+      "mode": "100644",
+      "bytes": 6287
+    },
+    {
+      "path": "detection/configs/_base_/models/fast_rcnn_r50_fpn.py",
+      "sha": "1099165b2a7a7af5cee60cf757ef674e768c6a8a",
+      "mode": "100644",
+      "bytes": 2022
+    },
+    {
+      "path": "detection/configs/_base_/models/faster_rcnn_r50_caffe_c4.py",
+      "sha": "6e18f71b31b9fb85a6ca7a6b05ff4d2313951750",
+      "mode": "100644",
+      "bytes": 3631
+    },
+    {
+      "path": "detection/configs/_base_/models/faster_rcnn_r50_caffe_dc5.py",
+      "sha": "5089f0e33a5736a34435c6a3f37b996c32542c8c",
+      "mode": "100644",
+      "bytes": 3416
+    },
+    {
+      "path": "detection/configs/_base_/models/faster_rcnn_r50_fpn.py",
+      "sha": "c67137e93d943fee65314682620667a5eb971c23",
+      "mode": "100644",
+      "bytes": 3594
+    },
+    {
+      "path": "detection/configs/_base_/models/mask_rcnn_r50_caffe_c4.py",
+      "sha": "eaae1342f4aaa7015510d51bb4f12500a8a6b81d",
+      "mode": "100644",
+      "bytes": 3998
+    },
+    {
+      "path": "detection/configs/_base_/models/mask_rcnn_r50_fpn.py",
+      "sha": "6fc7908249e013376b343c5fc136cbbe5ff29390",
+      "mode": "100644",
+      "bytes": 4016
+    },
+    {
+      "path": "detection/configs/_base_/models/retinanet_r50_fpn.py",
+      "sha": "f3b97b30bc6e343453df22ab1fc444fcf8d4168f",
+      "mode": "100644",
+      "bytes": 1729
+    },
+    {
+      "path": "detection/configs/_base_/models/rpn_r50_caffe_c4.py",
+      "sha": "9c32a55ddaa88812c8020872c33502122c409041",
+      "mode": "100644",
+      "bytes": 1725
+    },
+    {
+      "path": "detection/configs/_base_/models/rpn_r50_fpn.py",
+      "sha": "b9b7618371d62bf13548cb71510c6d01148fbf2e",
+      "mode": "100644",
+      "bytes": 1769
+    },
+    {
+      "path": "detection/configs/_base_/models/ssd300.py",
+      "sha": "ef5cd7275584a15bf9e8e43f498a4c3a613d368b",
+      "mode": "100644",
+      "bytes": 1529
+    },
+    {
+      "path": "detection/configs/_base_/schedules/schedule_1x.py",
+      "sha": "13b3783cbbe93b6c32bc415dc50f633dffa4aec7",
+      "mode": "100644",
+      "bytes": 319
+    },
+    {
+      "path": "detection/configs/_base_/schedules/schedule_20e.py",
+      "sha": "00e859022156dcbef6501c04d03f335639f2c1f6",
+      "mode": "100644",
+      "bytes": 320
+    },
+    {
+      "path": "detection/configs/_base_/schedules/schedule_2x.py",
+      "sha": "69dc9ee8080649ce3646b5775b0ca2e9c863d0f5",
+      "mode": "100644",
+      "bytes": 320
+    },
+    {
+      "path": "detection/demo.py",
+      "sha": "e8080ef32bff92b90d0b634cc2bf570ce5728e72",
+      "mode": "100644",
+      "bytes": 1503
+    },
+    {
+      "path": "detection/dist_test.sh",
+      "sha": "3c74ec6ecd1f08049a3234f2562f8be7107ed6ec",
+      "mode": "100644",
+      "bytes": 272
+    },
+    {
+      "path": "detection/dist_train.sh",
+      "sha": "d935568ec7a7e15a66d529a220c0a5da2c54c819",
+      "mode": "100644",
+      "bytes": 229
+    },
+    {
+      "path": "detection/get_flops.py",
+      "sha": "45734b2fef3985277f12b73b94a6e7a07fd2390d",
+      "mode": "100644",
+      "bytes": 4701
+    },
+    {
+      "path": "detection/mmcv_custom/runner/checkpoint.py",
+      "sha": "8cd89bd2f4496fbaddb738078777d4fdec229aa0",
+      "mode": "100644",
+      "bytes": 2882
+    },
+    {
+      "path": "detection/mmcv_custom/runner/epoch_based_runner.py",
+      "sha": "7cdf3fa05639f7fde652090be9dbf78b48790744",
+      "mode": "100644",
+      "bytes": 3956
+    },
+    {
+      "path": "detection/mmcv_custom/runner/optimizer.py",
+      "sha": "8de917db32058f66f6fae357eb9b8f75841aa559",
+      "mode": "100644",
+      "bytes": 1157
+    },
+    {
+      "path": "detection/mmdet_custom/apis/train.py",
+      "sha": "53ea583d5b59e55f9b930c5e3c45d85067208c4e",
+      "mode": "100644",
+      "bytes": 6922
+    },
+    {
+      "path": "detection/pvt.py",
+      "sha": "7d177d99d0560e925ffb5078b081c01c9585fe25",
+      "mode": "100644",
+      "bytes": 11180
+    },
+    {
+      "path": "detection/pvt_v2.py",
+      "sha": "5a7361c96eab35ea25d21564799133e9cd4858ee",
+      "mode": "100644",
+      "bytes": 16216
+    },
+    {
+      "path": "detection/test.py",
+      "sha": "fd56cfb1491e00af70e2768fd4886d9919bbcffb",
+      "mode": "100644",
+      "bytes": 9338
+    },
+    {
+      "path": "detection/train.py",
+      "sha": "a41f63c48bf21e057bcc2383f4c921a59d6fff5f",
+      "mode": "100644",
+      "bytes": 7111
+    },
+    {
+      "path": "imagenet/README.md",
+      "sha": "4deb76c29901d6504e6b98d41e60be9519dcfdcd",
+      "mode": "100644",
+      "bytes": 2571
+    },
+    {
+      "path": "imagenet/autoatten/operators/__init__.py",
+      "sha": "1e54adc74183f5c36661684e2bfcde0510009ee5",
+      "mode": "100644",
+      "bytes": 94
+    },
+    {
+      "path": "imagenet/autoatten/operators/binary_ops.py",
+      "sha": "b5b8639f548d9f260836781ee3089c1062821a37",
+      "mode": "100644",
+      "bytes": 4382
+    },
+    {
+      "path": "imagenet/autoatten/operators/graph_ops.py",
+      "sha": "9f52d412d8851fa582b9fe4033dfa172c8bb22c9",
+      "mode": "100644",
+      "bytes": 8738
+    },
+    {
+      "path": "imagenet/autoatten/operators/unary_ops.py",
+      "sha": "0119027ac11d4e383bda6f6baa80fae5b712a1ea",
+      "mode": "100644",
+      "bytes": 6724
+    },
+    {
+      "path": "imagenet/cfgs/autoformer/autoatten_Trial-105_autoformer_t.yaml",
+      "sha": "baf82bb82b462d59166057c35ec4cffd031cbace",
+      "mode": "100644",
+      "bytes": 388
+    },
+    {
+      "path": "imagenet/cfgs/cswin/autoatten_Trial-105_cswin_b.yaml",
+      "sha": "06a6a90ad0547c84b63180aac2cdb4197cf8dc72",
+      "mode": "100644",
+      "bytes": 426
+    },
+    {
+      "path": "imagenet/cfgs/cswin/autoatten_Trial-105_cswin_b_384.yaml",
+      "sha": "2b507ec81d64da4090647c96d74f27263dcb8e3e",
+      "mode": "100644",
+      "bytes": 464
+    },
+    {
+      "path": "imagenet/cfgs/cswin/autoatten_Trial-105_cswin_s.yaml",
+      "sha": "4177e1d84b09f15d228bd43caa7bf1d4ed8ac3d6",
+      "mode": "100644",
+      "bytes": 430
+    },
+    {
+      "path": "imagenet/cfgs/cswin/autoatten_Trial-105_cswin_t.yaml",
+      "sha": "3cb63f51d48291eee7634f91f4edd72cb7428ffe",
+      "mode": "100644",
+      "bytes": 428
+    },
+    {
+      "path": "imagenet/cfgs/cswin/autoatten_Trial-140_cswin_b.yaml",
+      "sha": "35c29358b60a028ad15d55a26162201f24980acb",
+      "mode": "100644",
+      "bytes": 423
+    },
+    {
+      "path": "imagenet/cfgs/cswin/autoatten_Trial-140_cswin_b_384.yaml",
+      "sha": "79a98052b45b88b85d9df330c539c6c057dc9921",
+      "mode": "100644",
+      "bytes": 461
+    },
+    {
+      "path": "imagenet/cfgs/cswin/autoatten_Trial-140_cswin_s.yaml",
+      "sha": "46cc399729e8679a71b6b8fac26f34ecc4ec03a7",
+      "mode": "100644",
+      "bytes": 427
+    },
+    {
+      "path": "imagenet/cfgs/cswin/autoatten_Trial-140_cswin_t.yaml",
+      "sha": "9af16dc0c4097013f723b9b84628f8686502f020",
+      "mode": "100644",
+      "bytes": 425
+    },
+    {
+      "path": "imagenet/cfgs/deit/autoatten_Trial-105_deit_b.yaml",
+      "sha": "b393bd2470e2368e800f061774ede12539f97090",
+      "mode": "100644",
+      "bytes": 196
+    },
+    {
+      "path": "imagenet/cfgs/deit/autoatten_Trial-105_deit_s.yaml",
+      "sha": "214cbc94745a587cdb3918baf2a5d72128ff33fc",
+      "mode": "100644",
+      "bytes": 198
+    },
+    {
+      "path": "imagenet/cfgs/deit/autoatten_Trial-105_deit_t.yaml",
+      "sha": "6e5d7de8dbf8f603ef49d1c8e95d48bea4026978",
+      "mode": "100644",
+      "bytes": 220
+    },
+    {
+      "path": "imagenet/cfgs/pvt/autoatten_Trial-105_pvt_b.yaml",
+      "sha": "806236981b41f2eeb3bdf22ceabeb2e33f8cfc14",
+      "mode": "100644",
+      "bytes": 411
+    },
+    {
+      "path": "imagenet/cfgs/pvt/autoatten_Trial-105_pvt_m.yaml",
+      "sha": "1570878fb5af2e09b32e8300e0a03c736f244df9",
+      "mode": "100644",
+      "bytes": 415
+    },
+    {
+      "path": "imagenet/cfgs/pvt/autoatten_Trial-105_pvt_s.yaml",
+      "sha": "937c4ac1daa0328822b75de7ef5c34379cdebe5f",
+      "mode": "100644",
+      "bytes": 413
+    },
+    {
+      "path": "imagenet/cfgs/pvt/autoatten_Trial-105_pvt_t.yaml",
+      "sha": "74165c980a65720a48d2c0bd7a17b820af5b19e8",
+      "mode": "100644",
+      "bytes": 411
+    },
+    {
+      "path": "imagenet/cfgs/swin/autoatten_Trial-105_swin_b.yaml",
+      "sha": "9ac79fd67eaa719e9f2c17976095d82b54e4d02a",
+      "mode": "100644",
+      "bytes": 346
+    },
+    {
+      "path": "imagenet/cfgs/swin/autoatten_Trial-105_swin_b_384.yaml",
+      "sha": "c147f2d1b533618fc3181085570d2f08ffe8ddf8",
+      "mode": "100644",
+      "bytes": 498
+    },
+    {
+      "path": "imagenet/cfgs/swin/autoatten_Trial-105_swin_s.yaml",
+      "sha": "e465ce2981508c8b7339c0fd9a9f2a66811bbbd7",
+      "mode": "100644",
+      "bytes": 322
+    },
+    {
+      "path": "imagenet/cfgs/swin/autoatten_Trial-105_swin_t.yaml",
+      "sha": "6421c685414a1e785b94b7ef5ee278ab372920b8",
+      "mode": "100644",
+      "bytes": 320
+    },
+    {
+      "path": "imagenet/config.py",
+      "sha": "68862eb53f4ab1d7c66be9fce014e2701c6137ac",
+      "mode": "100644",
+      "bytes": 8453
+    },
+    {
+      "path": "imagenet/data/__init__.py",
+      "sha": "70c633ce61849c1600e3effbd1bf46f29f29cb80",
+      "mode": "100644",
+      "bytes": 31
+    },
+    {
+      "path": "imagenet/data/build.py",
+      "sha": "18de1cbde1f228bbfd9d991445d36d966ea8c8b4",
+      "mode": "100644",
+      "bytes": 4826
+    },
+    {
+      "path": "imagenet/data/cached_image_folder.py",
+      "sha": "79db42d689716fb702bb4d7b600ab1f3de4be7ce",
+      "mode": "100644",
+      "bytes": 8988
+    },
+    {
+      "path": "imagenet/data/samplers.py",
+      "sha": "596e220990c36f79373c3a96d5c5a25a45284e2f",
+      "mode": "100644",
+      "bytes": 781
+    },
+    {
+      "path": "imagenet/data/zipreader.py",
+      "sha": "060bc46a7608c2e047a8d6c66bde7a472604efc9",
+      "mode": "100644",
+      "bytes": 3333
+    },
+    {
+      "path": "imagenet/logger.py",
+      "sha": "8487537d51577a51583904f51abb712d1a9fb9a5",
+      "mode": "100644",
+      "bytes": 1439
+    },
+    {
+      "path": "imagenet/lr_scheduler.py",
+      "sha": "653a35328d7f9aaaf6befcc4e69d6adc43d5101e",
+      "mode": "100644",
+      "bytes": 3525
+    },
+    {
+      "path": "imagenet/main.py",
+      "sha": "ebd77e2fa82df398e6f3c81d838a9a5878a35367",
+      "mode": "100644",
+      "bytes": 12759
+    },
+    {
+      "path": "imagenet/main_ema.py",
+      "sha": "ae4a20dd061d3b49ea8b44a58b6723856c46f6f4",
+      "mode": "100644",
+      "bytes": 15083
+    },
+    {
+      "path": "imagenet/models/AT_105_pvt_bias.py",
+      "sha": "0956bb827b4b5b064c7ce9d5468041a8223f926b",
+      "mode": "100644",
+      "bytes": 16688
+    },
+    {
+      "path": "imagenet/models/__init__.py",
+      "sha": "2d9c65e39f0fb592bd09ebd5eaba754c5a8f192e",
+      "mode": "100644",
+      "bytes": 30
+    },
+    {
+      "path": "imagenet/models/autoatten_autoformer.py",
+      "sha": "758a5465e09791f71ae41700e2da732b63b1b523",
+      "mode": "100644",
+      "bytes": 13635
+    },
+    {
+      "path": "imagenet/models/autoatten_cswin.py",
+      "sha": "90999f1fb5e311a0c7c1ed7cdb42478567abb3f1",
+      "mode": "100644",
+      "bytes": 21671
+    },
+    {
+      "path": "imagenet/models/autoatten_deit.py",
+      "sha": "870b0a03ff08550786f107feb88611fae3e0b6d1",
+      "mode": "100644",
+      "bytes": 30486
+    },
+    {
+      "path": "imagenet/models/autoatten_deit_bias.py",
+      "sha": "bfa6cd8e26579b73cbc837ab522981b7d6e7dd37",
+      "mode": "100644",
+      "bytes": 32241
+    },
+    {
+      "path": "imagenet/models/autoatten_pvt.py",
+      "sha": "b12027045c7fcb348a997c9fc06c042ba251bbf0",
+      "mode": "100644",
+      "bytes": 14279
+    },
+    {
+      "path": "imagenet/models/autoatten_swin.py",
+      "sha": "89923beeb4b1cf5a9ca538337b109aca94b75325",
+      "mode": "100644",
+      "bytes": 29154
+    },
+    {
+      "path": "imagenet/models/autoatten_swin_bias.py",
+      "sha": "f1d15db538461e687fcfad77c43d6138b5d26d46",
+      "mode": "100644",
+      "bytes": 31393
+    },
+    {
+      "path": "imagenet/models/build.py",
+      "sha": "baff9429e7d18a1167e4e7784a8070feed73b1f3",
+      "mode": "100644",
+      "bytes": 6296
+    },
+    {
+      "path": "imagenet/models/deit.py",
+      "sha": "16fd9ca989a51115abf0c8a7305eee07101404aa",
+      "mode": "100644",
+      "bytes": 42766
+    },
+    {
+      "path": "imagenet/optimizer.py",
+      "sha": "2b65ecf30cad4a6f1c198ecc32116a85fdbce350",
+      "mode": "100644",
+      "bytes": 2915
+    },
+    {
+      "path": "imagenet/temp.py",
+      "sha": "686b8970b68d092d27e07711cd7f83baed585df8",
+      "mode": "100644",
+      "bytes": 4684
+    },
+    {
+      "path": "imagenet/utils.py",
+      "sha": "4e64cbb764ea825a547e385b4ea9a32fb9f8659a",
+      "mode": "100644",
+      "bytes": 11479
+    },
+    {
+      "path": "imagenet/utils_ema.py",
+      "sha": "ecc41429b1e0104ebee1891b47555a970d4110e6",
+      "mode": "100644",
+      "bytes": 12798
+    },
+    {
+      "path": "segmentation/README.md",
+      "sha": "87cfb2f8f0970314a2245a4a9edc9cbd070441a5",
+      "mode": "100644",
+      "bytes": 565
+    },
+    {
+      "path": "segmentation/agent_pvt.py",
+      "sha": "d9b9f2f529bd5b02d80529791fce8bbe0bbe952a",
+      "mode": "100644",
+      "bytes": 17452
+    },
+    {
+      "path": "segmentation/align_resize.py",
+      "sha": "6c95449d2022d000e778915c5d5ba3ea462206b0",
+      "mode": "100644",
+      "bytes": 9186
+    },
+    {
+      "path": "segmentation/autoatten/operators/__init__.py",
+      "sha": "1e54adc74183f5c36661684e2bfcde0510009ee5",
+      "mode": "100644",
+      "bytes": 94
+    },
+    {
+      "path": "segmentation/autoatten/operators/binary_ops.py",
+      "sha": "b5b8639f548d9f260836781ee3089c1062821a37",
+      "mode": "100644",
+      "bytes": 4382
+    },
+    {
+      "path": "segmentation/autoatten/operators/graph_ops.py",
+      "sha": "9f52d412d8851fa582b9fe4033dfa172c8bb22c9",
+      "mode": "100644",
+      "bytes": 8738
+    },
+    {
+      "path": "segmentation/autoatten/operators/unary_ops.py",
+      "sha": "0119027ac11d4e383bda6f6baa80fae5b712a1ea",
+      "mode": "100644",
+      "bytes": 6724
+    },
+    {
+      "path": "segmentation/autoatten_pvt.py",
+      "sha": "3632cfa0b94dcb9f6da7c80572412d7f88899c54",
+      "mode": "100644",
+      "bytes": 14872
+    },
+    {
+      "path": "segmentation/configs/_base_/datasets/ade20k.py",
+      "sha": "b962c226a33c865362796fcae4d111895bfb2410",
+      "mode": "100644",
+      "bytes": 2547
+    },
+    {
+      "path": "segmentation/configs/_base_/datasets/ade20k_std.py",
+      "sha": "17edd9c779b664fa770e3fd8110bb2121075a33a",
+      "mode": "100644",
+      "bytes": 2411
+    },
+    {
+      "path": "segmentation/configs/_base_/default_runtime.py",
+      "sha": "b564cc4e7e7d9a67dacaaddecb100e4d8f5c005b",
+      "mode": "100644",
+      "bytes": 321
+    },
+    {
+      "path": "segmentation/configs/_base_/models/fpn_r50.py",
+      "sha": "86ab327db92e44c14822d65f1c9277cb007f17c1",
+      "mode": "100644",
+      "bytes": 1056
+    },
+    {
+      "path": "segmentation/configs/_base_/models/ham_van.py",
+      "sha": "086f2fa7ff76142c5c8db42a0896342a7b808558",
+      "mode": "100644",
+      "bytes": 1099
+    },
+    {
+      "path": "segmentation/configs/_base_/models/light_ham_van.py",
+      "sha": "1a8eb32fde1dff827e29fc7e014d378a43454f50",
+      "mode": "100644",
+      "bytes": 737
+    },
+    {
+      "path": "segmentation/configs/_base_/models/upernet_swin.py",
+      "sha": "530d50807da08feea5597976e0a90a895085cd3b",
+      "mode": "100644",
+      "bytes": 1395
+    },
+    {
+      "path": "segmentation/configs/_base_/models/upernet_van.py",
+      "sha": "a0ae7605f8ae81f88fd1beb75ec2dd2265d6ecb9",
+      "mode": "100644",
+      "bytes": 1059
+    },
+    {
+      "path": "segmentation/configs/_base_/schedules/schedule_160k.py",
+      "sha": "39630f215bd5b952407f8bbf1f0e6f91038767a5",
+      "mode": "100644",
+      "bytes": 397
+    },
+    {
+      "path": "segmentation/configs/_base_/schedules/schedule_20k.py",
+      "sha": "bf780a1b6f6521833c6a5859675147824efa599d",
+      "mode": "100644",
+      "bytes": 379
+    },
+    {
+      "path": "segmentation/configs/_base_/schedules/schedule_40k.py",
+      "sha": "cdbf841abcb26eed87bf76ab816aff4bae0630ee",
+      "mode": "100644",
+      "bytes": 379
+    },
+    {
+      "path": "segmentation/configs/_base_/schedules/schedule_80k.py",
+      "sha": "c190cee6bdc7922b688ea75dc8f152fa15c24617",
+      "mode": "100644",
+      "bytes": 379
+    },
+    {
+      "path": "segmentation/configs/ham/hamnet_light_van_base_512x512_160k_ade20k.py",
+      "sha": "6dbdd451e4c6a39a7bc9451d561672f3023fad7f",
+      "mode": "100644",
+      "bytes": 1169
+    },
+    {
+      "path": "segmentation/configs/ham/hamnet_light_van_huge_512x512_160k_ade20k.py",
+      "sha": "c76dfab8189ac08ef58b88229c4c3231801bc527",
+      "mode": "100644",
+      "bytes": 1196
+    },
+    {
+      "path": "segmentation/configs/ham/hamnet_light_van_large_512x512_160k_ade20k.py",
+      "sha": "cab0defe0185a33d5fd07915e749018749d8abe4",
+      "mode": "100644",
+      "bytes": 1199
+    },
+    {
+      "path": "segmentation/configs/ham/hamnet_light_van_small_512x512_160k_ade20k.py",
+      "sha": "b30aeb37ac0c14044cc817ac7219ba3cd8f15bb7",
+      "mode": "100644",
+      "bytes": 1171
+    },
+    {
+      "path": "segmentation/configs/ham/hamnet_light_van_tiny_512x512_160k_ade20k.py",
+      "sha": "6f2453cff4219478c7526f483d050a23b95b8b19",
+      "mode": "100644",
+      "bytes": 1158
+    },
+    {
+      "path": "segmentation/configs/ham/hamnet_light_van_tiny_d256_512x512_160k_ade20k.py",
+      "sha": "8eda432bdf315861a4f722c40f3b74cc9fd69cb6",
+      "mode": "100644",
+      "bytes": 1214
+    },
+    {
+      "path": "segmentation/configs/ham/hamnet_van_base_512x512_160k_ade20k.py",
+      "sha": "7c32f5ac44cfc82120bf56def1e42de07f1240e5",
+      "mode": "100644",
+      "bytes": 1186
+    },
+    {
+      "path": "segmentation/configs/ham/hamnet_van_large_512x512_160k_ade20k.py",
+      "sha": "216f285c045b68c7c791a95245827765f205b363",
+      "mode": "100644",
+      "bytes": 1235
+    },
+    {
+      "path": "segmentation/configs/ham/hamnet_van_small_512x512_160k_ade20k.py",
+      "sha": "4dc034c8b38720610aed6259766f184de534c7a9",
+      "mode": "100644",
+      "bytes": 1188
+    },
+    {
+      "path": "segmentation/configs/ham/hamnet_van_tiny_512x512_160k_ade20k.py",
+      "sha": "c666621f2d86b4b194dfedcd54c9a41cab2f3577",
+      "mode": "100644",
+      "bytes": 1150
+    },
+    {
+      "path": "segmentation/configs/sem_fpn/AutoAtten-PVT/fpn_autoatten_pvt_s_ade20k_40k.py",
+      "sha": "f9c2d5350dab8f0adc3e36937605d350a6dca0d3",
+      "mode": "100644",
+      "bytes": 1736
+    },
+    {
+      "path": "segmentation/configs/sem_fpn/AutoAtten-PVT/fpn_autoatten_pvt_t_ade20k_40k.py",
+      "sha": "590fd8c14821172c422491bfbb33f989e3c9674e",
+      "mode": "100644",
+      "bytes": 1929
+    },
+    {
+      "path": "segmentation/configs/sem_fpn/PVT/fpn_pvt_l_ade20k_40k.py",
+      "sha": "e4c0ab1021109e1d615f69045fc4151b2e2f0d3a",
+      "mode": "100644",
+      "bytes": 992
+    },
+    {
+      "path": "segmentation/configs/sem_fpn/PVT/fpn_pvt_m_ade20k_40k.py",
+      "sha": "e3fc12720c8a566222c29e30a18a199b771a7237",
+      "mode": "100644",
+      "bytes": 995
+    },
+    {
+      "path": "segmentation/configs/sem_fpn/PVT/fpn_pvt_s_ade20k_40k.py",
+      "sha": "6e2a0bbe86438a2a8560210592870ed9fc6a6f33",
+      "mode": "100644",
+      "bytes": 992
+    },
+    {
+      "path": "segmentation/configs/sem_fpn/PVT/fpn_pvt_t_ade20k_40k.py",
+      "sha": "d4bed8c6e2477e99a1c220c70d3997f51db38a15",
+      "mode": "100644",
+      "bytes": 1002
+    },
+    {
+      "path": "segmentation/configs/sem_fpn/fpn_r101_512x512_40k_ade20k.py",
+      "sha": "d203b7e4f6a3be0757a1ef5ecb1c374de72a89c0",
+      "mode": "100644",
+      "bytes": 123
+    },
+    {
+      "path": "segmentation/configs/sem_fpn/fpn_r18_512x512_40k_ade20k.py",
+      "sha": "c627de7f467c6a412fcd93632c8f1a1710d09768",
+      "mode": "100644",
+      "bytes": 191
+    },
+    {
+      "path": "segmentation/configs/sem_fpn/fpn_r50_512x512_40k_ade20k.py",
+      "sha": "741f09b169ddaee4b960820019d37e6f7fa0f886",
+      "mode": "100644",
+      "bytes": 681
+    },
+    {
+      "path": "segmentation/configs/sem_fpn/fpn_x101324d_512x512_40k_ade20k.py",
+      "sha": "972376ab726ddab5821717d55a709f0aee461e06",
+      "mode": "100644",
+      "bytes": 249
+    },
+    {
+      "path": "segmentation/configs/sem_fpn/fpn_x101644d_512x512_40k_ade20k.py",
+      "sha": "945a04f2cb7adf7547ca224963e3ac4f7c47e8bb",
+      "mode": "100644",
+      "bytes": 249
+    },
+    {
+      "path": "segmentation/configs/upernet/upernet_van_base_512x512_160k_ade20k.py",
+      "sha": "83b516698a13e4bdc1d1eda1a6a50e34dda99b8b",
+      "mode": "100644",
+      "bytes": 1202
+    },
+    {
+      "path": "segmentation/configs/upernet/upernet_van_large_512x512_160k_ade20k.py",
+      "sha": "cb71b631d8d4a1c7b37fb3e3f165159e7b17021f",
+      "mode": "100644",
+      "bytes": 1203
+    },
+    {
+      "path": "segmentation/configs/upernet/upernet_van_small_512x512_160k_ade20k.py",
+      "sha": "362b5d5035fefad6a15e48ab86a9662da52b0dfb",
+      "mode": "100644",
+      "bytes": 1199
+    },
+    {
+      "path": "segmentation/configs/upernet/upernet_van_tiny_512x512_160k_ade20k.py",
+      "sha": "d5efd5e6d24e9e647a03319d0a4a54ead243d503",
+      "mode": "100644",
+      "bytes": 1163
+    },
+    {
+      "path": "segmentation/demo.py",
+      "sha": "ea1a50ee58657879c8895a6262c56e0a4fe42138",
+      "mode": "100644",
+      "bytes": 1932
+    },
+    {
+      "path": "segmentation/dist_test.sh",
+      "sha": "5ad962131bf1434655c7db2c21c60278aa5e4ebd",
+      "mode": "100644",
+      "bytes": 243
+    },
+    {
+      "path": "segmentation/dist_train.sh",
+      "sha": "1176ee80d0efe5066eaa9c8b6011fe3e873e704c",
+      "mode": "100644",
+      "bytes": 219
+    },
+    {
+      "path": "segmentation/get_flops.py",
+      "sha": "09bff47f8f2fd6163d8d3f2dcb38bea9fe41ed46",
+      "mode": "100644",
+      "bytes": 1658
+    },
+    {
+      "path": "segmentation/mmseg/.mim/configs",
+      "sha": "5992d109cbbe3360c4afb3bfbc50a633ae97993b",
+      "mode": "100644",
+      "bytes": 13
+    },
+    {
+      "path": "segmentation/mmseg/.mim/model-index.yml",
+      "sha": "a18c0b389b4ffedeea207c4fdb519ad96dfa0788",
+      "mode": "100644",
+      "bytes": 21
+    },
+    {
+      "path": "segmentation/mmseg/.mim/tools",
+      "sha": "31941e941dcc86b0c1236dcb9acb0577018ad91c",
+      "mode": "100644",
+      "bytes": 11
+    },
+    {
+      "path": "segmentation/mmseg/__init__.py",
+      "sha": "6c7408036f96e7700041d66fb006a5c9584f304d",
+      "mode": "100644",
+      "bytes": 1941
+    },
+    {
+      "path": "segmentation/mmseg/apis/__init__.py",
+      "sha": "c6881805330b61eecc632ac7e93d94cf83dab6cc",
+      "mode": "100644",
+      "bytes": 489
+    },
+    {
+      "path": "segmentation/mmseg/apis/inference.py",
+      "sha": "906943804d1ed7b7dce29064204d6d8a3977b23f",
+      "mode": "100644",
+      "bytes": 4630
+    },
+    {
+      "path": "segmentation/mmseg/apis/test.py",
+      "sha": "cc4fcc97975741697b7c99c32f66c47b6206f1a6",
+      "mode": "100644",
+      "bytes": 9246
+    },
+    {
+      "path": "segmentation/mmseg/apis/train.py",
+      "sha": "641a005fe332538c8feb32519eb76129221eb204",
+      "mode": "100644",
+      "bytes": 6373
+    },
+    {
+      "path": "segmentation/mmseg/core/__init__.py",
+      "sha": "402278618e29e0ca7ada950d6cb8f549702e84a5",
+      "mode": "100644",
+      "bytes": 174
+    },
+    {
+      "path": "segmentation/mmseg/core/evaluation/__init__.py",
+      "sha": "3d16d17e54222f006e32cd6b9e6ca323e3738f03",
+      "mode": "100644",
+      "bytes": 465
+    },
+    {
+      "path": "segmentation/mmseg/core/evaluation/class_names.py",
+      "sha": "447ed34bfb76edf4a53119c95b6f37ecb0379e2a",
+      "mode": "100644",
+      "bytes": 14858
+    },
+    {
+      "path": "segmentation/mmseg/core/evaluation/eval_hooks.py",
+      "sha": "952db3b0b410ecbe1999435c3ca8722034381ef7",
+      "mode": "100644",
+      "bytes": 4754
+    },
+    {
+      "path": "segmentation/mmseg/core/evaluation/metrics.py",
+      "sha": "a1c0908e155cf06f51c72f4cec27ad15a482d4eb",
+      "mode": "100644",
+      "bytes": 16077
+    },
+    {
+      "path": "segmentation/mmseg/core/seg/__init__.py",
+      "sha": "5206b96be6f87e99e8ae820bdd788444f4d255d9",
+      "mode": "100644",
+      "bytes": 220
+    },
+    {
+      "path": "segmentation/mmseg/core/seg/builder.py",
+      "sha": "1cecd347bffb6ab289f27e0f9bbab91c3a5d4bd8",
+      "mode": "100644",
+      "bytes": 301
+    },
+    {
+      "path": "segmentation/mmseg/core/seg/sampler/__init__.py",
+      "sha": "5a7648564adbfcdb3e66f640e4f9c61de6e215e1",
+      "mode": "100644",
+      "bytes": 198
+    },
+    {
+      "path": "segmentation/mmseg/core/seg/sampler/base_pixel_sampler.py",
+      "sha": "03672cd478a2e464cc734ae92686c86f219da0a9",
+      "mode": "100644",
+      "bytes": 332
+    },
+    {
+      "path": "segmentation/mmseg/core/seg/sampler/ohem_pixel_sampler.py",
+      "sha": "833a28768cd0bfddfc7ab59d3ba3cbe892b2fbb5",
+      "mode": "100644",
+      "bytes": 3539
+    },
+    {
+      "path": "segmentation/mmseg/core/utils/__init__.py",
+      "sha": "be9de558d42b1c42beed835382a4f9328bae7e81",
+      "mode": "100644",
+      "bytes": 103
+    },
+    {
+      "path": "segmentation/mmseg/core/utils/misc.py",
+      "sha": "282bb8d9698ebd19876d849f1e3fc2ee23e2d40d",
+      "mode": "100644",
+      "bytes": 419
+    },
+    {
+      "path": "segmentation/mmseg/datasets/__init__.py",
+      "sha": "5d42a11c262f4e9ec0a7843d9f32320fa6e213f7",
+      "mode": "100644",
+      "bytes": 1329
+    },
+    {
+      "path": "segmentation/mmseg/datasets/ade.py",
+      "sha": "db94cebd3bbaed1dfee0f9a80f5a164a862de84f",
+      "mode": "100644",
+      "bytes": 8358
+    },
+    {
+      "path": "segmentation/mmseg/datasets/builder.py",
+      "sha": "3529ab92281744aa1f9ba50575b0525403a10982",
+      "mode": "100644",
+      "bytes": 6868
+    },
+    {
+      "path": "segmentation/mmseg/datasets/chase_db1.py",
+      "sha": "7f14b2da0edfcbf2961314d43f6497cfc0e4e262",
+      "mode": "100644",
+      "bytes": 829
+    },
+    {
+      "path": "segmentation/mmseg/datasets/cityscapes.py",
+      "sha": "ed633d00db33789541284df0d2ec3187d4dd01a3",
+      "mode": "100644",
+      "bytes": 8469
+    },
+    {
+      "path": "segmentation/mmseg/datasets/coco_stuff.py",
+      "sha": "546a014284b803d63018442fa0e7cb12e8385d4d",
+      "mode": "100644",
+      "bytes": 6110
+    },
+    {
+      "path": "segmentation/mmseg/datasets/custom.py",
+      "sha": "fe29dcf9c08e45490b79946166828e3c4fb79fe6",
+      "mode": "100644",
+      "bytes": 17843
+    },
+    {
+      "path": "segmentation/mmseg/datasets/dark_zurich.py",
+      "sha": "efc088f31b7e07829b81a568de7318fd71c27b73",
+      "mode": "100644",
+      "bytes": 358
+    },
+    {
+      "path": "segmentation/mmseg/datasets/dataset_wrappers.py",
+      "sha": "1fb089f9f287f841d0a99f67ab840f28175c87ec",
+      "mode": "100644",
+      "bytes": 10339
+    },
+    {
+      "path": "segmentation/mmseg/datasets/drive.py",
+      "sha": "650991147c0217d3f1a957d4742be19521f0a2e3",
+      "mode": "100644",
+      "bytes": 819
+    },
+    {
+      "path": "segmentation/mmseg/datasets/hrf.py",
+      "sha": "e4e10aeafdfeec53ff69230c775cc1afb2216b93",
+      "mode": "100644",
+      "bytes": 795
+    },
+    {
+      "path": "segmentation/mmseg/datasets/isaid.py",
+      "sha": "2b63d9273d7ffe34903492adc0dcb3096f0ea30b",
+      "mode": "100644",
+      "bytes": 3244
+    },
+    {
+      "path": "segmentation/mmseg/datasets/isprs.py",
+      "sha": "5f23e1a9b61942361ed0811052700f85e5d0a1a0",
+      "mode": "100644",
+      "bytes": 827
+    },
+    {
+      "path": "segmentation/mmseg/datasets/loveda.py",
+      "sha": "90d654f625a0e5ea381c0fdb1ebb4cc6c921498f",
+      "mode": "100644",
+      "bytes": 3349
+    },
+    {
+      "path": "segmentation/mmseg/datasets/night_driving.py",
+      "sha": "a9289a27a41cc131e199e08821e65a8c56a7f20a",
+      "mode": "100644",
+      "bytes": 371
+    },
+    {
+      "path": "segmentation/mmseg/datasets/pascal_context.py",
+      "sha": "1e7a09d723aa300957ef5a27b9b922e16b253f4b",
+      "mode": "100644",
+      "bytes": 5250
+    },
+    {
+      "path": "segmentation/mmseg/datasets/pipelines/__init__.py",
+      "sha": "8256a6fe2f03a381ee62a0271411d5102caf8c43",
+      "mode": "100644",
+      "bytes": 952
+    },
+    {
+      "path": "segmentation/mmseg/datasets/pipelines/compose.py",
+      "sha": "30280c1332abc253434ae4e88271d73de2690ecb",
+      "mode": "100644",
+      "bytes": 1512
+    },
+    {
+      "path": "segmentation/mmseg/datasets/pipelines/formating.py",
+      "sha": "f6e53bfebe3e76412600361da01c36cb440bafd8",
+      "mode": "100644",
+      "bytes": 301
+    },
+    {
+      "path": "segmentation/mmseg/datasets/pipelines/formatting.py",
+      "sha": "4e057c1b8161148166d17cf339b4c04e3f31bc5f",
+      "mode": "100644",
+      "bytes": 9290
+    },
+    {
+      "path": "segmentation/mmseg/datasets/pipelines/loading.py",
+      "sha": "e1c82bd397add6b88050aa9bec9268925e0866e2",
+      "mode": "100644",
+      "bytes": 5921
+    },
+    {
+      "path": "segmentation/mmseg/datasets/pipelines/test_time_aug.py",
+      "sha": "5c17cbbba11fe99976f4d929215343ca403da688",
+      "mode": "100644",
+      "bytes": 5221
+    },
+    {
+      "path": "segmentation/mmseg/datasets/pipelines/transforms.py",
+      "sha": "003a564507c609af63db6a15d76b7f9d46ab5add",
+      "mode": "100644",
+      "bytes": 47554
+    },
+    {
+      "path": "segmentation/mmseg/datasets/potsdam.py",
+      "sha": "2986b8faa02f9633295879a791ed6202e2f29919",
+      "mode": "100644",
+      "bytes": 848
+    },
+    {
+      "path": "segmentation/mmseg/datasets/stare.py",
+      "sha": "a24d1d9570b710e70e3437f4c33a1c84299c6313",
+      "mode": "100644",
+      "bytes": 809
+    },
+    {
+      "path": "segmentation/mmseg/datasets/voc.py",
+      "sha": "3cec9e3505e5931868869ccebf43263e8883d660",
+      "mode": "100644",
+      "bytes": 1178
+    },
+    {
+      "path": "segmentation/mmseg/models/__init__.py",
+      "sha": "87d8108e3f1977bf4830fa83ad7498081d2a9a51",
+      "mode": "100644",
+      "bytes": 537
+    },
+    {
+      "path": "segmentation/mmseg/models/backbones/__init__.py",
+      "sha": "434378e993694cf21133f604bebed0159e62a841",
+      "mode": "100644",
+      "bytes": 1011
+    },
+    {
+      "path": "segmentation/mmseg/models/backbones/bisenetv1.py",
+      "sha": "4beb7b394d307bf34abab44507ecb92c9bb6cdb1",
+      "mode": "100644",
+      "bytes": 12006
+    },
+    {
+      "path": "segmentation/mmseg/models/backbones/bisenetv2.py",
+      "sha": "d908b321caa4acacd71c997f16b6ac99b4256434",
+      "mode": "100644",
+      "bytes": 23044
+    },
+    {
+      "path": "segmentation/mmseg/models/backbones/cgnet.py",
+      "sha": "168194c106ed19fd46891de7ee8214a4db88f3c7",
+      "mode": "100644",
+      "bytes": 13412
+    },
+    {
+      "path": "segmentation/mmseg/models/backbones/erfnet.py",
+      "sha": "8921c18f3cc30bf8104ae31f53fb70470e12d30b",
+      "mode": "100644",
+      "bytes": 13068
+    },
+    {
+      "path": "segmentation/mmseg/models/backbones/fast_scnn.py",
+      "sha": "cbfbcaf4f3bf508098a281cffa87f94bd1bdd47c",
+      "mode": "100644",
+      "bytes": 15660
+    },
+    {
+      "path": "segmentation/mmseg/models/backbones/hrnet.py",
+      "sha": "90feadcf62798f7b7a5e9fdddd0e2202687cc113",
+      "mode": "100644",
+      "bytes": 25112
+    },
+    {
+      "path": "segmentation/mmseg/models/backbones/icnet.py",
+      "sha": "10e54278585aa67946ffc7bb8ecc4bbc7dfa4eb3",
+      "mode": "100644",
+      "bytes": 5839
+    },
+    {
+      "path": "segmentation/mmseg/models/backbones/mit.py",
+      "sha": "c97213a4a1eb8196f60930e71904127a59dbe739",
+      "mode": "100644",
+      "bytes": 16814
+    },
+    {
+      "path": "segmentation/mmseg/models/backbones/mobilenet_v2.py",
+      "sha": "cbb9c6cd01fb83b330a6067415a0519bcb448e1c",
+      "mode": "100644",
+      "bytes": 7640
+    },
+    {
+      "path": "segmentation/mmseg/models/backbones/mobilenet_v3.py",
+      "sha": "dd3d6eb176bbd8c77d25730744daeef6c02435bc",
+      "mode": "100644",
+      "bytes": 10845
+    },
+    {
+      "path": "segmentation/mmseg/models/backbones/resnest.py",
+      "sha": "91952c2caf37c1ca5c72ed845030d219d064b290",
+      "mode": "100644",
+      "bytes": 10259
+    },
+    {
+      "path": "segmentation/mmseg/models/backbones/resnet.py",
+      "sha": "e8b961d5faed3a25eb09576b1339e5ce18ca9627",
+      "mode": "100644",
+      "bytes": 25804
+    },
+    {
+      "path": "segmentation/mmseg/models/backbones/resnext.py",
+      "sha": "805c27bf332b365a0c374cfeb5a1ea6ea268ec43",
+      "mode": "100644",
+      "bytes": 5321
+    },
+    {
+      "path": "segmentation/mmseg/models/backbones/stdc.py",
+      "sha": "04f2f7a2a7574633b1878e0d10c0bb6371fdaffa",
+      "mode": "100644",
+      "bytes": 16158
+    },
+    {
+      "path": "segmentation/mmseg/models/backbones/swin.py",
+      "sha": "cbf13288aff055b2e87dfe08849c6b4b4831424d",
+      "mode": "100644",
+      "bytes": 29838
+    },
+    {
+      "path": "segmentation/mmseg/models/backbones/timm_backbone.py",
+      "sha": "01b29fc5ed9f8f0cfbfc25aca8f8628e1f2670d6",
+      "mode": "100644",
+      "bytes": 1948
+    },
+    {
+      "path": "segmentation/mmseg/models/backbones/twins.py",
+      "sha": "b41325b880510f3dbb15d21d16b8eb5de1ecc0a3",
+      "mode": "100644",
+      "bytes": 23782
+    },
+    {
+      "path": "segmentation/mmseg/models/backbones/unet.py",
+      "sha": "c2d33667f88fbdbea574c12b750cb540f79da387",
+      "mode": "100644",
+      "bytes": 18611
+    },
+    {
+      "path": "segmentation/mmseg/models/backbones/vit.py",
+      "sha": "9c920baa6008a4541f26f44837986152db7a2f04",
+      "mode": "100644",
+      "bytes": 17062
+    },
+    {
+      "path": "segmentation/mmseg/models/builder.py",
+      "sha": "5e18e4e6430a80434d7cd2a3eed55ea343fccab6",
+      "mode": "100644",
+      "bytes": 1335
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/__init__.py",
+      "sha": "16681b83f0aad69cdd98c668dea3e3213c1a635c",
+      "mode": "100644",
+      "bytes": 1506
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/ann_head.py",
+      "sha": "c8d882e31963f09b9d250f0ce0bfde63f97d368d",
+      "mode": "100644",
+      "bytes": 9222
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/apc_head.py",
+      "sha": "3198fd18817fe0a3698de42352073ba2d8ca4b5e",
+      "mode": "100644",
+      "bytes": 5580
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/aspp_head.py",
+      "sha": "1fbd1bc880f3a31cd3488b2fff8d66d16e1fa1aa",
+      "mode": "100644",
+      "bytes": 3467
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/cascade_decode_head.py",
+      "sha": "f7c3da0d67f920af01cad802461ce74d44404d7d",
+      "mode": "100644",
+      "bytes": 2399
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/cc_head.py",
+      "sha": "ed19eb46d123fa8da5b61cf98a6a3f78abf8a494",
+      "mode": "100644",
+      "bytes": 1331
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/da_head.py",
+      "sha": "77fd6639c00bd4cad4cfa8f0da13a3f38dccf840",
+      "mode": "100644",
+      "bytes": 5593
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/decode_head.py",
+      "sha": "d08b1d0b6067604c5e3ef8d4fbbea8bbda02f6db",
+      "mode": "100644",
+      "bytes": 10677
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/dm_head.py",
+      "sha": "ffaa870ab3a6f10afec7d07d395e8f405eda936f",
+      "mode": "100644",
+      "bytes": 5032
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/dnl_head.py",
+      "sha": "ab53d9a24cc821a016d48e0b6c31a0e29d30304a",
+      "mode": "100644",
+      "bytes": 4619
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/dpt_head.py",
+      "sha": "a63f9d29721f7807323cf7b2be3f521eb67aa13d",
+      "mode": "100644",
+      "bytes": 10351
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/ema_head.py",
+      "sha": "f6de16711187c6235d7b2e594e5d71ac0ab66b99",
+      "mode": "100644",
+      "bytes": 5824
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/enc_head.py",
+      "sha": "648c8906b91254658dd71acd6471f09e87e7a720",
+      "mode": "100644",
+      "bytes": 6792
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/fcn_head.py",
+      "sha": "3c8de51f61cda7fa7875f20dc361f212c01f2d5a",
+      "mode": "100644",
+      "bytes": 2845
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/fpn_head.py",
+      "sha": "e41f324cca471fe1d8fe7d95c8f5a8514d18f255",
+      "mode": "100644",
+      "bytes": 2437
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/gc_head.py",
+      "sha": "eed50742514d4d6cd3d861583f8ee85575e51373",
+      "mode": "100644",
+      "bytes": 1639
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/ham_head.py",
+      "sha": "db71843680653be2a2eb8da6ae8b3e6fd581bbf5",
+      "mode": "100644",
+      "bytes": 9728
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/isa_head.py",
+      "sha": "c9224b6102ff93ba7f686b3c0b74b2d1c8b80d18",
+      "mode": "100644",
+      "bytes": 4929
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/lraspp_head.py",
+      "sha": "c10ff0d822fa29d4dfa1c8a1e047e4540b1d5064",
+      "mode": "100644",
+      "bytes": 3086
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/nl_head.py",
+      "sha": "637517e7a0e634f733049c6c4c2001cd844b22c1",
+      "mode": "100644",
+      "bytes": 1605
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/ocr_head.py",
+      "sha": "09eadfb1a6a61b752ab1ece5233617a0cb3a3a2b",
+      "mode": "100644",
+      "bytes": 4327
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/point_head.py",
+      "sha": "5e605271c79f402f12093eae66d90425a9406825",
+      "mode": "100644",
+      "bytes": 15280
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/psa_head.py",
+      "sha": "df7593cbcbd3c0de30d6a1cc7f5f1e0b8aa9e965",
+      "mode": "100644",
+      "bytes": 7532
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/psp_head.py",
+      "sha": "a27ae4bd0a7d41f847bcf3cad3ea122ca676a647",
+      "mode": "100644",
+      "bytes": 3404
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/segformer_head.py",
+      "sha": "2e75d5069b35788176a56887f3a29488e7315cd5",
+      "mode": "100644",
+      "bytes": 2044
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/segmenter_mask_head.py",
+      "sha": "6a9b3d47ec5de0543e01aeb3df8092e6dbd5a7ea",
+      "mode": "100644",
+      "bytes": 4897
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/sep_aspp_head.py",
+      "sha": "4e894e28e3b192ce59d83ef09ec3105ed1436ae8",
+      "mode": "100644",
+      "bytes": 3535
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/sep_fcn_head.py",
+      "sha": "7f9658e08fbf3cd38e7c573acf3501e131d94198",
+      "mode": "100644",
+      "bytes": 2406
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/setr_mla_head.py",
+      "sha": "6bb94ae33007aa29923680fd2e558c15320bec95",
+      "mode": "100644",
+      "bytes": 2177
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/setr_up_head.py",
+      "sha": "87e7ea7faa5228e22847f5739055e17dc5415f32",
+      "mode": "100644",
+      "bytes": 2962
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/stdc_head.py",
+      "sha": "1e678ace1412e1a0f09ae90347e827f599ccc800",
+      "mode": "100644",
+      "bytes": 3555
+    },
+    {
+      "path": "segmentation/mmseg/models/decode_heads/uper_head.py",
+      "sha": "57d80be1e4df507d70db007f9f72f21b2551a077",
+      "mode": "100644",
+      "bytes": 4037
+    },
+    {
+      "path": "segmentation/mmseg/models/losses/__init__.py",
+      "sha": "fbc5b2d1b9d4425f3a1938cbf8aa3b50a1a41d31",
+      "mode": "100644",
+      "bytes": 628
+    },
+    {
+      "path": "segmentation/mmseg/models/losses/accuracy.py",
+      "sha": "1d9e2d7701088adadd5b6bb71c718c986b87a066",
+      "mode": "100644",
+      "bytes": 3618
+    },
+    {
+      "path": "segmentation/mmseg/models/losses/cross_entropy_loss.py",
+      "sha": "ee489a888fd53263ec39a5702497c85a9c0667ca",
+      "mode": "100644",
+      "bytes": 8261
+    },
+    {
+      "path": "segmentation/mmseg/models/losses/dice_loss.py",
+      "sha": "79a3abfc2f633042b065987975a94edc64be06b1",
+      "mode": "100644",
+      "bytes": 4928
+    },
+    {
+      "path": "segmentation/mmseg/models/losses/focal_loss.py",
+      "sha": "af1c711dfbce65907e77d37e7a8f0aa9bd2e5e3a",
+      "mode": "100644",
+      "bytes": 15011
+    },
+    {
+      "path": "segmentation/mmseg/models/losses/lovasz_loss.py",
+      "sha": "2bb0fad3931ea7d6140beca8b32a09379fbd7670",
+      "mode": "100644",
+      "bytes": 12223
+    },
+    {
+      "path": "segmentation/mmseg/models/losses/utils.py",
+      "sha": "c37875fadb8a234dbc28df55586ebe15a063cb2d",
+      "mode": "100644",
+      "bytes": 3738
+    },
+    {
+      "path": "segmentation/mmseg/models/necks/__init__.py",
+      "sha": "aba73f165b9bb066ae7f60377744f2f5da831d57",
+      "mode": "100644",
+      "bytes": 257
+    },
+    {
+      "path": "segmentation/mmseg/models/necks/fpn.py",
+      "sha": "975a48e8b9c47f4dd577fcb164e0f81f4f27108b",
+      "mode": "100644",
+      "bytes": 9238
+    },
+    {
+      "path": "segmentation/mmseg/models/necks/ic_neck.py",
+      "sha": "d836a6b9ce9b83b99406ff8359a77514dbfaf912",
+      "mode": "100644",
+      "bytes": 5312
+    },
+    {
+      "path": "segmentation/mmseg/models/necks/jpu.py",
+      "sha": "3cc6b9f428911a48a7fe3f1f2913812e45e4737e",
+      "mode": "100644",
+      "bytes": 5079
+    },
+    {
+      "path": "segmentation/mmseg/models/necks/mla_neck.py",
+      "sha": "1513e296daaedf83bea23ab2c168fb63482bed23",
+      "mode": "100644",
+      "bytes": 3873
+    },
+    {
+      "path": "segmentation/mmseg/models/necks/multilevel_neck.py",
+      "sha": "5151f8762de46ae3e41da8f9683ee8df6f70711e",
+      "mode": "100644",
+      "bytes": 2716
+    },
+    {
+      "path": "segmentation/mmseg/models/segmentors/__init__.py",
+      "sha": "387c858bd7a4e1e222db0fe99d85f4728ff48f21",
+      "mode": "100644",
+      "bytes": 255
+    },
+    {
+      "path": "segmentation/mmseg/models/segmentors/base.py",
+      "sha": "9b22a7ca9bf372a6ca985acc6cc7b9991aa5ddad",
+      "mode": "100644",
+      "bytes": 11332
+    },
+    {
+      "path": "segmentation/mmseg/models/segmentors/cascade_encoder_decoder.py",
+      "sha": "7f9f9006c823cf1eea27df60472638898ef3c3a7",
+      "mode": "100644",
+      "bytes": 3134
+    },
+    {
+      "path": "segmentation/mmseg/models/segmentors/encoder_decoder.py",
+      "sha": "72467b4690263e981e73e87a52b438a10d743746",
+      "mode": "100644",
+      "bytes": 10888
+    },
+    {
+      "path": "segmentation/mmseg/models/utils/__init__.py",
+      "sha": "2417c51833085d0ff52005e60abdcde037925c27",
+      "mode": "100644",
+      "bytes": 537
+    },
+    {
+      "path": "segmentation/mmseg/models/utils/embed.py",
+      "sha": "1515675e1eeec92ca1b6d417c5e202ce8aecc35f",
+      "mode": "100644",
+      "bytes": 12216
+    },
+    {
+      "path": "segmentation/mmseg/models/utils/inverted_residual.py",
+      "sha": "c9cda76822a45baa0cbd27c98f1e7196e1e26e9a",
+      "mode": "100644",
+      "bytes": 7162
+    },
+    {
+      "path": "segmentation/mmseg/models/utils/make_divisible.py",
+      "sha": "ed42c2eeea2a6aed03a0be5516b8d1ef1139e486",
+      "mode": "100644",
+      "bytes": 1279
+    },
+    {
+      "path": "segmentation/mmseg/models/utils/res_layer.py",
+      "sha": "190a0c5d5a63846c9a42c6622635cf2456bd6635",
+      "mode": "100644",
+      "bytes": 3395
+    },
+    {
+      "path": "segmentation/mmseg/models/utils/se_layer.py",
+      "sha": "16f52aa5c03b982c0d5f9ab9f145f48515a7ffa2",
+      "mode": "100644",
+      "bytes": 2151
+    },
+    {
+      "path": "segmentation/mmseg/models/utils/self_attention_block.py",
+      "sha": "c945fa7168208fff513c4d397ad2c9a7ac4383ad",
+      "mode": "100644",
+      "bytes": 6173
+    },
+    {
+      "path": "segmentation/mmseg/models/utils/shape_convert.py",
+      "sha": "0677348c80e7544f1395d5553cf49102855c207f",
+      "mode": "100644",
+      "bytes": 937
+    },
+    {
+      "path": "segmentation/mmseg/models/utils/up_conv_block.py",
+      "sha": "d8396d9c2cc77135946ae4b43620e7b583915421",
+      "mode": "100644",
+      "bytes": 4016
+    },
+    {
+      "path": "segmentation/mmseg/ops/__init__.py",
+      "sha": "bc075cd4eb7af7a8d2ad146233d9d5973e7f036d",
+      "mode": "100644",
+      "bytes": 164
+    },
+    {
+      "path": "segmentation/mmseg/ops/encoding.py",
+      "sha": "f397cc54e84feb6a9979c767d8602601d5613542",
+      "mode": "100644",
+      "bytes": 2836
+    },
+    {
+      "path": "segmentation/mmseg/ops/wrappers.py",
+      "sha": "ce67e4bebe1ed463072858f97dd950e596ca6a28",
+      "mode": "100644",
+      "bytes": 1875
+    },
+    {
+      "path": "segmentation/mmseg/utils/__init__.py",
+      "sha": "ed002c7de4436bd95947a762a5916cd44ff67128",
+      "mode": "100644",
+      "bytes": 312
+    },
+    {
+      "path": "segmentation/mmseg/utils/collect_env.py",
+      "sha": "3379ecb06bb059f2694c7ce9e1f10fa6c4f938b9",
+      "mode": "100644",
+      "bytes": 484
+    },
+    {
+      "path": "segmentation/mmseg/utils/logger.py",
+      "sha": "0cb3c78d6da0d6c850a4603a255ecdea93b15d2b",
+      "mode": "100644",
+      "bytes": 947
+    },
+    {
+      "path": "segmentation/mmseg/utils/misc.py",
+      "sha": "bd1b6b163c21ed8ef071a97f42b7fd8997e78215",
+      "mode": "100644",
+      "bytes": 1436
+    },
+    {
+      "path": "segmentation/mmseg/utils/set_env.py",
+      "sha": "b2d3aaf14b2f9706a561fb1af3129126a9647592",
+      "mode": "100644",
+      "bytes": 2309
+    },
+    {
+      "path": "segmentation/mmseg/version.py",
+      "sha": "43cc13ae6126511cf53ec2c728008cef09261547",
+      "mode": "100644",
+      "bytes": 502
+    },
+    {
+      "path": "segmentation/pvt.py",
+      "sha": "3f3f28cdcd3f6fe319cb05e863e4c40429a0e578",
+      "mode": "100644",
+      "bytes": 10634
+    },
+    {
+      "path": "segmentation/test.py",
+      "sha": "4479e95a538903f67dbc7345fa498564fbce5af5",
+      "mode": "100644",
+      "bytes": 11997
+    },
+    {
+      "path": "segmentation/tools/analyze_logs.py",
+      "sha": "8c62a34fc86c2f03bed2931d0dc0dc4dbdc239d2",
+      "mode": "100644",
+      "bytes": 4548
+    },
+    {
+      "path": "segmentation/tools/benchmark.py",
+      "sha": "f6d6888482a1f389f2dbf0e6c3d4e58542229b71",
+      "mode": "100644",
+      "bytes": 4328
+    },
+    {
+      "path": "segmentation/tools/browse_dataset.py",
+      "sha": "d46487bf22f817d032925cdce3333fb663be2db8",
+      "mode": "100644",
+      "bytes": 6185
+    },
+    {
+      "path": "segmentation/tools/convert_datasets/chase_db1.py",
+      "sha": "580e6e7ec518e139db4ad7f61dca057ed179efed",
+      "mode": "100644",
+      "bytes": 3196
+    },
+    {
+      "path": "segmentation/tools/convert_datasets/cityscapes.py",
+      "sha": "17b61684787bf1e482bf912c1c988446ad320597",
+      "mode": "100644",
+      "bytes": 1857
+    },
+    {
+      "path": "segmentation/tools/convert_datasets/coco_stuff10k.py",
+      "sha": "4f0fd530601333442388cec875660d3304296b90",
+      "mode": "100644",
+      "bytes": 6668
+    },
+    {
+      "path": "segmentation/tools/convert_datasets/coco_stuff164k.py",
+      "sha": "4533bf53b64db0fa757e4d1a8744a936eb901b83",
+      "mode": "100644",
+      "bytes": 5067
+    },
+    {
+      "path": "segmentation/tools/convert_datasets/drive.py",
+      "sha": "f547579b2d9a045828559ed37acf64760fe4eed3",
+      "mode": "100644",
+      "bytes": 4238
+    },
+    {
+      "path": "segmentation/tools/convert_datasets/hrf.py",
+      "sha": "5e016e3caeb61afaf967e2acc082ed952c990b0c",
+      "mode": "100644",
+      "bytes": 4364
+    },
+    {
+      "path": "segmentation/tools/convert_datasets/isaid.py",
+      "sha": "e641ef82833a051cff7a1cce353ffc303b625ec0",
+      "mode": "100644",
+      "bytes": 8124
+    },
+    {
+      "path": "segmentation/tools/convert_datasets/loveda.py",
+      "sha": "3a0626837b3121b854ba2fb92a32e839bb28c4b0",
+      "mode": "100644",
+      "bytes": 2696
+    },
+    {
+      "path": "segmentation/tools/convert_datasets/pascal_context.py",
+      "sha": "03b79d51869d5c675b750e2b901c820af907de0c",
+      "mode": "100644",
+      "bytes": 2925
+    },
+    {
+      "path": "segmentation/tools/convert_datasets/potsdam.py",
+      "sha": "87e67d5f17a9cc2e09852a7d498781225965ad7b",
+      "mode": "100644",
+      "bytes": 5849
+    },
+    {
+      "path": "segmentation/tools/convert_datasets/stare.py",
+      "sha": "29b78c00037e4a2de40aa492490fdbac2c3f78f6",
+      "mode": "100644",
+      "bytes": 6039
+    },
+    {
+      "path": "segmentation/tools/convert_datasets/vaihingen.py",
+      "sha": "b025ae5a8982aa58efafbc6f10eeac2e359a1fda",
+      "mode": "100644",
+      "bytes": 5907
+    },
+    {
+      "path": "segmentation/tools/convert_datasets/voc_aug.py",
+      "sha": "1d42c2704703356b059873ad4904d9681ed9cce8",
+      "mode": "100644",
+      "bytes": 3107
+    },
+    {
+      "path": "segmentation/tools/deploy_test.py",
+      "sha": "fedd645a7eb77ee3414df4662e37a70cea9a6ade",
+      "mode": "100644",
+      "bytes": 12659
+    },
+    {
+      "path": "segmentation/tools/dist_test.sh",
+      "sha": "a331b98bb26e19b9befeb44d6f6fbe6430ce2be0",
+      "mode": "100644",
+      "bytes": 245
+    },
+    {
+      "path": "segmentation/tools/dist_train.sh",
+      "sha": "5d46d0d533f2d75f48be7f8b5c7bf753bc324b90",
+      "mode": "100644",
+      "bytes": 221
+    },
+    {
+      "path": "segmentation/tools/flops.sh",
+      "sha": "1d24ae624ae07bfaecb79dfe4978cc09517cacc2",
+      "mode": "100644",
+      "bytes": 127
+    },
+    {
+      "path": "segmentation/tools/get_flops.py",
+      "sha": "38201a6e25858a5a6bd98a5ee3236e64d6532cf2",
+      "mode": "100644",
+      "bytes": 1703
+    },
+    {
+      "path": "segmentation/tools/model_converters/mit2mmseg.py",
+      "sha": "2eff1f7b7a3381b2a712b9862de0d9d9f781e609",
+      "mode": "100644",
+      "bytes": 3069
+    },
+    {
+      "path": "segmentation/tools/model_converters/stdc2mmseg.py",
+      "sha": "9241f86a15a59a2df1a1d12a40930b58952c207d",
+      "mode": "100644",
+      "bytes": 2307
+    },
+    {
+      "path": "segmentation/tools/model_converters/swin2mmseg.py",
+      "sha": "03b24ceaa4e737217803ae7651aaab52a7cc3a38",
+      "mode": "100644",
+      "bytes": 2728
+    },
+    {
+      "path": "segmentation/tools/model_converters/twins2mmseg.py",
+      "sha": "ab64aa526e89f934d3765e74e9a1dd98a41a073c",
+      "mode": "100644",
+      "bytes": 2752
+    },
+    {
+      "path": "segmentation/tools/model_converters/vit2mmseg.py",
+      "sha": "bc18ebed88485b7c92fdc78f76165db8cb295df1",
+      "mode": "100644",
+      "bytes": 2117
+    },
+    {
+      "path": "segmentation/tools/model_converters/vitjax2mmseg.py",
+      "sha": "e3a0986ac6e9c71d08cdf5b128cb1ada700434fa",
+      "mode": "100644",
+      "bytes": 4627
+    },
+    {
+      "path": "segmentation/tools/onnx2tensorrt.py",
+      "sha": "f8a258fc809a8d63bbf4613fd5f09eb45925c9e8",
+      "mode": "100644",
+      "bytes": 9334
+    },
+    {
+      "path": "segmentation/tools/print_config.py",
+      "sha": "3f9c08dd968535e14cd653b7fb9562e51bb482cf",
+      "mode": "100644",
+      "bytes": 2584
+    },
+    {
+      "path": "segmentation/tools/publish_model.py",
+      "sha": "e2660578af83fe99954cff32729a0e0c2d75e005",
+      "mode": "100644",
+      "bytes": 1076
+    },
+    {
+      "path": "segmentation/tools/pytorch2onnx.py",
+      "sha": "9de34048faee10694c8a70f723f9571e05952b0b",
+      "mode": "100644",
+      "bytes": 13615
+    },
+    {
+      "path": "segmentation/tools/pytorch2torchscript.py",
+      "sha": "d76f5ecb95c65483454ce16f87d70a6c281e344c",
+      "mode": "100644",
+      "bytes": 6057
+    },
+    {
+      "path": "segmentation/tools/slurm_test.sh",
+      "sha": "4e6f7bf4e33267f269cf0f455924cb70166ccd4b",
+      "mode": "100644",
+      "bytes": 566
+    },
+    {
+      "path": "segmentation/tools/slurm_train.sh",
+      "sha": "ab232105f0309c720ed81a522eca14b6fbd64afd",
+      "mode": "100644",
+      "bytes": 539
+    },
+    {
+      "path": "segmentation/tools/test.py",
+      "sha": "d5dc0d5f67fb67cbb2793d0c6a6ab7bf6aab8122",
+      "mode": "100644",
+      "bytes": 11985
+    },
+    {
+      "path": "segmentation/tools/torchserve/mmseg2torchserve.py",
+      "sha": "9063634845a548b63acbed4034f09ead0d5c7ce4",
+      "mode": "100644",
+      "bytes": 3700
+    },
+    {
+      "path": "segmentation/tools/torchserve/mmseg_handler.py",
+      "sha": "28fe5016f8c9c50c1c93f22376b919dc481b53da",
+      "mode": "100644",
+      "bytes": 1867
+    },
+    {
+      "path": "segmentation/tools/torchserve/test_torchserve.py",
+      "sha": "59752853f468fbb7b71d1e3d67a613dbc5eb756a",
+      "mode": "100644",
+      "bytes": 1747
+    },
+    {
+      "path": "segmentation/tools/train.py",
+      "sha": "1e1d01ac12e7320a6672ac219e6f5ff47629b1f0",
+      "mode": "100644",
+      "bytes": 8961
+    },
+    {
+      "path": "segmentation/train.py",
+      "sha": "3df5d147576e66cda90c37fc1f93113644210761",
+      "mode": "100644",
+      "bytes": 9105
+    },
+    {
+      "path": "tiny_datasets/README.md",
+      "sha": "2f917901cc920f1a6f7d6fe7f6666afac6867703",
+      "mode": "100644",
+      "bytes": 636
+    },
+    {
+      "path": "tiny_datasets/autoatten/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "tiny_datasets/autoatten/attentions/__init__.py",
+      "sha": "0c50bbcb7402cdcafd121d55bf761b2f58935647",
+      "mode": "100644",
+      "bytes": 29
+    },
+    {
+      "path": "tiny_datasets/autoatten/attentions/auto_attention.py",
+      "sha": "eb3b9decbb7f98339c6f8baa35e4dfe633c022d7",
+      "mode": "100644",
+      "bytes": 14166
+    },
+    {
+      "path": "tiny_datasets/autoatten/attentions/flatten_attention.py",
+      "sha": "d5364a9a1dcb1141f17258e5e8f70cc2ce4ccaac",
+      "mode": "100644",
+      "bytes": 7
+    },
+    {
+      "path": "tiny_datasets/autoatten/attentions/primal_attention.py",
+      "sha": "c416901c74ec4a14834aa4a9d14d8626db876632",
+      "mode": "100644",
+      "bytes": 8
+    },
+    {
+      "path": "tiny_datasets/autoatten/core/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "tiny_datasets/autoatten/core/benchmark.py",
+      "sha": "e1b9526fc10d938c2011d5e13a5e4ba5699f7a71",
+      "mode": "100644",
+      "bytes": 5837
+    },
+    {
+      "path": "tiny_datasets/autoatten/core/builders.py",
+      "sha": "f8fe2371d7a7937614b0ca6bda4f4f2cbc0bae4f",
+      "mode": "100644",
+      "bytes": 817
+    },
+    {
+      "path": "tiny_datasets/autoatten/core/checkpoint.py",
+      "sha": "ca8c7e5814a8c2bec5e08fbba6138f842d4f2da7",
+      "mode": "100644",
+      "bytes": 4413
+    },
+    {
+      "path": "tiny_datasets/autoatten/core/config.py",
+      "sha": "3a826aef09e0abb408aa1bc064c32e7b97e58fad",
+      "mode": "100644",
+      "bytes": 11837
+    },
+    {
+      "path": "tiny_datasets/autoatten/core/distributed.py",
+      "sha": "c3e4b4c6c45ae7a272af542b1ca94b0432be89b6",
+      "mode": "100644",
+      "bytes": 3813
+    },
+    {
+      "path": "tiny_datasets/autoatten/core/io.py",
+      "sha": "99bde8cb6715655f08d081ac495ce9935bf5ebef",
+      "mode": "100644",
+      "bytes": 2310
+    },
+    {
+      "path": "tiny_datasets/autoatten/core/logging.py",
+      "sha": "2ca46c58b7cd6fd36f32fc13f2a49dd3a5773fda",
+      "mode": "100644",
+      "bytes": 5657
+    },
+    {
+      "path": "tiny_datasets/autoatten/core/meters.py",
+      "sha": "94a9be42bd2306b7b71953ecc526998d4b081185",
+      "mode": "100644",
+      "bytes": 9874
+    },
+    {
+      "path": "tiny_datasets/autoatten/core/net.py",
+      "sha": "f33d91afacdc96267714a65eb34ef5d623c19078",
+      "mode": "100644",
+      "bytes": 3428
+    },
+    {
+      "path": "tiny_datasets/autoatten/core/optimizer.py",
+      "sha": "d96d67c98b176e8c0b80c59e6119eb1990e31af3",
+      "mode": "100644",
+      "bytes": 3345
+    },
+    {
+      "path": "tiny_datasets/autoatten/core/timer.py",
+      "sha": "b927b3df081788e413f315466e4ab59ab6c65073",
+      "mode": "100644",
+      "bytes": 938
+    },
+    {
+      "path": "tiny_datasets/autoatten/core/trainer.py",
+      "sha": "314297b3df255cc7cd0f14677b47ba04ace734f4",
+      "mode": "100644",
+      "bytes": 13828
+    },
+    {
+      "path": "tiny_datasets/autoatten/datasets/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "tiny_datasets/autoatten/datasets/base.py",
+      "sha": "bac52809737cec6646066a4490d90018675e4eae",
+      "mode": "100644",
+      "bytes": 1516
+    },
+    {
+      "path": "tiny_datasets/autoatten/datasets/chaoyang.py",
+      "sha": "8f12eeafed15f1c868f6b52abb0de6312f599821",
+      "mode": "100644",
+      "bytes": 823
+    },
+    {
+      "path": "tiny_datasets/autoatten/datasets/cifar100.py",
+      "sha": "0f864d4333e5d39b8a296fca812b062c68139569",
+      "mode": "100644",
+      "bytes": 649
+    },
+    {
+      "path": "tiny_datasets/autoatten/datasets/flowers.py",
+      "sha": "001e1841864a1cb2b0065565c85f72180a9ee0dd",
+      "mode": "100644",
+      "bytes": 1113
+    },
+    {
+      "path": "tiny_datasets/autoatten/datasets/imagenet.py",
+      "sha": "49c6a4bf311d4e01397ed9041d18c97107b710dd",
+      "mode": "100644",
+      "bytes": 2449
+    },
+    {
+      "path": "tiny_datasets/autoatten/datasets/loader.py",
+      "sha": "ced906950c7e75018980fa4396360e7c8266f62b",
+      "mode": "100644",
+      "bytes": 2724
+    },
+    {
+      "path": "tiny_datasets/autoatten/datasets/tiny_imagenet.py",
+      "sha": "5989591d54235d913b328d6a2c7b82d513adb201",
+      "mode": "100644",
+      "bytes": 2759
+    },
+    {
+      "path": "tiny_datasets/autoatten/datasets/transforms.py",
+      "sha": "485043a38ef6c03b5f8a2ecfa36a01f250c75941",
+      "mode": "100644",
+      "bytes": 3423
+    },
+    {
+      "path": "tiny_datasets/autoatten/losses/AB.py",
+      "sha": "243348bc937928dfd1d4e4bc2c2531741a0b4669",
+      "mode": "100644",
+      "bytes": 1213
+    },
+    {
+      "path": "tiny_datasets/autoatten/losses/AT.py",
+      "sha": "e2150b4409446e8098564bf9d8e20a24861f7f65",
+      "mode": "100644",
+      "bytes": 931
+    },
+    {
+      "path": "tiny_datasets/autoatten/losses/AutoKD.py",
+      "sha": "e9fc704b264da95a21209f55bf31fd1eebd0d827",
+      "mode": "100644",
+      "bytes": 17497
+    },
+    {
+      "path": "tiny_datasets/autoatten/losses/CC.py",
+      "sha": "e425bd23b9d5f8c7fb655dfa16cbac9fd70d5b82",
+      "mode": "100644",
+      "bytes": 1383
+    },
+    {
+      "path": "tiny_datasets/autoatten/losses/FSP.py",
+      "sha": "ae973ae37c5a73fcd30b878a3249fc5d104d1053",
+      "mode": "100644",
+      "bytes": 1626
+    },
+    {
+      "path": "tiny_datasets/autoatten/losses/FT.py",
+      "sha": "7288801449a11e04e9be34fe592f2e667b137d48",
+      "mode": "100644",
+      "bytes": 982
+    },
+    {
+      "path": "tiny_datasets/autoatten/losses/FitNet.py",
+      "sha": "92f6f133621c846f3611a4ebb73840e914aa076a",
+      "mode": "100644",
+      "bytes": 10264
+    },
+    {
+      "path": "tiny_datasets/autoatten/losses/ICKD.py",
+      "sha": "a57ca19569a425041b13a9cbf055231d714df9ec",
+      "mode": "100644",
+      "bytes": 1901
+    },
+    {
+      "path": "tiny_datasets/autoatten/losses/KD.py",
+      "sha": "960b0483d5b84ae22f619d0a0e5979b7513b1edb",
+      "mode": "100644",
+      "bytes": 5088
+    },
+    {
+      "path": "tiny_datasets/autoatten/losses/KDSVD.py",
+      "sha": "57ec4a17a8b6f746d66271ed0946e1f03460f1bf",
+      "mode": "100644",
+      "bytes": 2337
+    },
+    {
+      "path": "tiny_datasets/autoatten/losses/NST.py",
+      "sha": "de1c2636893c7ff80dbd354f50d8a4ecea05584c",
+      "mode": "100644",
+      "bytes": 1405
+    },
+    {
+      "path": "tiny_datasets/autoatten/losses/PKT.py",
+      "sha": "444f2b52795857520254e60d7c3f97b13633f9c7",
+      "mode": "100644",
+      "bytes": 1737
+    },
+    {
+      "path": "tiny_datasets/autoatten/losses/RKD.py",
+      "sha": "19e560033d7ba2fd4494921361068257b5b696a7",
+      "mode": "100644",
+      "bytes": 1697
+    },
+    {
+      "path": "tiny_datasets/autoatten/losses/RMI.py",
+      "sha": "2631350e45e6aa8d9e94dabcb3ddaa07568dd958",
+      "mode": "100644",
+      "bytes": 8203
+    },
+    {
+      "path": "tiny_datasets/autoatten/losses/SP.py",
+      "sha": "5c9088e2ee57138f15496acc7c35c0c4851896a6",
+      "mode": "100644",
+      "bytes": 909
+    },
+    {
+      "path": "tiny_datasets/autoatten/losses/VID.py",
+      "sha": "885c9df43d5a8c8a6af4b2e8d8852ca899054ccd",
+      "mode": "100644",
+      "bytes": 1913
+    },
+    {
+      "path": "tiny_datasets/autoatten/losses/__init__.py",
+      "sha": "9a0197830e65cec8d9b59e29ede7ff46493e4d0c",
+      "mode": "100644",
+      "bytes": 1251
+    },
+    {
+      "path": "tiny_datasets/autoatten/models/__init__.py",
+      "sha": "2dcaeca20d4a66687575d28501bb7739fcd7b6d8",
+      "mode": "100644",
+      "bytes": 209
+    },
+    {
+      "path": "tiny_datasets/autoatten/models/autoatten_pvt.py",
+      "sha": "1f4873d6372cd92965f46ea0e66da922999aedba",
+      "mode": "100644",
+      "bytes": 10498
+    },
+    {
+      "path": "tiny_datasets/autoatten/models/autoatten_pvt_v2.py",
+      "sha": "3aa2ad1a9b405e7df6968481bc840eec9929390e",
+      "mode": "100644",
+      "bytes": 13743
+    },
+    {
+      "path": "tiny_datasets/autoatten/models/autoatten_swin.py",
+      "sha": "a66f007a3e4780ee53a944c5fd8eca135941105d",
+      "mode": "100644",
+      "bytes": 25813
+    },
+    {
+      "path": "tiny_datasets/autoatten/models/autoformer.py",
+      "sha": "f9ce5f347b9d106b6f1f323cba44a73446572dd8",
+      "mode": "100644",
+      "bytes": 8849
+    },
+    {
+      "path": "tiny_datasets/autoatten/models/base.py",
+      "sha": "d3da82e89094591c898e7144745cfd5682cd1a65",
+      "mode": "100644",
+      "bytes": 2417
+    },
+    {
+      "path": "tiny_datasets/autoatten/models/build.py",
+      "sha": "d60ad65fa9f47be4aa9bedc076ade103eb8a6995",
+      "mode": "100644",
+      "bytes": 2082
+    },
+    {
+      "path": "tiny_datasets/autoatten/models/cnns/__init__.py",
+      "sha": "4f73423bf337918314e66ad5e9d06599c13aec94",
+      "mode": "100644",
+      "bytes": 27
+    },
+    {
+      "path": "tiny_datasets/autoatten/models/cnns/base.py",
+      "sha": "61c36f53f490e7124dc0a5a55437bec95fbad43b",
+      "mode": "100644",
+      "bytes": 1246
+    },
+    {
+      "path": "tiny_datasets/autoatten/models/cnns/blocks.py",
+      "sha": "801ffe82b8c34d481fd0dfcd4d254ed79b3380b2",
+      "mode": "100644",
+      "bytes": 5798
+    },
+    {
+      "path": "tiny_datasets/autoatten/models/cnns/resnet.py",
+      "sha": "01988ad148f88e176e373d20f8a5a5d0adf4dbcf",
+      "mode": "100644",
+      "bytes": 6799
+    },
+    {
+      "path": "tiny_datasets/autoatten/models/common.py",
+      "sha": "7a2e1f32195c4de5bd1be30c57a5690dd89b4d85",
+      "mode": "100644",
+      "bytes": 1635
+    },
+    {
+      "path": "tiny_datasets/autoatten/models/distill.py",
+      "sha": "1de5a60a9712a45ee65d2f1fc763f98507c19b06",
+      "mode": "100644",
+      "bytes": 5180
+    },
+    {
+      "path": "tiny_datasets/autoatten/models/pvt.py",
+      "sha": "0d0a2eddfbae202f80f93e8ef6cb2bab8cdba363",
+      "mode": "100644",
+      "bytes": 10442
+    },
+    {
+      "path": "tiny_datasets/autoatten/operators/__init__.py",
+      "sha": "1e54adc74183f5c36661684e2bfcde0510009ee5",
+      "mode": "100644",
+      "bytes": 94
+    },
+    {
+      "path": "tiny_datasets/autoatten/operators/binary_ops.py",
+      "sha": "b5b8639f548d9f260836781ee3089c1062821a37",
+      "mode": "100644",
+      "bytes": 4382
+    },
+    {
+      "path": "tiny_datasets/autoatten/operators/graph_ops.py",
+      "sha": "9f52d412d8851fa582b9fe4033dfa172c8bb22c9",
+      "mode": "100644",
+      "bytes": 8738
+    },
+    {
+      "path": "tiny_datasets/autoatten/operators/unary_ops.py",
+      "sha": "0119027ac11d4e383bda6f6baa80fae5b712a1ea",
+      "mode": "100644",
+      "bytes": 6724
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/__init__.py",
+      "sha": "544441c399174e779a786466d305aec0cf3c4540",
+      "mode": "100644",
+      "bytes": 893
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/EZNAS.py",
+      "sha": "64f3d8751f041cfe6b48ef70d19287c47bd7166f",
+      "mode": "100644",
+      "bytes": 1848
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/__init__.py",
+      "sha": "b10e10f51dc69bf84dbf705d55ff2cce9e2096c6",
+      "mode": "100644",
+      "bytes": 2897
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/auto_prox.py",
+      "sha": "88916b7e572ef50a67c201ef5c98210a34800446",
+      "mode": "100644",
+      "bytes": 3691
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/bn_score.py",
+      "sha": "eaa2d34a673d606c3c114c4a16dd880dcda59015",
+      "mode": "100644",
+      "bytes": 2279
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/condnum.py",
+      "sha": "13f42c81a06e627792c1e042ac952cc60603fbd7",
+      "mode": "100644",
+      "bytes": 1673
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/diswot.py",
+      "sha": "274b0d92ab22e8cf1e2e120abf59608f57763c24",
+      "mode": "100644",
+      "bytes": 5882
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/dss.py",
+      "sha": "833a11b2e1efc59f21143039f489da4a73dd2ae3",
+      "mode": "100644",
+      "bytes": 975
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/entropy.py",
+      "sha": "16af5aa41d678592d698a887ff88c1645fc17dca",
+      "mode": "100644",
+      "bytes": 2596
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/epe_nas.py",
+      "sha": "cd56853ced1944ee0201c18b021ecb014d3f5864",
+      "mode": "100644",
+      "bytes": 3723
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/fisher.py",
+      "sha": "eaacd2296978fb61c4ee86ff5611b2c2359e06d2",
+      "mode": "100644",
+      "bytes": 4377
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/grad_angle.py",
+      "sha": "1250e1d8a51f637ec9a552ea72aeeffb23d814f3",
+      "mode": "100644",
+      "bytes": 1904
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/grad_conflict.py",
+      "sha": "2cff45371c9d863f11769bfce8ab850ec4beafc0",
+      "mode": "100644",
+      "bytes": 1660
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/grad_norm.py",
+      "sha": "fb3ee335a1662bb037d4d8100320a2d32d02bcb7",
+      "mode": "100644",
+      "bytes": 1471
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/grasp.py",
+      "sha": "fdbe7444d9ffe01a006152a43425156dcd7fc5d9",
+      "mode": "100644",
+      "bytes": 3642
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/hessian_trace.py",
+      "sha": "cee0520b7dbaade2dc7ebe8adce91f1b3f8365a6",
+      "mode": "100644",
+      "bytes": 2423
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/jacobian_trace.py",
+      "sha": "e84c2a49e3bd519eeb440d7f2d3e4d61629d0edf",
+      "mode": "100644",
+      "bytes": 2901
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/jacov.py",
+      "sha": "509ee0de65eb947ec83798a1c844f678974aaa9d",
+      "mode": "100644",
+      "bytes": 1841
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/knas.py",
+      "sha": "072831f994783d7368127ccff849fbe7f16e56b8",
+      "mode": "100644",
+      "bytes": 2079
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/l2_norm.py",
+      "sha": "a39ec661f7db4e71d9d8e44c950bd1d2ce03238b",
+      "mode": "100644",
+      "bytes": 943
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/linear_region.py",
+      "sha": "64dd5c0a2f416ecadf571f2ed7b53065a345cb3f",
+      "mode": "100644",
+      "bytes": 6043
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/logits_entropy.py",
+      "sha": "050a4d10ee5eea090c17e71d829fb1f8009b0664",
+      "mode": "100644",
+      "bytes": 784
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/logsynflow.py",
+      "sha": "9e04a2c46c1e3c4d49504c934fc41c1ebe050548",
+      "mode": "100644",
+      "bytes": 2425
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/mixup.py",
+      "sha": "95736018079677f81c7078d9396d69f4f4756422",
+      "mode": "100644",
+      "bytes": 2497
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/model_stats.py",
+      "sha": "efc6d9bb64d1b1c7789a00f2aef75a532dbbbdc6",
+      "mode": "100644",
+      "bytes": 373
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/nst.py",
+      "sha": "4e3cf47a6a92faf07b0e4d3d6bd8bf58da46aa9a",
+      "mode": "100644",
+      "bytes": 3101
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/ntk.py",
+      "sha": "57079693e630d79806199cac8c5b734cbe3c89bb",
+      "mode": "100644",
+      "bytes": 3472
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/ntk_trace.py",
+      "sha": "cb8ab02b840039434d795e5a9c9d20cffb615c91",
+      "mode": "100644",
+      "bytes": 1637
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/nwot.py",
+      "sha": "17b55502ee114ffa925353f8aac3cc8e289c6263",
+      "mode": "100644",
+      "bytes": 3111
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/plain.py",
+      "sha": "3272c48086106ef652af1981a783e2ca87e83b37",
+      "mode": "100644",
+      "bytes": 1616
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/size.py",
+      "sha": "90bb18d3174cc17a908027304c78b0e9e156f37c",
+      "mode": "100644",
+      "bytes": 1130
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/snip.py",
+      "sha": "edad74dd07fb9d75d8e113dce3671b105f669306",
+      "mode": "100644",
+      "bytes": 2441
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/synflow.py",
+      "sha": "a31ef81fc84d89a9be9cf9506b0f8e3cfcec655f",
+      "mode": "100644",
+      "bytes": 2384
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/tvt.py",
+      "sha": "12f36dd4d09c8712a104f8d6622930bd857d1138",
+      "mode": "100644",
+      "bytes": 5701
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/zen.py",
+      "sha": "67980b05e8a43b0b452c02956d1a2a6cfa8230af",
+      "mode": "100644",
+      "bytes": 3288
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/measures/zico.py",
+      "sha": "5f0a949a0155210eacae4673bb9e72df7afaf00a",
+      "mode": "100644",
+      "bytes": 1616
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/p_utils.py",
+      "sha": "9613267ee20d157932076cdf68c43026cbcf8766",
+      "mode": "100644",
+      "bytes": 5266
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/pruners/predictive.py",
+      "sha": "3878605838884cccd307a6a19b53483a420ee7a4",
+      "mode": "100644",
+      "bytes": 6100
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/utils/autograd_hacks.py",
+      "sha": "919125b183c57b0084ab315fce37eefe058fe544",
+      "mode": "100644",
+      "bytes": 10585
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/utils/convert_act.py",
+      "sha": "ef8c22de01c5639113e47c97dcb76c39c94409e1",
+      "mode": "100644",
+      "bytes": 4612
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/utils/logmodule.py",
+      "sha": "c204760392aabcbefbfb47b4fb330fa8622b179f",
+      "mode": "100644",
+      "bytes": 4016
+    },
+    {
+      "path": "tiny_datasets/autoatten/predictor/utils/rank_consistency.py",
+      "sha": "9af1d5c9089819db1b5ede4d4a1bdc24893e5740",
+      "mode": "100644",
+      "bytes": 4474
+    },
+    {
+      "path": "tiny_datasets/autoatten/utils/autograd_hacks.py",
+      "sha": "919125b183c57b0084ab315fce37eefe058fe544",
+      "mode": "100644",
+      "bytes": 10585
+    },
+    {
+      "path": "tiny_datasets/autoatten/utils/convert_act.py",
+      "sha": "ef8c22de01c5639113e47c97dcb76c39c94409e1",
+      "mode": "100644",
+      "bytes": 4612
+    },
+    {
+      "path": "tiny_datasets/autoatten/utils/logmodule.py",
+      "sha": "d919b8a73adea4e775ad61acb813fe2835a4fb11",
+      "mode": "100644",
+      "bytes": 4074
+    },
+    {
+      "path": "tiny_datasets/autoatten/utils/rank_consistency.py",
+      "sha": "b56fd0779393c6f07d0fc3e6f2b6bf63310ebf6f",
+      "mode": "100644",
+      "bytes": 5605
+    },
+    {
+      "path": "tiny_datasets/configs/deit/Trial_105_deit_c100.yaml",
+      "sha": "b32ab718f50969bba6fde36238392198e5902743",
+      "mode": "100644",
+      "bytes": 976
+    },
+    {
+      "path": "tiny_datasets/configs/pvt/autoatten_Trial_105_pvt_t_c100.yaml",
+      "sha": "b986496fa88ecc8daea3e1a19a394022429d4c93",
+      "mode": "100644",
+      "bytes": 618
+    },
+    {
+      "path": "tiny_datasets/configs/pvt/autoatten_Trial_174_pvt_t_c100.yaml",
+      "sha": "9a2e77b9bff1e848bcee9ec320d50fbe20784549",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "tiny_datasets/configs/pvt/autoatten_Trial_20_pvt_t_c100.yaml",
+      "sha": "f21b3447593eb494211f4ada83c6016726ae7eaa",
+      "mode": "100644",
+      "bytes": 591
+    },
+    {
+      "path": "tiny_datasets/configs/pvt/autoatten_Trial_228_pvt_t_c100.yaml",
+      "sha": "fee28dbc4e48c41e7c17768dc87ddd3c4657c175",
+      "mode": "100644",
+      "bytes": 583
+    },
+    {
+      "path": "tiny_datasets/configs/pvt/autoatten_Trial_240_pvt_t_c100.yaml",
+      "sha": "bf3dbe6c5f74b33a3980a1345afd6763be8a195e",
+      "mode": "100644",
+      "bytes": 640
+    },
+    {
+      "path": "tiny_datasets/configs/pvt/autoatten_Trial_25_pvt_t_c100.yaml",
+      "sha": "8f0c38407f8a07c719f74666afd8006c0e62b641",
+      "mode": "100644",
+      "bytes": 585
+    },
+    {
+      "path": "tiny_datasets/configs/pvt/autoatten_Trial_272_pvt_t_c100.yaml",
+      "sha": "b712cbc4de8c571dbdc8e937fc88d80047796307",
+      "mode": "100644",
+      "bytes": 623
+    },
+    {
+      "path": "tiny_datasets/configs/pvt/autoatten_Trial_34_pvt_t_c100.yaml",
+      "sha": "82408d6bfd820accf55acad777e18a0af45e0f5d",
+      "mode": "100644",
+      "bytes": 624
+    },
+    {
+      "path": "tiny_datasets/configs/pvt/autoatten_Trial_40_pvt_t_c100.yaml",
+      "sha": "cf62a11226522ee37d3bfbf3bd209718d9a83240",
+      "mode": "100644",
+      "bytes": 624
+    },
+    {
+      "path": "tiny_datasets/configs/pvt/autoatten_Trial_76_pvt_t_c100.yaml",
+      "sha": "fa264f3680a4d6f8a72d9549af7bd38a4bbbbf72",
+      "mode": "100644",
+      "bytes": 620
+    },
+    {
+      "path": "tiny_datasets/configs/pvt/autoatten_Trial_80_pvt_t_c100.yaml",
+      "sha": "37fbc6937bd6dd164d1e8d49331c177f9d45f442",
+      "mode": "100644",
+      "bytes": 595
+    },
+    {
+      "path": "tiny_datasets/configs/pvt_v2/autoatten_Trial_105_pvt_v2_t_c100.yaml",
+      "sha": "2d1fff9ffea7748dccc167d985768f596d95f3b0",
+      "mode": "100644",
+      "bytes": 619
+    },
+    {
+      "path": "tiny_datasets/configs/pvt_v2/autoatten_Trial_174_pvt_v2_t_c100.yaml",
+      "sha": "7033ae29e71ad772df07222b45865f998e9cf6d8",
+      "mode": "100644",
+      "bytes": 621
+    },
+    {
+      "path": "tiny_datasets/configs/pvt_v2/autoatten_Trial_20_pvt_v2_t_c100.yaml",
+      "sha": "f60e94d95e1e1a0bf443e2d8a4ee52140d1c93ca",
+      "mode": "100644",
+      "bytes": 592
+    },
+    {
+      "path": "tiny_datasets/configs/pvt_v2/autoatten_Trial_228_pvt_v2_t_c100.yaml",
+      "sha": "eed9129db348ace3b68cb14d17926c127387645b",
+      "mode": "100644",
+      "bytes": 584
+    },
+    {
+      "path": "tiny_datasets/configs/pvt_v2/autoatten_Trial_240_pvt_v2_t_c100.yaml",
+      "sha": "e1d5d479d16b40ca41321e21d30a2225b597aa39",
+      "mode": "100644",
+      "bytes": 641
+    },
+    {
+      "path": "tiny_datasets/configs/pvt_v2/autoatten_Trial_25_pvt_v2_t_c100.yaml",
+      "sha": "2b0da9a182f3f8552780007b6e3bb05da071b183",
+      "mode": "100644",
+      "bytes": 586
+    },
+    {
+      "path": "tiny_datasets/configs/pvt_v2/autoatten_Trial_272_pvt_v2_t_c100.yaml",
+      "sha": "5e8771b204f6fa5c984df43f8351e54a0c007662",
+      "mode": "100644",
+      "bytes": 624
+    },
+    {
+      "path": "tiny_datasets/configs/pvt_v2/autoatten_Trial_34_pvt_v2_t_c100.yaml",
+      "sha": "77a1dd1236aed197980b021eb756e02a059dbb5a",
+      "mode": "100644",
+      "bytes": 625
+    },
+    {
+      "path": "tiny_datasets/configs/pvt_v2/autoatten_Trial_40_pvt_v2_t_c100.yaml",
+      "sha": "fce703048126a6d82ce0e5d6800efbe2a6fa03b2",
+      "mode": "100644",
+      "bytes": 625
+    },
+    {
+      "path": "tiny_datasets/configs/pvt_v2/autoatten_Trial_76_pvt_v2_t_c100.yaml",
+      "sha": "79a1a91a7f17633dd4d194fcd0b6e64d955fdbb7",
+      "mode": "100644",
+      "bytes": 621
+    },
+    {
+      "path": "tiny_datasets/configs/pvt_v2/autoatten_Trial_80_pvt_v2_t_c100.yaml",
+      "sha": "dfca40272bb5c9754eb8a355ae6b0453cca2e56d",
+      "mode": "100644",
+      "bytes": 596
+    },
+    {
+      "path": "tiny_datasets/configs/swin/autoatten_Trial_105_swin_t_c100.yaml",
+      "sha": "733c6291d70a04f21a12aef77b109b45ff88831d",
+      "mode": "100644",
+      "bytes": 688
+    },
+    {
+      "path": "tiny_datasets/configs/swin/autoatten_Trial_174_swin_t_c100.yaml",
+      "sha": "ac05f7d1e18366590e3260ddee91742d2024d499",
+      "mode": "100644",
+      "bytes": 690
+    },
+    {
+      "path": "tiny_datasets/configs/swin/autoatten_Trial_20_swin_t_c100.yaml",
+      "sha": "9cd9000769e3225804c7a52936709290e165c3e9",
+      "mode": "100644",
+      "bytes": 661
+    },
+    {
+      "path": "tiny_datasets/configs/swin/autoatten_Trial_228_swin_t_c100.yaml",
+      "sha": "7749e2e082bb0f642e136d28e0b095e010281b4e",
+      "mode": "100644",
+      "bytes": 653
+    },
+    {
+      "path": "tiny_datasets/configs/swin/autoatten_Trial_240_swin_t_c100.yaml",
+      "sha": "c4c84c4252dd6a1838d3f7e3da932cca49029033",
+      "mode": "100644",
+      "bytes": 710
+    },
+    {
+      "path": "tiny_datasets/configs/swin/autoatten_Trial_25_swin_t_c100.yaml",
+      "sha": "3fa16325c4b791c5b8012da72f6d21ac02ff2f7e",
+      "mode": "100644",
+      "bytes": 655
+    },
+    {
+      "path": "tiny_datasets/configs/swin/autoatten_Trial_272_swin_t_c100.yaml",
+      "sha": "888916eefeb4320b19943416a53edd733b86a384",
+      "mode": "100644",
+      "bytes": 693
+    },
+    {
+      "path": "tiny_datasets/configs/swin/autoatten_Trial_34_swin_t_c100.yaml",
+      "sha": "5f8f387e088271ee3c50dc28c2b0ec4085d0de5f",
+      "mode": "100644",
+      "bytes": 694
+    },
+    {
+      "path": "tiny_datasets/configs/swin/autoatten_Trial_40_swin_t_c100.yaml",
+      "sha": "6dd7c6219aceb3c8e71ecada69908f01e7fda231",
+      "mode": "100644",
+      "bytes": 694
+    },
+    {
+      "path": "tiny_datasets/configs/swin/autoatten_Trial_76_swin_t_c100.yaml",
+      "sha": "c531513dabda212cd12160d872bdb3913a1d6dc2",
+      "mode": "100644",
+      "bytes": 690
+    },
+    {
+      "path": "tiny_datasets/configs/swin/autoatten_Trial_80_swin_t_c100.yaml",
+      "sha": "8ecdca05754061b49f6b66464a10da9ee23a6419",
+      "mode": "100644",
+      "bytes": 665
+    },
+    {
+      "path": "tiny_datasets/prepare_gt.py",
+      "sha": "3d15be98acddc5ee77b0811c603daafb10190e8c",
+      "mode": "100644",
+      "bytes": 4679
+    },
+    {
+      "path": "tiny_datasets/run_net.py",
+      "sha": "f6b195f99c4de99e08378dd6713c333a4eceb054",
+      "mode": "100644",
+      "bytes": 1821
+    },
+    {
+      "path": "tiny_datasets/travel_search_space.py",
+      "sha": "0c0f01b1faaee95b8e457d8b9c2c0f02ba9e87dd",
+      "mode": "100644",
+      "bytes": 2256
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
