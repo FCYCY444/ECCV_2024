@@ -1,0 +1,313 @@
+{
+  "folder": "CLAMP-ViT",
+  "repo": "georgia-tech-synergy-lab/CLAMP-ViT",
+  "resolved_repo": "gt-synergy-lab/CLAMP-ViT",
+  "status": "imported",
+  "upstream_commit": "76dd4561e26eb1e96adfc36f1bfaac1d3bfa7d12",
+  "ref": "main",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "6e4ae5c2ea0c0cb03dccbde9376d9b5eef76863a11261e51b3d39e53b3737632",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 46,
+  "code_file_count": 23,
+  "source_bytes": 133009,
+  "example_file": "config.py",
+  "omitted": [
+    {
+      "path": "quantized/deit_small.pth",
+      "sha": "917c7501c9b783a0ff9ac955ed55f1e5a19e4abf",
+      "mode": "100644",
+      "reason": "file_exceeds_20_MiB"
+    },
+    {
+      "path": "quantized/deit_tiny.pth",
+      "sha": "8aeffd393402550062e964ba03cfbdf0757ef689",
+      "mode": "100644",
+      "reason": "file_exceeds_20_MiB"
+    }
+  ],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "c3538ffaf16ffc22740712cc789323117f7c2b83",
+      "mode": "100644",
+      "bytes": 1071
+    },
+    {
+      "path": "README.md",
+      "sha": "d7552c789b06e900f6a8c1afdd24301713d5eea0",
+      "mode": "100644",
+      "bytes": 2082
+    },
+    {
+      "path": "config.py",
+      "sha": "6b0293519d9d0552c6abfd8f5caa705d37374bce",
+      "mode": "100644",
+      "bytes": 465
+    },
+    {
+      "path": "models/__init__.py",
+      "sha": "f52a782183d41e6912eea21805b64ab190a74a7a",
+      "mode": "100644",
+      "bytes": 44
+    },
+    {
+      "path": "models/__pycache__/__init__.cpython-38.pyc",
+      "sha": "159cd2d70df147dce91df600b14e3fc677ff6e02",
+      "mode": "100644",
+      "bytes": 199
+    },
+    {
+      "path": "models/__pycache__/layers_quant.cpython-38.pyc",
+      "sha": "1f01c1d47edde744eb39079440a302683aa7a43b",
+      "mode": "100644",
+      "bytes": 7793
+    },
+    {
+      "path": "models/__pycache__/utils.cpython-38.pyc",
+      "sha": "4e5657ab6bfd1a8fe1892e97144fd493c94f5eae",
+      "mode": "100644",
+      "bytes": 6330
+    },
+    {
+      "path": "models/__pycache__/vit_quant.cpython-38.pyc",
+      "sha": "711a461aa83e43c898cc48704514d091e91b9f5e",
+      "mode": "100644",
+      "bytes": 11607
+    },
+    {
+      "path": "models/layers_quant.py",
+      "sha": "cbcbe34ee47074a79ab7065639106a9e6f003f92",
+      "mode": "100644",
+      "bytes": 11438
+    },
+    {
+      "path": "models/ptq/__init__.py",
+      "sha": "2b19b7907bb47d98b37dd6d01855bbf9f2888a96",
+      "mode": "100644",
+      "bytes": 101
+    },
+    {
+      "path": "models/ptq/__pycache__/__init__.cpython-38.pyc",
+      "sha": "debb0837018e8ac6dff15d3e272397a645fe800d",
+      "mode": "100644",
+      "bytes": 319
+    },
+    {
+      "path": "models/ptq/__pycache__/bit_type.cpython-38.pyc",
+      "sha": "0ac116883232c7ab49c9f86cb15a2015300e2a57",
+      "mode": "100644",
+      "bytes": 1674
+    },
+    {
+      "path": "models/ptq/__pycache__/layers.cpython-38.pyc",
+      "sha": "1661723c66c418449d7ed449a77be2cc08cfd453",
+      "mode": "100644",
+      "bytes": 6825
+    },
+    {
+      "path": "models/ptq/bit_type.py",
+      "sha": "2a8937e37d3e2f4e1b11cb2c0fa53370d646879b",
+      "mode": "100644",
+      "bytes": 1160
+    },
+    {
+      "path": "models/ptq/layers.py",
+      "sha": "11ce193116c1ca48c5c22b5d22d20d58d81b8a97",
+      "mode": "100644",
+      "bytes": 9807
+    },
+    {
+      "path": "models/ptq/observer/__init__.py",
+      "sha": "8fd52a9effd8cc7f059ff6f6af3a5242e1ee790c",
+      "mode": "100644",
+      "bytes": 116
+    },
+    {
+      "path": "models/ptq/observer/__pycache__/__init__.cpython-38.pyc",
+      "sha": "ff20e4bdf5dc7b3b9c34b5833b0387be7954b266",
+      "mode": "100644",
+      "bytes": 215
+    },
+    {
+      "path": "models/ptq/observer/__pycache__/base.cpython-38.pyc",
+      "sha": "4ea54923f08293f7aba8c7925bffa01edd6be15a",
+      "mode": "100644",
+      "bytes": 1389
+    },
+    {
+      "path": "models/ptq/observer/__pycache__/build.cpython-38.pyc",
+      "sha": "0f47dab082fd9f8a3fa74aaa5d342e300c9ac862",
+      "mode": "100644",
+      "bytes": 645
+    },
+    {
+      "path": "models/ptq/observer/__pycache__/ema.cpython-38.pyc",
+      "sha": "c06e495a9b1ab0e2d852db0b1cb80fb4f216427a",
+      "mode": "100644",
+      "bytes": 1674
+    },
+    {
+      "path": "models/ptq/observer/__pycache__/minmax.cpython-38.pyc",
+      "sha": "fd21865f816b0eb3f1bddd4fc110b13d0f6bc0c2",
+      "mode": "100644",
+      "bytes": 1621
+    },
+    {
+      "path": "models/ptq/observer/__pycache__/omse.cpython-38.pyc",
+      "sha": "f4416f96f4930fbcc8f2cbee36ab3db3d22adf10",
+      "mode": "100644",
+      "bytes": 1753
+    },
+    {
+      "path": "models/ptq/observer/__pycache__/percentile.cpython-38.pyc",
+      "sha": "20b86c4d034d3ac3348b8ac339921c865117b7a3",
+      "mode": "100644",
+      "bytes": 2053
+    },
+    {
+      "path": "models/ptq/observer/__pycache__/ptf.cpython-38.pyc",
+      "sha": "badd477067aa02c392c6b6d3bdb9414c63ead6ea",
+      "mode": "100644",
+      "bytes": 2121
+    },
+    {
+      "path": "models/ptq/observer/__pycache__/utils.cpython-38.pyc",
+      "sha": "df2f18ad110c28772293f9ee86bb525bf5abccc3",
+      "mode": "100644",
+      "bytes": 452
+    },
+    {
+      "path": "models/ptq/observer/base.py",
+      "sha": "fee7c17d6695a543a20121699a34a806424ae6d8",
+      "mode": "100644",
+      "bytes": 1117
+    },
+    {
+      "path": "models/ptq/observer/build.py",
+      "sha": "7b1afc0d9221bbc077c9e4a717437f45063cd91a",
+      "mode": "100644",
+      "bytes": 590
+    },
+    {
+      "path": "models/ptq/observer/ema.py",
+      "sha": "df4cce935b3ba1ef4672a89afd7eb851aca71a84",
+      "mode": "100644",
+      "bytes": 1983
+    },
+    {
+      "path": "models/ptq/observer/minmax.py",
+      "sha": "787193e611a6e7ae5a5a93f52542a7e71c4444a9",
+      "mode": "100644",
+      "bytes": 1789
+    },
+    {
+      "path": "models/ptq/observer/omse.py",
+      "sha": "1c403213a05b8ada1d3edf8d21add931aa647815",
+      "mode": "100644",
+      "bytes": 2085
+    },
+    {
+      "path": "models/ptq/observer/percentile.py",
+      "sha": "ac0be1497102c81c2064b5599af5b72b8ba9c06a",
+      "mode": "100644",
+      "bytes": 2705
+    },
+    {
+      "path": "models/ptq/observer/ptf.py",
+      "sha": "09c26fcbb4f917d4251f3442013f0503e34055c5",
+      "mode": "100644",
+      "bytes": 2608
+    },
+    {
+      "path": "models/ptq/observer/utils.py",
+      "sha": "bb477fd4af24b851989cf0314aa77193280738a8",
+      "mode": "100644",
+      "bytes": 326
+    },
+    {
+      "path": "models/ptq/quantizer/__init__.py",
+      "sha": "eca98a0ec785672c9883d7b8cc66640c3543e946",
+      "mode": "100644",
+      "bytes": 116
+    },
+    {
+      "path": "models/ptq/quantizer/__pycache__/__init__.cpython-38.pyc",
+      "sha": "d960dd63fadebdb5bad273c6e94168ad67016d60",
+      "mode": "100644",
+      "bytes": 217
+    },
+    {
+      "path": "models/ptq/quantizer/__pycache__/base.cpython-38.pyc",
+      "sha": "d2db0284f8260d361fa858784cadf14a1bfe149b",
+      "mode": "100644",
+      "bytes": 1760
+    },
+    {
+      "path": "models/ptq/quantizer/__pycache__/build.cpython-38.pyc",
+      "sha": "a143ee334e795f8d70b150b9c342e4cbeef4a149",
+      "mode": "100644",
+      "bytes": 484
+    },
+    {
+      "path": "models/ptq/quantizer/__pycache__/log2.cpython-38.pyc",
+      "sha": "7907793d4590d521fe641bbeb169c2d8d39de7ab",
+      "mode": "100644",
+      "bytes": 1094
+    },
+    {
+      "path": "models/ptq/quantizer/__pycache__/uniform.cpython-38.pyc",
+      "sha": "85b4af04057a18d717b373c519a3474a6dd03ae7",
+      "mode": "100644",
+      "bytes": 1536
+    },
+    {
+      "path": "models/ptq/quantizer/base.py",
+      "sha": "4c3edc1b5df7526975bcdb28594b8437e130ff45",
+      "mode": "100644",
+      "bytes": 1427
+    },
+    {
+      "path": "models/ptq/quantizer/build.py",
+      "sha": "9ee64a15376424bbab46250550ad148aa249c462",
+      "mode": "100644",
+      "bytes": 391
+    },
+    {
+      "path": "models/ptq/quantizer/log2.py",
+      "sha": "042f1bd94a4d4c1bc77e17538efd1c197f02718e",
+      "mode": "100644",
+      "bytes": 742
+    },
+    {
+      "path": "models/ptq/quantizer/uniform.py",
+      "sha": "363d4e469a24ff066027ccdbd4927f036b0bfee0",
+      "mode": "100644",
+      "bytes": 1504
+    },
+    {
+      "path": "models/utils.py",
+      "sha": "f0f9d9c11494bf218d264c1e670cd76aaf2a88e7",
+      "mode": "100644",
+      "bytes": 9415
+    },
+    {
+      "path": "models/vit_quant.py",
+      "sha": "a8663ba4c69d415693846526e570ed7fc7f3683a",
+      "mode": "100644",
+      "bytes": 21005
+    },
+    {
+      "path": "test_clamp_vit.py",
+      "sha": "8f56e68ae8a14cef8da89c8eb58584ad90529a59",
+      "mode": "100644",
+      "bytes": 7161
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

@@ -1,0 +1,6 @@
+Original source: https://github.com/georgia-tech-synergy-lab/CLAMP-ViT
+Resolved source: https://github.com/gt-synergy-lab/CLAMP-ViT
+Imported upstream SHA: 76dd4561e26eb1e96adfc36f1bfaac1d3bfa7d12
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30
