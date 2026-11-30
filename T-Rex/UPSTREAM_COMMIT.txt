@@ -1,0 +1,6 @@
+Original source: https://github.com/IDEA-Research/T-Rex
+Resolved source: https://github.com/IDEA-Research/T-Rex
+Imported upstream SHA: e5fd60fb94cd4abb29d5ec180a616e2e0fb36c9f
+Branch: trex2
+Scope: all tracked files
+Snapshot checked on: 2026-11-30

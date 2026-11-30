@@ -1,0 +1,228 @@
+{
+  "folder": "T-Rex",
+  "repo": "IDEA-Research/T-Rex",
+  "resolved_repo": "IDEA-Research/T-Rex",
+  "status": "imported",
+  "upstream_commit": "e5fd60fb94cd4abb29d5ec180a616e2e0fb36c9f",
+  "ref": "trex2",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "42332018a4434e812346a7ee93de479397925e25b2a82d36b58709c70cbd6c81",
+  "scope_paths": [],
+  "license_label": "IDEA License 1.0 (non-commercial research)",
+  "source_file_count": 34,
+  "code_file_count": 10,
+  "source_bytes": 7687128,
+  "example_file": "gradio_demo.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "LICENSE",
+      "sha": "b6c5464b8b1f4feb20c4e46a54e28f47c2ff7ecd",
+      "mode": "100644",
+      "bytes": 6997
+    },
+    {
+      "path": "README.md",
+      "sha": "217f81872a535e171767e3f09a1a15ac0e5a1774",
+      "mode": "100644",
+      "bytes": 10018
+    },
+    {
+      "path": "assets/.DS_Store",
+      "sha": "f8ff5c361db7836c3a56069681aa0f30ad078cb5",
+      "mode": "100644",
+      "bytes": 6148
+    },
+    {
+      "path": "assets/trex2/countanything.jpg",
+      "sha": "80d58a3ea6b8938dc0e33d42d44038a539e5aab7",
+      "mode": "100644",
+      "bytes": 469522
+    },
+    {
+      "path": "assets/trex2/demo.jpg",
+      "sha": "4085e85d8352a56eb4c3b7ca119a430aa57789bd",
+      "mode": "100644",
+      "bytes": 2158879
+    },
+    {
+      "path": "assets/trex2/generic.jpg",
+      "sha": "83d2fcff5a785471b9f21a339a8195ec22a83546",
+      "mode": "100644",
+      "bytes": 91148
+    },
+    {
+      "path": "assets/trex2/gradio.jpg",
+      "sha": "95cdc21e0819ba3cce98aea97e4789ab5518b42c",
+      "mode": "100644",
+      "bytes": 525209
+    },
+    {
+      "path": "assets/trex2/head.jpg",
+      "sha": "13f4a80ce1b4f40fbdb721d51890c5b460f5f105",
+      "mode": "100644",
+      "bytes": 186748
+    },
+    {
+      "path": "assets/trex2/interactive_0.jpg",
+      "sha": "f9325feec21d12736ddb44ab8693313cfd4e7fec",
+      "mode": "100644",
+      "bytes": 705039
+    },
+    {
+      "path": "assets/trex2/interactive_1.jpg",
+      "sha": "22cd0544a775723b3ea142926ccdd2764da8d11e",
+      "mode": "100644",
+      "bytes": 69875
+    },
+    {
+      "path": "assets/trex2/method.jpg",
+      "sha": "d1624a34bfa0ca4739edfe7baf25aa44fe4f7fe1",
+      "mode": "100644",
+      "bytes": 387556
+    },
+    {
+      "path": "assets/trex2/trexlabel.jpg",
+      "sha": "7469eb81cee38d6c1ff6202f8a02f10923f062c8",
+      "mode": "100644",
+      "bytes": 1011396
+    },
+    {
+      "path": "assets/trex2/video_cover.jpg",
+      "sha": "c0907802661e3ea6d3a14c41dc6af4640e561271",
+      "mode": "100644",
+      "bytes": 329313
+    },
+    {
+      "path": "assets/trex2/video_cover2.png",
+      "sha": "9c061aad02b542aaeb80faf63f42a773f9ac104f",
+      "mode": "100644",
+      "bytes": 1212566
+    },
+    {
+      "path": "assets/trex2_api_examples/generic_prompt1.jpg",
+      "sha": "9dccfde987aa97baa57672e3f9e0e343ead6bb0a",
+      "mode": "100644",
+      "bytes": 70528
+    },
+    {
+      "path": "assets/trex2_api_examples/generic_prompt2.jpg",
+      "sha": "0ae888c32d8c62e493d7db35bde8d44ee28b5df4",
+      "mode": "100644",
+      "bytes": 81986
+    },
+    {
+      "path": "assets/trex2_api_examples/generic_target.jpg",
+      "sha": "c84afab2c775a9ac0df9fb5ce2394c22641b7e6c",
+      "mode": "100644",
+      "bytes": 83546
+    },
+    {
+      "path": "assets/trex2_api_examples/interactive1.jpeg",
+      "sha": "39fbabb6a1f61946264d11ed40d1f4f6f35e2525",
+      "mode": "100644",
+      "bytes": 218438
+    },
+    {
+      "path": "demo_examples/customize_embedding.py",
+      "sha": "460e1683601c9fd300141c01dc46fbc0a5f85276",
+      "mode": "100644",
+      "bytes": 1686
+    },
+    {
+      "path": "demo_examples/embedding_inference.py",
+      "sha": "85ceab9e77686f4c0e32ab7371a5a9677191fd92",
+      "mode": "100644",
+      "bytes": 1689
+    },
+    {
+      "path": "demo_examples/football_player_embedding.txt",
+      "sha": "5c10cf5eb62f6b232aeb8c813ab06b2b97e9b97b",
+      "mode": "100644",
+      "bytes": 1876
+    },
+    {
+      "path": "demo_examples/generic_inference.py",
+      "sha": "994635503f9b6a9718067c8c442182c92170dbd1",
+      "mode": "100644",
+      "bytes": 2338
+    },
+    {
+      "path": "demo_examples/interactive_inference.py",
+      "sha": "2198e208d4c787013d6963067581ec78d5b8d86d",
+      "mode": "100644",
+      "bytes": 2241
+    },
+    {
+      "path": "gradio_demo.py",
+      "sha": "04a5f175827d5357e7d403e803c1344989f812fa",
+      "mode": "100644",
+      "bytes": 15634
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "a8eeee5cd68779917e180a3124bad65a8c643659",
+      "mode": "100644",
+      "bytes": 33
+    },
+    {
+      "path": "setup.py",
+      "sha": "51fe9a47082530800e6f25b6e329745e36fddbfb",
+      "mode": "100644",
+      "bytes": 4324
+    },
+    {
+      "path": "trex/__init__.py",
+      "sha": "efbe8b31fc0cc96e8428879d3b0b759ca1e5f8c4",
+      "mode": "100644",
+      "bytes": 120
+    },
+    {
+      "path": "trex/__pycache__/__init__.cpython-38.pyc",
+      "sha": "21e1dd017649546d7e4f33c98e37fe792e898a6d",
+      "mode": "100644",
+      "bytes": 290
+    },
+    {
+      "path": "trex/__pycache__/model_wrapper.cpython-38.pyc",
+      "sha": "1c9b30f779edda1e2576f644fc1d6d3b23954dcf",
+      "mode": "100644",
+      "bytes": 13448
+    },
+    {
+      "path": "trex/__pycache__/visualize.cpython-38.pyc",
+      "sha": "591283162fea827a02b0ee22cacfecbc0de8c78c",
+      "mode": "100644",
+      "bytes": 2978
+    },
+    {
+      "path": "trex/model_wrapper.py",
+      "sha": "3d3760eb7819e19a86a22bbfa87707680377d5d6",
+      "mode": "100644",
+      "bytes": 11144
+    },
+    {
+      "path": "trex/version.py",
+      "sha": "e47bc94e95798311af8a2c4ece9e0138a0b4037b",
+      "mode": "100644",
+      "bytes": 21
+    },
+    {
+      "path": "trex/visualize.py",
+      "sha": "6e62f9ae581af3703e4ff270245a962601d6f0f9",
+      "mode": "100644",
+      "bytes": 4394
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
