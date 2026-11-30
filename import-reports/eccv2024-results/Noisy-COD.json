@@ -1,0 +1,504 @@
+{
+  "folder": "Noisy-COD",
+  "repo": "zhangjinCV/Noisy-COD",
+  "resolved_repo": "zhangjinCV/Noisy-COD",
+  "status": "imported",
+  "upstream_commit": "c9d1aec7d99f6bccdb8aa0b3af028d2d186905d2",
+  "ref": "main",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "2182b0c36a04da1c28d7a7ee9dd722593a9cb8c478bd9189bb62502f69644b0a",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 80,
+  "code_file_count": 47,
+  "source_bytes": 4507927,
+  "example_file": "code/TrainANet/Test.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "546b79f19d9ae88004d8ee199420e0964abea16a",
+      "mode": "100644",
+      "bytes": 1065
+    },
+    {
+      "path": "README.md",
+      "sha": "496559a796364a3fb25bfd88efac74d4f9ae1014",
+      "mode": "100644",
+      "bytes": 6748
+    },
+    {
+      "path": "code/TrainANet/LICENSE",
+      "sha": "135757be1c29763b5323f66c3e31884412c8dc3e",
+      "mode": "100644",
+      "bytes": 1071
+    },
+    {
+      "path": "code/TrainANet/Test.py",
+      "sha": "5799f1bdf3653aa89abdb9c4acfe4bebece0a89c",
+      "mode": "100644",
+      "bytes": 2586
+    },
+    {
+      "path": "code/TrainANet/TrainDDP.py",
+      "sha": "20b119942d6546aff654c81de593d401949a05da",
+      "mode": "100644",
+      "bytes": 10034
+    },
+    {
+      "path": "code/TrainANet/add_data.py",
+      "sha": "0d6698a77aeb3dcee1dd8d829bdd988ec89d9bff",
+      "mode": "100644",
+      "bytes": 2455
+    },
+    {
+      "path": "code/TrainANet/lib/ConvNeXt.py",
+      "sha": "3038dae90146f173aa0c127c271d42188dca8ae8",
+      "mode": "100644",
+      "bytes": 9119
+    },
+    {
+      "path": "code/TrainANet/lib/Modules.py",
+      "sha": "d911637dc5acc731e86ee2df035e3e17abccd432",
+      "mode": "100644",
+      "bytes": 22384
+    },
+    {
+      "path": "code/TrainANet/lib/Network.py",
+      "sha": "a83739ae8e75a52f83a025747f003df1645b86cf",
+      "mode": "100644",
+      "bytes": 14815
+    },
+    {
+      "path": "code/TrainANet/lib/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "code/TrainANet/lib/__pycache__/ConvNeXt.cpython-39.pyc",
+      "sha": "1aee4892375ba6bc44b8416aa424ca72889188e8",
+      "mode": "100644",
+      "bytes": 8626
+    },
+    {
+      "path": "code/TrainANet/lib/__pycache__/Network.cpython-39.pyc",
+      "sha": "9f3f473d9c21e3d94266ca412d397ff77b01d3a9",
+      "mode": "100644",
+      "bytes": 12221
+    },
+    {
+      "path": "code/TrainANet/lib/__pycache__/__init__.cpython-39.pyc",
+      "sha": "7251af53f79e9b11037c273195afde3d35a62461",
+      "mode": "100644",
+      "bytes": 240
+    },
+    {
+      "path": "code/TrainANet/lib/__pycache__/pvtv2.cpython-39.pyc",
+      "sha": "73840b9a74bf7b91518ecdf73208f6a39b0fea56",
+      "mode": "100644",
+      "bytes": 13541
+    },
+    {
+      "path": "code/TrainANet/lib/pvtv2.py",
+      "sha": "2e9e4998c79adb134e136b4fe149908ba94f13be",
+      "mode": "100644",
+      "bytes": 15331
+    },
+    {
+      "path": "code/TrainANet/lib/readme.md",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644",
+      "bytes": 1
+    },
+    {
+      "path": "code/TrainANet/lib/res2net.py",
+      "sha": "6dca257dc9f1c9862fcae402216451e91aba73d4",
+      "mode": "100644",
+      "bytes": 8066
+    },
+    {
+      "path": "code/TrainANet/lib/resnet.py",
+      "sha": "2825394e1fa5c963fc62aa349fb6adc380412c94",
+      "mode": "100644",
+      "bytes": 13692
+    },
+    {
+      "path": "code/TrainANet/readme.md",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644",
+      "bytes": 1
+    },
+    {
+      "path": "code/TrainANet/requirements.txt",
+      "sha": "808fd00dde500fb131633f320b676429769f66e5",
+      "mode": "100644",
+      "bytes": 3898
+    },
+    {
+      "path": "code/TrainANet/split_data.py",
+      "sha": "e17a84c0169ca38f706363d0cbe3022062cc5fb6",
+      "mode": "100644",
+      "bytes": 4565
+    },
+    {
+      "path": "code/TrainANet/utils/FeatureViz.py",
+      "sha": "42e79105ed8a73071a1282b310cb80c76e7f5124",
+      "mode": "100644",
+      "bytes": 2647
+    },
+    {
+      "path": "code/TrainANet/utils/MyFeatureVisulization.py",
+      "sha": "e19daae85380143b8518d956da2ffeb4c632604d",
+      "mode": "100644",
+      "bytes": 1546
+    },
+    {
+      "path": "code/TrainANet/utils/__pycache__/data_val.cpython-39.pyc",
+      "sha": "28f9b4a1b11bc2e54fe2b4dfea7705aae4f06abc",
+      "mode": "100644",
+      "bytes": 5447
+    },
+    {
+      "path": "code/TrainANet/utils/__pycache__/utils.cpython-39.pyc",
+      "sha": "d5395c66e85f3e8ecb84f1256f77bcbd0fba2164",
+      "mode": "100644",
+      "bytes": 3456
+    },
+    {
+      "path": "code/TrainANet/utils/cod10k_subclass_split.py",
+      "sha": "b8121ede1c84afeef2c3267b8cce9699787f2de9",
+      "mode": "100644",
+      "bytes": 870
+    },
+    {
+      "path": "code/TrainANet/utils/data_val.py",
+      "sha": "a12e8814070cc17113cc66abe60f71b481e32b3b",
+      "mode": "100644",
+      "bytes": 6162
+    },
+    {
+      "path": "code/TrainANet/utils/dataloader.py",
+      "sha": "bb621b027b69681ed51ce87d4d9465a72498a0a9",
+      "mode": "100644",
+      "bytes": 4936
+    },
+    {
+      "path": "code/TrainANet/utils/edegs.py",
+      "sha": "63c72f8a4de7ac58d8c8a67210e5b896077d4bf9",
+      "mode": "100644",
+      "bytes": 817
+    },
+    {
+      "path": "code/TrainANet/utils/fps.py",
+      "sha": "850f6e8194f6035bf1a0223cf98a1d6b9be7e76f",
+      "mode": "100644",
+      "bytes": 2353
+    },
+    {
+      "path": "code/TrainANet/utils/generate_LaTeX.py",
+      "sha": "62f4db1d421733f5f1e0851a8e8a67756a07f492",
+      "mode": "100644",
+      "bytes": 1457
+    },
+    {
+      "path": "code/TrainANet/utils/heatmap.py",
+      "sha": "1f8a59a09798dd4f39b1c431e34cc75ff82c39fe",
+      "mode": "100644",
+      "bytes": 905
+    },
+    {
+      "path": "code/TrainANet/utils/pytorch_jittor_convert.py",
+      "sha": "dd4991fc2caf0f8c821b7922c5862acb9e54b27b",
+      "mode": "100644",
+      "bytes": 194
+    },
+    {
+      "path": "code/TrainANet/utils/readme.md",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644",
+      "bytes": 1
+    },
+    {
+      "path": "code/TrainANet/utils/tif2png.py",
+      "sha": "883cda7a808c704531f00c057dc7a9d478821892",
+      "mode": "100644",
+      "bytes": 1009
+    },
+    {
+      "path": "code/TrainANet/utils/utils.py",
+      "sha": "a06d72760d731e6d993d2731c8ca04d928fda097",
+      "mode": "100644",
+      "bytes": 3572
+    },
+    {
+      "path": "code/TrainPNet/Framework.png",
+      "sha": "3d30f0c3fa6d1213eadd13fcff5c233a81b1508a",
+      "mode": "100644",
+      "bytes": 411117
+    },
+    {
+      "path": "code/TrainPNet/LICENSE",
+      "sha": "135757be1c29763b5323f66c3e31884412c8dc3e",
+      "mode": "100644",
+      "bytes": 1071
+    },
+    {
+      "path": "code/TrainPNet/Test.py",
+      "sha": "a6377a3c675ae134340f84276b58f1621eded7db",
+      "mode": "100644",
+      "bytes": 2401
+    },
+    {
+      "path": "code/TrainPNet/TrainDDP.py",
+      "sha": "ce48e4caf2b20f935b53e11a96419f6ccf4cd0e7",
+      "mode": "100644",
+      "bytes": 12336
+    },
+    {
+      "path": "code/TrainPNet/add_data.py",
+      "sha": "d4be817a3610053ed2dbcfbcb2de9777e6653f8c",
+      "mode": "100644",
+      "bytes": 1690
+    },
+    {
+      "path": "code/TrainPNet/cal_stage_iou.py",
+      "sha": "ad5efbe8b82f01eade720eef85da7b0da30a6667",
+      "mode": "100644",
+      "bytes": 2839
+    },
+    {
+      "path": "code/TrainPNet/lib/GatedConv.py",
+      "sha": "87b9ce55d1bb61f05273feacb92de1340bba7965",
+      "mode": "100644",
+      "bytes": 1480
+    },
+    {
+      "path": "code/TrainPNet/lib/Modules.py",
+      "sha": "aa5d1d6e1152dbb2ea9e94721571d77eba05c8e1",
+      "mode": "100644",
+      "bytes": 21997
+    },
+    {
+      "path": "code/TrainPNet/lib/Network.py",
+      "sha": "8aede1a745e6064e8db79cb6ec0b7e1b78fd2e8d",
+      "mode": "100644",
+      "bytes": 14282
+    },
+    {
+      "path": "code/TrainPNet/lib/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "code/TrainPNet/lib/__pycache__/Network.cpython-39.pyc",
+      "sha": "7f863afeb06add11ecfd8921fcaf5da902aee784",
+      "mode": "100644",
+      "bytes": 11523
+    },
+    {
+      "path": "code/TrainPNet/lib/__pycache__/__init__.cpython-39.pyc",
+      "sha": "5d2558599a70d376c361aed6090199b56a99752b",
+      "mode": "100644",
+      "bytes": 240
+    },
+    {
+      "path": "code/TrainPNet/lib/__pycache__/pvtv2.cpython-39.pyc",
+      "sha": "7c109402d3719ac735e2accc3128b5cb13b93d86",
+      "mode": "100644",
+      "bytes": 13769
+    },
+    {
+      "path": "code/TrainPNet/lib/lightpct.py",
+      "sha": "7d502a11101e22fba2ac170c99d15c09b2baa5a4",
+      "mode": "100644",
+      "bytes": 15612
+    },
+    {
+      "path": "code/TrainPNet/lib/pvtv2.py",
+      "sha": "94bf542e0966b89cd28c125f86a240cab1ad16df",
+      "mode": "100644",
+      "bytes": 15525
+    },
+    {
+      "path": "code/TrainPNet/lib/readme.md",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644",
+      "bytes": 1
+    },
+    {
+      "path": "code/TrainPNet/lib/res2net.py",
+      "sha": "6dca257dc9f1c9862fcae402216451e91aba73d4",
+      "mode": "100644",
+      "bytes": 8066
+    },
+    {
+      "path": "code/TrainPNet/lib/resnet.py",
+      "sha": "ebdd80f14323b1e1ff082d787a6e9b247d7a579c",
+      "mode": "100644",
+      "bytes": 2755
+    },
+    {
+      "path": "code/TrainPNet/readme.md",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644",
+      "bytes": 1
+    },
+    {
+      "path": "code/TrainPNet/requirements.txt",
+      "sha": "808fd00dde500fb131633f320b676429769f66e5",
+      "mode": "100644",
+      "bytes": 3898
+    },
+    {
+      "path": "code/TrainPNet/utils/FeatureViz.py",
+      "sha": "42e79105ed8a73071a1282b310cb80c76e7f5124",
+      "mode": "100644",
+      "bytes": 2647
+    },
+    {
+      "path": "code/TrainPNet/utils/MyFeatureVisulization.py",
+      "sha": "e19daae85380143b8518d956da2ffeb4c632604d",
+      "mode": "100644",
+      "bytes": 1546
+    },
+    {
+      "path": "code/TrainPNet/utils/__pycache__/data_val.cpython-39.pyc",
+      "sha": "8c073731da48c8d35621a861939b09471d76e3d5",
+      "mode": "100644",
+      "bytes": 5075
+    },
+    {
+      "path": "code/TrainPNet/utils/__pycache__/utils.cpython-39.pyc",
+      "sha": "f4e2d54f5bda1697c626ea812745e45b8de82294",
+      "mode": "100644",
+      "bytes": 3456
+    },
+    {
+      "path": "code/TrainPNet/utils/cod10k_subclass_split.py",
+      "sha": "b8121ede1c84afeef2c3267b8cce9699787f2de9",
+      "mode": "100644",
+      "bytes": 870
+    },
+    {
+      "path": "code/TrainPNet/utils/data_val.py",
+      "sha": "f3769044e431661632fe6617e6a93c8607d6352e",
+      "mode": "100644",
+      "bytes": 5583
+    },
+    {
+      "path": "code/TrainPNet/utils/dataloader.py",
+      "sha": "bb621b027b69681ed51ce87d4d9465a72498a0a9",
+      "mode": "100644",
+      "bytes": 4936
+    },
+    {
+      "path": "code/TrainPNet/utils/edegs.py",
+      "sha": "63c72f8a4de7ac58d8c8a67210e5b896077d4bf9",
+      "mode": "100644",
+      "bytes": 817
+    },
+    {
+      "path": "code/TrainPNet/utils/fps.py",
+      "sha": "850f6e8194f6035bf1a0223cf98a1d6b9be7e76f",
+      "mode": "100644",
+      "bytes": 2353
+    },
+    {
+      "path": "code/TrainPNet/utils/generate_LaTeX.py",
+      "sha": "62f4db1d421733f5f1e0851a8e8a67756a07f492",
+      "mode": "100644",
+      "bytes": 1457
+    },
+    {
+      "path": "code/TrainPNet/utils/heatmap.py",
+      "sha": "1f8a59a09798dd4f39b1c431e34cc75ff82c39fe",
+      "mode": "100644",
+      "bytes": 905
+    },
+    {
+      "path": "code/TrainPNet/utils/pytorch_jittor_convert.py",
+      "sha": "dd4991fc2caf0f8c821b7922c5862acb9e54b27b",
+      "mode": "100644",
+      "bytes": 194
+    },
+    {
+      "path": "code/TrainPNet/utils/readm.md",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644",
+      "bytes": 1
+    },
+    {
+      "path": "code/TrainPNet/utils/tif2png.py",
+      "sha": "883cda7a808c704531f00c057dc7a9d478821892",
+      "mode": "100644",
+      "bytes": 1009
+    },
+    {
+      "path": "code/TrainPNet/utils/utils.py",
+      "sha": "a06d72760d731e6d993d2731c8ca04d928fda097",
+      "mode": "100644",
+      "bytes": 3572
+    },
+    {
+      "path": "code/data/training and testing data.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "code/pseudo_label/pesudo_label_generated_by_PNet.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "code/results/results_from_ANet.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "code/weight/weight_saved_for_ANet_PNet.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "figure/compare.png",
+      "sha": "7454681aa217f3ba8b9bcb7a6b2ca44cf75296d2",
+      "mode": "100644",
+      "bytes": 739057
+    },
+    {
+      "path": "figure/model.png",
+      "sha": "0aae7ec471fd4a93163413d4ee41da2b2da39c3f",
+      "mode": "100644",
+      "bytes": 656884
+    },
+    {
+      "path": "figure/model2.png",
+      "sha": "6554cddacfef0fc5428a2e74c640d41f24347fd3",
+      "mode": "100644",
+      "bytes": 905618
+    },
+    {
+      "path": "figure/performance.png",
+      "sha": "297b68b88fd8415397eac2a6ea7585d80e18fd99",
+      "mode": "100644",
+      "bytes": 490123
+    },
+    {
+      "path": "figure/show2.png",
+      "sha": "fdbbf515262bfe27da75b311ca127b94234ad2d2",
+      "mode": "100644",
+      "bytes": 955390
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
