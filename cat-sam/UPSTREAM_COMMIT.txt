@@ -1,0 +1,6 @@
+Original source: https://github.com/weihao1115/cat-sam
+Resolved source: https://github.com/weihao1115/cat-sam
+Imported upstream SHA: 47b513bda0f2a97fe406e4035e434ff43b24b096
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30

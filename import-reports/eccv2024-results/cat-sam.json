@@ -1,0 +1,258 @@
+{
+  "folder": "cat-sam",
+  "repo": "weihao1115/cat-sam",
+  "resolved_repo": "weihao1115/cat-sam",
+  "status": "imported",
+  "upstream_commit": "47b513bda0f2a97fe406e4035e434ff43b24b096",
+  "ref": "main",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "f0ded1c09c92fefef224ad69a9a2ef2df1a1908b089c08e40522efb057cde8e1",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 39,
+  "code_file_count": 30,
+  "source_bytes": 564687,
+  "example_file": "misc.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "5fc8111eabf655648cf67fed9f5a0df1beabed2b",
+      "mode": "100644",
+      "bytes": 22
+    },
+    {
+      "path": "LICENSE",
+      "sha": "1c40bfb9fdcb49945a090efef6e83be252b6395b",
+      "mode": "100644",
+      "bytes": 1068
+    },
+    {
+      "path": "README.md",
+      "sha": "f8ba12e424c3828fbd5596742b26ba640a63519a",
+      "mode": "100644",
+      "bytes": 8460
+    },
+    {
+      "path": "cat_sam/datasets/base.py",
+      "sha": "4b56df40325a4f0668ded358be9576be307675ec",
+      "mode": "100644",
+      "bytes": 7825
+    },
+    {
+      "path": "cat_sam/datasets/kvasir.py",
+      "sha": "ea7667e1d50abf4d74f36fafd3c0ce91050ee9a6",
+      "mode": "100644",
+      "bytes": 1853
+    },
+    {
+      "path": "cat_sam/datasets/misc.py",
+      "sha": "af56cb38e195b1d13174e8277770875fffb70ea3",
+      "mode": "100644",
+      "bytes": 7574
+    },
+    {
+      "path": "cat_sam/datasets/sbu.py",
+      "sha": "f6a97566babac69648a79a166c3948fa9d69546b",
+      "mode": "100644",
+      "bytes": 1475
+    },
+    {
+      "path": "cat_sam/datasets/transforms.py",
+      "sha": "d485609061a006445eab792634c8700c152ac79c",
+      "mode": "100644",
+      "bytes": 3139
+    },
+    {
+      "path": "cat_sam/datasets/whu.py",
+      "sha": "747cdac85ca457864cf31451b537c3c534c3a8a1",
+      "mode": "100644",
+      "bytes": 1434
+    },
+    {
+      "path": "cat_sam/models/decoders.py",
+      "sha": "fcc70e8c74865ec85224dc1e17d9ff162a3716c2",
+      "mode": "100644",
+      "bytes": 8559
+    },
+    {
+      "path": "cat_sam/models/encoders.py",
+      "sha": "066e8b8dffb1c03d83eebbbbf9951866fc30233d",
+      "mode": "100644",
+      "bytes": 4726
+    },
+    {
+      "path": "cat_sam/models/modeling.py",
+      "sha": "da41a70c9973409e06e6795a3a61948790f6c4af",
+      "mode": "100644",
+      "bytes": 20767
+    },
+    {
+      "path": "cat_sam/models/module_lib.py",
+      "sha": "3d6026c3d6b5a4cebf157ef4a11a610fc687053a",
+      "mode": "100644",
+      "bytes": 12687
+    },
+    {
+      "path": "cat_sam/models/segment_anything_ext/__init__.py",
+      "sha": "5514ce3b30664acb27d7ce138284302eaa2b852e",
+      "mode": "100644",
+      "bytes": 327
+    },
+    {
+      "path": "cat_sam/models/segment_anything_ext/build_sam.py",
+      "sha": "07abfca24e96eced7f13bdefd3212ce1b77b8999",
+      "mode": "100644",
+      "bytes": 2929
+    },
+    {
+      "path": "cat_sam/models/segment_anything_ext/modeling/__init__.py",
+      "sha": "38e906243d898d7fc071c0fe218338c5cace3ea1",
+      "mode": "100644",
+      "bytes": 385
+    },
+    {
+      "path": "cat_sam/models/segment_anything_ext/modeling/common.py",
+      "sha": "2bf15236a3eb24d8526073bc4fa2b274cccb3f96",
+      "mode": "100644",
+      "bytes": 1479
+    },
+    {
+      "path": "cat_sam/models/segment_anything_ext/modeling/image_encoder.py",
+      "sha": "ac72b683c23c2c87bd3eef5c7e0444000cbe6b72",
+      "mode": "100644",
+      "bytes": 16691
+    },
+    {
+      "path": "cat_sam/models/segment_anything_ext/modeling/mask_decoder.py",
+      "sha": "19632e336a9c5f62b884dd551299c69bf3d75c5a",
+      "mode": "100644",
+      "bytes": 6615
+    },
+    {
+      "path": "cat_sam/models/segment_anything_ext/modeling/prompt_encoder.py",
+      "sha": "c3143f4f8e02ddd7ca8587b40ff5d47c3a6b7ef3",
+      "mode": "100644",
+      "bytes": 8594
+    },
+    {
+      "path": "cat_sam/models/segment_anything_ext/modeling/sam.py",
+      "sha": "59b4d09ee44b9a0668400d2add799ac3d8ad9955",
+      "mode": "100644",
+      "bytes": 7020
+    },
+    {
+      "path": "cat_sam/models/segment_anything_ext/modeling/transformer.py",
+      "sha": "f1a2812f613cc55b1d0b3e3e1d0c84a760d1fb87",
+      "mode": "100644",
+      "bytes": 8396
+    },
+    {
+      "path": "cat_sam/models/segment_anything_ext/utils/__init__.py",
+      "sha": "5277f46157403e47fd830fc519144b97ef69d4ae",
+      "mode": "100644",
+      "bytes": 197
+    },
+    {
+      "path": "cat_sam/models/segment_anything_ext/utils/transforms.py",
+      "sha": "3ad346661f84b0647026e130a552c4b38b83e2ac",
+      "mode": "100644",
+      "bytes": 3968
+    },
+    {
+      "path": "cat_sam/utils/evaluators.py",
+      "sha": "94474eff7c6696b0387cb6bb6f5b0d1c7804416b",
+      "mode": "100644",
+      "bytes": 5690
+    },
+    {
+      "path": "cat_sam/utils/samhq_misc.py",
+      "sha": "a9eb947f7e8e091889e1051a208e7b55ab649206",
+      "mode": "100644",
+      "bytes": 17714
+    },
+    {
+      "path": "data/kvasir/README.md",
+      "sha": "926ecfc749afe68b201e2a459f2810dfce45134b",
+      "mode": "100644",
+      "bytes": 804
+    },
+    {
+      "path": "data/kvasir/preprocess.py",
+      "sha": "2dbb5d224a5887971b31e8d243fd99f1edbd77ae",
+      "mode": "100644",
+      "bytes": 1973
+    },
+    {
+      "path": "data/sbu/README.md",
+      "sha": "147f33a7a368f6854b172ef2517b141893f2df56",
+      "mode": "100644",
+      "bytes": 658
+    },
+    {
+      "path": "data/sbu/preprocess.py",
+      "sha": "9286807f5623141f1b8cdf348bda4e4a6eb6d6be",
+      "mode": "100644",
+      "bytes": 1176
+    },
+    {
+      "path": "data/whu/README.md",
+      "sha": "9666f72ab3abd20a4bcece772e5ead0484e74292",
+      "mode": "100644",
+      "bytes": 844
+    },
+    {
+      "path": "data/whu/preprocess.py",
+      "sha": "e41d88b53db419547d58fff7bcac318efb549922",
+      "mode": "100644",
+      "bytes": 1126
+    },
+    {
+      "path": "figs/1_shot.png",
+      "sha": "4798ab64bdd14f3093ef091a17559a3680d92652",
+      "mode": "100644",
+      "bytes": 197786
+    },
+    {
+      "path": "figs/CAT-SAM.png",
+      "sha": "da9ee340139745798642cc5a164359b5d4be7453",
+      "mode": "100644",
+      "bytes": 178663
+    },
+    {
+      "path": "misc.py",
+      "sha": "e8999fff64fc94bebd002822ada38da2dcf1b4df",
+      "mode": "100644",
+      "bytes": 1691
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "d668fea9d338b6e40d4af757ab1b590137697396",
+      "mode": "100644",
+      "bytes": 128
+    },
+    {
+      "path": "setup.py",
+      "sha": "1e8cbed95474d6804b8c4a9ec0e440024a8376fa",
+      "mode": "100644",
+      "bytes": 314
+    },
+    {
+      "path": "test.py",
+      "sha": "8632c0d2907d93818a72f2cf1874b17ca776c7b8",
+      "mode": "100644",
+      "bytes": 4521
+    },
+    {
+      "path": "train.py",
+      "sha": "35fce0ac36bbb8947b332ef6a926b2d2951032c6",
+      "mode": "100644",
+      "bytes": 15409
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
