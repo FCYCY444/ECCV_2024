@@ -1,0 +1,6 @@
+Original source: https://github.com/zhiqin1998/bdc
+Resolved source: https://github.com/zhiqin1998/bdc
+Imported upstream SHA: dfd0257bfa248f1e23d027a9e1a229720678e208
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30
