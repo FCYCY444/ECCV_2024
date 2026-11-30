@@ -1,0 +1,6 @@
+Original source: https://github.com/ziplab/SN-Netv2
+Resolved source: https://github.com/ziplab/SN-Netv2
+Imported upstream SHA: dd17607f350c704023b4969672ec07c28aa1c4e0
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30
