@@ -1,0 +1,6 @@
+Original source: https://github.com/mc-lan/ClearCLIP
+Resolved source: https://github.com/mc-lan/ClearCLIP
+Imported upstream SHA: ad68a404d55d48d27330b93554eb64a234ff717f
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30

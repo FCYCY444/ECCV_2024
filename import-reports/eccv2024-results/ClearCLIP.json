@@ -1,0 +1,972 @@
+{
+  "folder": "ClearCLIP",
+  "repo": "mc-lan/ClearCLIP",
+  "resolved_repo": "mc-lan/ClearCLIP",
+  "status": "imported",
+  "upstream_commit": "ad68a404d55d48d27330b93554eb64a234ff717f",
+  "ref": "main",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "97b2a35947f7b2ae190d535b029242a7012b12bb29aade387135a4abd834e451",
+  "scope_paths": [],
+  "license_label": "NTU S-Lab License 1.0 (non-commercial)",
+  "source_file_count": 158,
+  "code_file_count": 75,
+  "source_bytes": 10121709,
+  "example_file": "clearclip_segmentor.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "BLIP/BLIP.gif",
+      "sha": "24ebce12596d157b0e2ff21c2f9d002b99b02312",
+      "mode": "100644",
+      "bytes": 6707660
+    },
+    {
+      "path": "BLIP/CODEOWNERS",
+      "sha": "522fa4a0f715cd0328b9b9dbacae00e060193f43",
+      "mode": "100644",
+      "bytes": 140
+    },
+    {
+      "path": "BLIP/CODE_OF_CONDUCT.md",
+      "sha": "b6724718c9512d730bb7f1bcc5848cd420241407",
+      "mode": "100644",
+      "bytes": 5159
+    },
+    {
+      "path": "BLIP/LICENSE.txt",
+      "sha": "a63e87f4e1e90c96861648a16a7304d97d3c3f7b",
+      "mode": "100644",
+      "bytes": 1482
+    },
+    {
+      "path": "BLIP/README.md",
+      "sha": "7923e2119361be467ef4da36ad167cdcc1344e08",
+      "mode": "100644",
+      "bytes": 9544
+    },
+    {
+      "path": "BLIP/SECURITY.md",
+      "sha": "8249025739809035264e7776583b2f3ec100553c",
+      "mode": "100644",
+      "bytes": 401
+    },
+    {
+      "path": "BLIP/cog.yaml",
+      "sha": "c1dfcc430a4cab0fdd2a60a682336219a61c4a4f",
+      "mode": "100644",
+      "bytes": 350
+    },
+    {
+      "path": "BLIP/configs/bert_config.json",
+      "sha": "3ef38aabc7f966b53079e9d559dc59e459cc0051",
+      "mode": "100644",
+      "bytes": 485
+    },
+    {
+      "path": "BLIP/configs/caption_coco.yaml",
+      "sha": "42eab7030c0310ba2f265baf36fa1400aa6e5846",
+      "mode": "100644",
+      "bytes": 651
+    },
+    {
+      "path": "BLIP/configs/med_config.json",
+      "sha": "0ffad0a6f3c2f9f11b8faa84529d9860bb70327a",
+      "mode": "100644",
+      "bytes": 485
+    },
+    {
+      "path": "BLIP/configs/nlvr.yaml",
+      "sha": "2d1122aadb1a776bd347068233096b0c984f648b",
+      "mode": "100644",
+      "bytes": 441
+    },
+    {
+      "path": "BLIP/configs/nocaps.yaml",
+      "sha": "9028135859b94aef5324c85c80e376c609d8a089",
+      "mode": "100644",
+      "bytes": 352
+    },
+    {
+      "path": "BLIP/configs/pretrain.yaml",
+      "sha": "02355ee0228932803c661616485bf315e862b826",
+      "mode": "100644",
+      "bytes": 479
+    },
+    {
+      "path": "BLIP/configs/retrieval_coco.yaml",
+      "sha": "a8569e9b67112fe3605ac25e4fdc0231f7975378",
+      "mode": "100644",
+      "bytes": 655
+    },
+    {
+      "path": "BLIP/configs/retrieval_flickr.yaml",
+      "sha": "d75ea4eed87c9a001523c5e5914998c5e737594d",
+      "mode": "100644",
+      "bytes": 658
+    },
+    {
+      "path": "BLIP/configs/retrieval_msrvtt.yaml",
+      "sha": "395f62542bb22d706b8e19e2455d2c7298984d0b",
+      "mode": "100644",
+      "bytes": 354
+    },
+    {
+      "path": "BLIP/configs/vqa.yaml",
+      "sha": "74327e6d0a34672023b44569558fe8beeb052548",
+      "mode": "100644",
+      "bytes": 639
+    },
+    {
+      "path": "BLIP/data/__init__.py",
+      "sha": "0be209acf415855ea6ef753efedf903b5decb6b9",
+      "mode": "100644",
+      "bytes": 5189
+    },
+    {
+      "path": "BLIP/data/coco_karpathy_dataset.py",
+      "sha": "a34d29205f42aa09695b160ac9c91958ba041bb3",
+      "mode": "100644",
+      "bytes": 4711
+    },
+    {
+      "path": "BLIP/data/flickr30k_dataset.py",
+      "sha": "018ab387014ddaf554c4d3184cfc0e2ba8b2d487",
+      "mode": "100644",
+      "bytes": 3346
+    },
+    {
+      "path": "BLIP/data/nlvr_dataset.py",
+      "sha": "a8d6b2d7cd8d3260bd279c7dca80de53bacc691a",
+      "mode": "100644",
+      "bytes": 2722
+    },
+    {
+      "path": "BLIP/data/nocaps_dataset.py",
+      "sha": "ba0bed06d8af3dbaccf18a56e725f101e585503e",
+      "mode": "100644",
+      "bytes": 1139
+    },
+    {
+      "path": "BLIP/data/pretrain_dataset.py",
+      "sha": "703d543ab5267fdc6fe2b7c84ef6a631d8af90ad",
+      "mode": "100644",
+      "bytes": 1632
+    },
+    {
+      "path": "BLIP/data/utils.py",
+      "sha": "628894844becd462d444584b8b2b01a84ee4b8f7",
+      "mode": "100644",
+      "bytes": 3449
+    },
+    {
+      "path": "BLIP/data/video_dataset.py",
+      "sha": "0a6f8a61105bbd4285f98b3abe9445b73fd4c7ef",
+      "mode": "100644",
+      "bytes": 4005
+    },
+    {
+      "path": "BLIP/data/vqa_dataset.py",
+      "sha": "92ec1df429b3910316ddd554bfea01c6e7922cae",
+      "mode": "100644",
+      "bytes": 3454
+    },
+    {
+      "path": "BLIP/demo.ipynb",
+      "sha": "872fb9eca0b3416fa3f4cd77636c8e238b108172",
+      "mode": "100644",
+      "bytes": 6677
+    },
+    {
+      "path": "BLIP/eval_nocaps.py",
+      "sha": "3cbb09a8cc7771605c013583d721aa95d9413b42",
+      "mode": "100644",
+      "bytes": 4249
+    },
+    {
+      "path": "BLIP/eval_retrieval_video.py",
+      "sha": "07ebab7f41f6466f6f46130002e2e0df1266486a",
+      "mode": "100644",
+      "bytes": 9531
+    },
+    {
+      "path": "BLIP/models/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "BLIP/models/blip.py",
+      "sha": "9b042fe9ff2df3b0bae6135f21aa12a6ffc8c52d",
+      "mode": "100644",
+      "bytes": 10959
+    },
+    {
+      "path": "BLIP/models/blip_itm.py",
+      "sha": "cf354c829564bf5a1f56089a2d745093d51e0fa2",
+      "mode": "100644",
+      "bytes": 3160
+    },
+    {
+      "path": "BLIP/models/blip_nlvr.py",
+      "sha": "84837167bfa6874d3c3e41fb9b37271113910b7f",
+      "mode": "100644",
+      "bytes": 4398
+    },
+    {
+      "path": "BLIP/models/blip_pretrain.py",
+      "sha": "e42ce5f998b0a51e6f731ee6b5c8bae6d02a8664",
+      "mode": "100644",
+      "bytes": 16066
+    },
+    {
+      "path": "BLIP/models/blip_retrieval.py",
+      "sha": "8ad0d4c6843e3f210beeec803096a969fd4b8b61",
+      "mode": "100644",
+      "bytes": 13772
+    },
+    {
+      "path": "BLIP/models/blip_vqa.py",
+      "sha": "d4cb3688fad03888f8568ec65437ee20452c6cb8",
+      "mode": "100644",
+      "bytes": 8969
+    },
+    {
+      "path": "BLIP/models/med.py",
+      "sha": "7b00a35450b736180a805d4f4664b4fb95aeba01",
+      "mode": "100644",
+      "bytes": 41786
+    },
+    {
+      "path": "BLIP/models/nlvr_encoder.py",
+      "sha": "1946bb4a300f75afa4848f6622839445903c34a9",
+      "mode": "100644",
+      "bytes": 36738
+    },
+    {
+      "path": "BLIP/models/vit-Mengcheng的MacBook Air.py",
+      "sha": "2bdfa732cce1b4f9aaf6bdf63d58ce7bbce1b53c",
+      "mode": "100644",
+      "bytes": 15162
+    },
+    {
+      "path": "BLIP/models/vit.py",
+      "sha": "0b5eaf3f473887223a9fb158c5d4c240cc08c4e3",
+      "mode": "100644",
+      "bytes": 15316
+    },
+    {
+      "path": "BLIP/predict.py",
+      "sha": "35426cadcbb3bf8c3d8cb9c910511c154e451f4e",
+      "mode": "100644",
+      "bytes": 3796
+    },
+    {
+      "path": "BLIP/pretrain.py",
+      "sha": "c9490ec8eb8ff5f074b5772ada55cd27ec673a12",
+      "mode": "100644",
+      "bytes": 6666
+    },
+    {
+      "path": "BLIP/requirements.txt",
+      "sha": "d897bc6a08712f4beb2f78ca2592dcbe06a3e2db",
+      "mode": "100644",
+      "bytes": 65
+    },
+    {
+      "path": "BLIP/train_caption.py",
+      "sha": "7c639ac646b9a1b8074b6e9c2343b961de76db05",
+      "mode": "100644",
+      "bytes": 8388
+    },
+    {
+      "path": "BLIP/train_nlvr.py",
+      "sha": "84b247bda2334c1fd894b6c11d33ef48c8e7df28",
+      "mode": "100644",
+      "bytes": 8060
+    },
+    {
+      "path": "BLIP/train_retrieval.py",
+      "sha": "574f03382cc8197b97971a11ae54b632bcfe6655",
+      "mode": "100644",
+      "bytes": 14091
+    },
+    {
+      "path": "BLIP/train_vqa.py",
+      "sha": "89eb7490862e517cc660f842396033c21d441a20",
+      "mode": "100644",
+      "bytes": 7751
+    },
+    {
+      "path": "BLIP/transform/randaugment.py",
+      "sha": "094d9f4cacc93146d2bab7311d9dc04feb07032c",
+      "mode": "100644",
+      "bytes": 9785
+    },
+    {
+      "path": "BLIP/utils.py",
+      "sha": "ebe0e1dc2f5d200156d5dd1acc305a8b7b7b98da",
+      "mode": "100644",
+      "bytes": 8474
+    },
+    {
+      "path": "README.md",
+      "sha": "9d79c7ebc021aaf71c9058c14364c3627e1c44a8",
+      "mode": "100644",
+      "bytes": 5142
+    },
+    {
+      "path": "S-Lab License 1.0_finalized.doc",
+      "sha": "9d41c05a8d77c195e7c2e9141fd3a2fba0edac9c",
+      "mode": "100644",
+      "bytes": 27136
+    },
+    {
+      "path": "assets/results.png",
+      "sha": "9bbe507afb32a7ac1fffb4baacfd16b3c2b6f345",
+      "mode": "100644",
+      "bytes": 196794
+    },
+    {
+      "path": "assets/teaser.jpg",
+      "sha": "dc39e07a441a171e28af042b41fa3788a9aebfa6",
+      "mode": "100644",
+      "bytes": 834471
+    },
+    {
+      "path": "clearclip_segmentor.py",
+      "sha": "98cc6867a4454f5218faf38bf81fd391dc656cb3",
+      "mode": "100644",
+      "bytes": 12455
+    },
+    {
+      "path": "configs/base_config.py",
+      "sha": "5c9bce2452d82eafc83d8afb4e9b36e973c6fcc1",
+      "mode": "100644",
+      "bytes": 1227
+    },
+    {
+      "path": "configs/cfg_ade20k.py",
+      "sha": "7d09624b001ddb6ec76c75b5570c902ef7237598",
+      "mode": "100644",
+      "bytes": 749
+    },
+    {
+      "path": "configs/cfg_city_scapes.py",
+      "sha": "b3f4a81043913458b0a10630beb1c1e4f7a36129",
+      "mode": "100644",
+      "bytes": 844
+    },
+    {
+      "path": "configs/cfg_coco_object.py",
+      "sha": "2d847c91ac7a353871b53d324facc05553bcb6e6",
+      "mode": "100644",
+      "bytes": 882
+    },
+    {
+      "path": "configs/cfg_coco_stuff164k.py",
+      "sha": "52a972bde898e65e34d5a9832e23d11776b7eec9",
+      "mode": "100644",
+      "bytes": 714
+    },
+    {
+      "path": "configs/cfg_context59.py",
+      "sha": "4501329077021b10a42a3c245c839a2d2021e8e4",
+      "mode": "100644",
+      "bytes": 802
+    },
+    {
+      "path": "configs/cfg_context60.py",
+      "sha": "69d5cc86138419c5e73abae6263acb74267c6bf3",
+      "mode": "100644",
+      "bytes": 797
+    },
+    {
+      "path": "configs/cfg_voc20.py",
+      "sha": "604e8aaff4d9c4f9121b622fab84ebb405619938",
+      "mode": "100644",
+      "bytes": 756
+    },
+    {
+      "path": "configs/cfg_voc21.py",
+      "sha": "26ee6404a65b49b52a611e29f2fd5f4a85a8aa41",
+      "mode": "100644",
+      "bytes": 772
+    },
+    {
+      "path": "configs/cls_ade20k.txt",
+      "sha": "dba5aa2ce0c703b9dbf07dea5ee5e5230c8b51d3",
+      "mode": "100644",
+      "bytes": 1103
+    },
+    {
+      "path": "configs/cls_city_scapes.txt",
+      "sha": "a1560efb268b4c8a52a68e41df402a4b33171d44",
+      "mode": "100644",
+      "bytes": 138
+    },
+    {
+      "path": "configs/cls_coco_object.txt",
+      "sha": "e290149963116c873fe6c54d28337a78bc500d8a",
+      "mode": "100644",
+      "bytes": 631
+    },
+    {
+      "path": "configs/cls_coco_stuff.txt",
+      "sha": "b76c5a676308c9f328635938cf86f6fd27a985bb",
+      "mode": "100644",
+      "bytes": 1374
+    },
+    {
+      "path": "configs/cls_context59.txt",
+      "sha": "f9fb2a22f62cbd5a5a27cb2677636506fbbbc551",
+      "mode": "100644",
+      "bytes": 378
+    },
+    {
+      "path": "configs/cls_context60.txt",
+      "sha": "a6209938e2a6e57018af0ed6896176a7f1ace54f",
+      "mode": "100644",
+      "bytes": 390
+    },
+    {
+      "path": "configs/cls_voc20.txt",
+      "sha": "3f073de079b698e44eab182776ea0026009b8973",
+      "mode": "100644",
+      "bytes": 128
+    },
+    {
+      "path": "configs/cls_voc21.txt",
+      "sha": "913c968f5a11102741b5fa17cf6aba9c1814b419",
+      "mode": "100644",
+      "bytes": 139
+    },
+    {
+      "path": "configs/my_name.txt",
+      "sha": "063c4fdbd955fbd619787bf258fbbe0add1c4be2",
+      "mode": "100644",
+      "bytes": 29
+    },
+    {
+      "path": "custom_datasets.py",
+      "sha": "39ebb00f38254f4564246571c9ee7982c45241ec",
+      "mode": "100644",
+      "bytes": 9238
+    },
+    {
+      "path": "datasets/cvt_coco_object.py",
+      "sha": "0a481217854372136cf370d16e4f1ef239661ed2",
+      "mode": "100644",
+      "bytes": 5471
+    },
+    {
+      "path": "demo.py",
+      "sha": "478926949454abf3369cda44c2f6533c99d1f6b5",
+      "mode": "100644",
+      "bytes": 1307
+    },
+    {
+      "path": "dist_test.sh",
+      "sha": "e485af14770e70162b47b71af30e51aa02d8d1ca",
+      "mode": "100644",
+      "bytes": 506
+    },
+    {
+      "path": "eval.py",
+      "sha": "5a3fc710a396393299354ac9c41fdc0895db3ace",
+      "mode": "100644",
+      "bytes": 2758
+    },
+    {
+      "path": "eval_all.py",
+      "sha": "197b4ec09cc85eaa4e0ddbe3bb2bca17c30aa43c",
+      "mode": "100644",
+      "bytes": 427
+    },
+    {
+      "path": "gem/__init__.py",
+      "sha": "a882353e945990023e54a75ed2eaafb13bfc8b0a",
+      "mode": "100644",
+      "bytes": 19
+    },
+    {
+      "path": "gem/gem.py",
+      "sha": "55de8d364249e0ab26726b3450bd710225cdd441",
+      "mode": "100644",
+      "bytes": 6659
+    },
+    {
+      "path": "gem/gem_utils.py",
+      "sha": "6e7b955e8f707ea23afb70754d1f2f7674b994b5",
+      "mode": "100644",
+      "bytes": 6995
+    },
+    {
+      "path": "gem/gem_wrapper.py",
+      "sha": "e59aba18efdb0a7141ebec2b684ccbe779556d2a",
+      "mode": "100644",
+      "bytes": 6166
+    },
+    {
+      "path": "images/horses.jpg",
+      "sha": "9374e1fa87e3103869e727a8c56fb22525adb715",
+      "mode": "100644",
+      "bytes": 335061
+    },
+    {
+      "path": "open_clip/__init__.py",
+      "sha": "23856a3f13d8ae592b343131345108b3432e43a3",
+      "mode": "100644",
+      "bytes": 1264
+    },
+    {
+      "path": "open_clip/big_vision.py",
+      "sha": "0d7eaf3fa543dba7d7517ac566c6364a5a893796",
+      "mode": "100644",
+      "bytes": 7711
+    },
+    {
+      "path": "open_clip/bpe_simple_vocab_16e6.txt.gz",
+      "sha": "7b5088a527f720063f044eb928eee315f63b2fc0",
+      "mode": "100644",
+      "bytes": 1356917
+    },
+    {
+      "path": "open_clip/coca_model.py",
+      "sha": "272b2cc065a774307802634333c166327af6cf90",
+      "mode": "100644",
+      "bytes": 18038
+    },
+    {
+      "path": "open_clip/constants.py",
+      "sha": "599c48c03f7a1ed97af20cbc482db27984514622",
+      "mode": "100644",
+      "bytes": 256
+    },
+    {
+      "path": "open_clip/factory.py",
+      "sha": "4aa04496e844fc78d0aa086959c0af697eed4eab",
+      "mode": "100644",
+      "bytes": 17921
+    },
+    {
+      "path": "open_clip/hf_configs.py",
+      "sha": "3d2067476500a7c16511af18696fc5e23b066aff",
+      "mode": "100644",
+      "bytes": 2422
+    },
+    {
+      "path": "open_clip/hf_model.py",
+      "sha": "281a06cc5f16f41e17ba0e6ea9b5b29fab5bc076",
+      "mode": "100644",
+      "bytes": 6960
+    },
+    {
+      "path": "open_clip/loss.py",
+      "sha": "5beaab1c32ae2a826261c337b47548adf77b53de",
+      "mode": "100644",
+      "bytes": 15383
+    },
+    {
+      "path": "open_clip/model.py",
+      "sha": "71bac1a80fcfa729b09f53521a83cba585b06c22",
+      "mode": "100644",
+      "bytes": 24554
+    },
+    {
+      "path": "open_clip/model_configs/EVA01-g-14-plus.json",
+      "sha": "73f46a71e664fce987218b8eb48903e7bd895f41",
+      "mode": "100644",
+      "bytes": 401
+    },
+    {
+      "path": "open_clip/model_configs/EVA01-g-14.json",
+      "sha": "9d0e80f290d9491b7c46fafd576201b1258165aa",
+      "mode": "100644",
+      "bytes": 400
+    },
+    {
+      "path": "open_clip/model_configs/EVA02-B-16.json",
+      "sha": "3f92357287e1f6600da1e7f391cb6370d7f66de4",
+      "mode": "100644",
+      "bytes": 404
+    },
+    {
+      "path": "open_clip/model_configs/EVA02-E-14-plus.json",
+      "sha": "e250c2a404c86ff168c54cfcf71bc2492be1b74c",
+      "mode": "100644",
+      "bytes": 411
+    },
+    {
+      "path": "open_clip/model_configs/EVA02-E-14.json",
+      "sha": "4b6648e25092b151a9095e0a66956c7ebf835b16",
+      "mode": "100644",
+      "bytes": 411
+    },
+    {
+      "path": "open_clip/model_configs/EVA02-L-14-336.json",
+      "sha": "2bb07f3c082fd88c4e86131b272163aaacfaef9e",
+      "mode": "100644",
+      "bytes": 406
+    },
+    {
+      "path": "open_clip/model_configs/EVA02-L-14.json",
+      "sha": "b4c7f377bc543aa92a145358f2630a58ae9be989",
+      "mode": "100644",
+      "bytes": 406
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-16-SigLIP-256.json",
+      "sha": "d7ad3acba6bd37701ff8f19ca5f791c6342b73d6",
+      "mode": "100644",
+      "bytes": 710
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-16-SigLIP-384.json",
+      "sha": "df9a25cdca5207a8954801c0f2cf28514c15a1cd",
+      "mode": "100644",
+      "bytes": 710
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-16-SigLIP-512.json",
+      "sha": "88b018528b2e7806cd11b95d5808136786ea0f97",
+      "mode": "100644",
+      "bytes": 710
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-16-SigLIP-i18n-256.json",
+      "sha": "7a28797a7e1487af986540872447a68da0dd69b2",
+      "mode": "100644",
+      "bytes": 720
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-16-SigLIP.json",
+      "sha": "a9f2b654a671c9bd235f351b2a253ca889758549",
+      "mode": "100644",
+      "bytes": 710
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-16-plus-240.json",
+      "sha": "5bbd12bcd01f64d6d0a0aa8316b129327a0d169a",
+      "mode": "100644",
+      "bytes": 295
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-16-plus.json",
+      "sha": "5dc1e09baccef2b15055c1bffeb9903e760101c6",
+      "mode": "100644",
+      "bytes": 295
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-16-quickgelu.json",
+      "sha": "ff5431ea3065d18094de94d3c87d8814d3f651fe",
+      "mode": "100644",
+      "bytes": 318
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-16.json",
+      "sha": "395eea77ec3907c0611531aba63459b193e67b9c",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-32-256.json",
+      "sha": "80a2597d8f7d5d500df2aacbded9507196dad6da",
+      "mode": "100644",
+      "bytes": 295
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-32-plus-256.json",
+      "sha": "2f09c857de9a4c01ae51297a7e2451984879f9de",
+      "mode": "100644",
+      "bytes": 295
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-32-quickgelu.json",
+      "sha": "ce6bd923593293ed50dfcfb28b73ca7403bcf3c5",
+      "mode": "100644",
+      "bytes": 318
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-32.json",
+      "sha": "07c8e28eb06fa1813ba932fe4eec668262d1c47f",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip/model_configs/ViT-H-14-378-quickgelu.json",
+      "sha": "e2b2ecf9ae278eeb4f6b20d16e17a6523f961580",
+      "mode": "100644",
+      "bytes": 348
+    },
+    {
+      "path": "open_clip/model_configs/ViT-H-14-CLIPA-336.json",
+      "sha": "01fabb29db2bcbd9513e903064d61e3e1974d580",
+      "mode": "100644",
+      "bytes": 604
+    },
+    {
+      "path": "open_clip/model_configs/ViT-H-14-CLIPA.json",
+      "sha": "7df0338844bfff4d30f3ca08711311f645dda866",
+      "mode": "100644",
+      "bytes": 604
+    },
+    {
+      "path": "open_clip/model_configs/ViT-H-14-quickgelu.json",
+      "sha": "41f22f65bb002c320111790e0cd0f2425a575df7",
+      "mode": "100644",
+      "bytes": 348
+    },
+    {
+      "path": "open_clip/model_configs/ViT-H-14.json",
+      "sha": "3e3a7e934e7f02e41f4829996c4950e05f015a74",
+      "mode": "100644",
+      "bytes": 324
+    },
+    {
+      "path": "open_clip/model_configs/ViT-H-16.json",
+      "sha": "588485455fdf8193ec16474450b94e31c91ea93c",
+      "mode": "100644",
+      "bytes": 324
+    },
+    {
+      "path": "open_clip/model_configs/ViT-L-14-280.json",
+      "sha": "2262deaefa82792d35d73c0d7c8e620525092581",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "open_clip/model_configs/ViT-L-14-336.json",
+      "sha": "8d1f74c2639c3a3705df9865b9c08215675ddc97",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "open_clip/model_configs/ViT-L-14-CLIPA-336.json",
+      "sha": "60a4df589b9e9ed269807204ec9788e613026382",
+      "mode": "100644",
+      "bytes": 576
+    },
+    {
+      "path": "open_clip/model_configs/ViT-L-14-CLIPA.json",
+      "sha": "b4dde7b546b6c53d5c55f2abe50b599ff2519964",
+      "mode": "100644",
+      "bytes": 576
+    },
+    {
+      "path": "open_clip/model_configs/ViT-L-14-quickgelu.json",
+      "sha": "d5a3fd36aa9cd9cc4a3dc29e362945cec13a02f3",
+      "mode": "100644",
+      "bytes": 320
+    },
+    {
+      "path": "open_clip/model_configs/ViT-L-14.json",
+      "sha": "d4a4bbb1dd4ed4edb317d3ace4f3ad13b211c241",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "open_clip/model_configs/ViT-L-16-320.json",
+      "sha": "fc2d13ca9ec7f0b56a886ddaf66c4a7ba7a442ba",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "open_clip/model_configs/ViT-L-16-SigLIP-256.json",
+      "sha": "5ba8f7abb68e5a798d38f976a828c63f74b94ae8",
+      "mode": "100644",
+      "bytes": 713
+    },
+    {
+      "path": "open_clip/model_configs/ViT-L-16-SigLIP-384.json",
+      "sha": "fd2cc2e346f7110a5de01cfaf7eae8c94360de3a",
+      "mode": "100644",
+      "bytes": 713
+    },
+    {
+      "path": "open_clip/model_configs/ViT-L-16.json",
+      "sha": "82a1cedfa290adacbbdc02bc5d589734c22d41d3",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "open_clip/model_configs/ViT-M-16-alt.json",
+      "sha": "1a317aad8e02d9c26d2decc7cc49a18dfdf9e0d8",
+      "mode": "100644",
+      "bytes": 325
+    },
+    {
+      "path": "open_clip/model_configs/ViT-M-16.json",
+      "sha": "f2f3225a46e09237730a151d161f70c86b985172",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip/model_configs/ViT-M-32-alt.json",
+      "sha": "fd222aeac0f582ef6a1a33f1b3fec70a5b386ac0",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip/model_configs/ViT-M-32.json",
+      "sha": "4f718642821035d9776d1e006817d65ede074366",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip/model_configs/ViT-bigG-14-CLIPA-336.json",
+      "sha": "75ba7675c643cd482f06886e58ded6fb934233fc",
+      "mode": "100644",
+      "bytes": 634
+    },
+    {
+      "path": "open_clip/model_configs/ViT-bigG-14-CLIPA.json",
+      "sha": "83ec709f8b8362d892067adafde9a0d78ce4db14",
+      "mode": "100644",
+      "bytes": 634
+    },
+    {
+      "path": "open_clip/model_configs/ViT-bigG-14.json",
+      "sha": "2cfba479a2e8f3737e71ce240732bf3bc743d8b7",
+      "mode": "100644",
+      "bytes": 354
+    },
+    {
+      "path": "open_clip/model_configs/ViT-e-14.json",
+      "sha": "91a0fe14d25a107fb8ec48dd7faae313fd26ed7b",
+      "mode": "100644",
+      "bytes": 354
+    },
+    {
+      "path": "open_clip/model_configs/ViT-g-14.json",
+      "sha": "8c4b7325cc75b6112be7107d36ae2cb5762d9091",
+      "mode": "100644",
+      "bytes": 353
+    },
+    {
+      "path": "open_clip/model_configs/coca_ViT-B-32.json",
+      "sha": "7e7eb520a6a0096e5602d509ecd6186e278f4725",
+      "mode": "100644",
+      "bytes": 659
+    },
+    {
+      "path": "open_clip/model_configs/coca_ViT-L-14.json",
+      "sha": "3d5ca4ca2338540f06852df5ff35ea6277e64555",
+      "mode": "100644",
+      "bytes": 664
+    },
+    {
+      "path": "open_clip/model_configs/coca_base.json",
+      "sha": "cf8c6cecb78a49d7e7140145a0307cbd561077c2",
+      "mode": "100644",
+      "bytes": 669
+    },
+    {
+      "path": "open_clip/model_configs/coca_roberta-ViT-B-32.json",
+      "sha": "aa9d3f562057f849e6ced8b495de2dd73387fe61",
+      "mode": "100644",
+      "bytes": 525
+    },
+    {
+      "path": "open_clip/modified_resnet.py",
+      "sha": "f7c0b033a80e7d08a20a367050c5b1bc5d5292e7",
+      "mode": "100644",
+      "bytes": 7035
+    },
+    {
+      "path": "open_clip/openai.py",
+      "sha": "6c2c0235245c2e4f1217b3b2bfaf2acf78e74981",
+      "mode": "100644",
+      "bytes": 3302
+    },
+    {
+      "path": "open_clip/pos_embed.py",
+      "sha": "5c8082b34df2318dd25a4ec8346b3f9a888f38de",
+      "mode": "100644",
+      "bytes": 4044
+    },
+    {
+      "path": "open_clip/pretrained.py",
+      "sha": "e7cd74fe19f52c3c7a604d3ea48fd559e0c991ed",
+      "mode": "100644",
+      "bytes": 22417
+    },
+    {
+      "path": "open_clip/push_to_hf_hub.py",
+      "sha": "dcb8a78b587a585dcf3e3518d66cc00b371e4a82",
+      "mode": "100644",
+      "bytes": 10647
+    },
+    {
+      "path": "open_clip/timm_model.py",
+      "sha": "5ddb9a76bf085feeb8c20f3a39a6cfa4c2b643b4",
+      "mode": "100644",
+      "bytes": 5951
+    },
+    {
+      "path": "open_clip/tokenizer.py",
+      "sha": "19fbab06b066d7b9a4c39097a017c3da12ecd95a",
+      "mode": "100644",
+      "bytes": 18091
+    },
+    {
+      "path": "open_clip/transform.py",
+      "sha": "521a203e3136587f7601325e09c244fc69238cfd",
+      "mode": "100644",
+      "bytes": 14339
+    },
+    {
+      "path": "open_clip/transformer.py",
+      "sha": "f52ee75862ca5f45e1a12f2d364cf86487aa97fd",
+      "mode": "100644",
+      "bytes": 34671
+    },
+    {
+      "path": "open_clip/utils.py",
+      "sha": "bb0bb8868ae1f2d31493ca32b73accd6bf1d3cdb",
+      "mode": "100644",
+      "bytes": 3472
+    },
+    {
+      "path": "open_clip/version.py",
+      "sha": "78afda8502b16f06c6a1b8a9f97f48ee0db9f6ce",
+      "mode": "100644",
+      "bytes": 23
+    },
+    {
+      "path": "open_clip/zero_shot_classifier.py",
+      "sha": "535ec9696d27a1dcbe2c43da18f5fd20b599cb9b",
+      "mode": "100644",
+      "bytes": 4340
+    },
+    {
+      "path": "open_clip/zero_shot_metadata.py",
+      "sha": "ccb452bbb6e27b71cff1dd27e2bb263259b9363f",
+      "mode": "100644",
+      "bytes": 19245
+    },
+    {
+      "path": "prompts/imagenet_template.py",
+      "sha": "5284dcad751727b94ebbea6a47fdb463f5ec33ad",
+      "mode": "100644",
+      "bytes": 22705
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "b1a516f5b158ed9335f8e40a3e1e500d783a03df",
+      "mode": "100644",
+      "bytes": 510
+    },
+    {
+      "path": "utils.py",
+      "sha": "19a7f595d502857edd1c8ec35c3123249deb31f7",
+      "mode": "100644",
+      "bytes": 1806
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
