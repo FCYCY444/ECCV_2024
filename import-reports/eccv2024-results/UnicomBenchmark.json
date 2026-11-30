@@ -1,0 +1,13 @@
+{
+  "folder": "UnicomBenchmark",
+  "repo": "UnicomAI/UnicomBenchmark",
+  "status": "link_only",
+  "resolved_repo": "UnicomAI/UnicomBenchmark",
+  "checked_on": "2026-11-30",
+  "license_label": "unverified",
+  "reason": "根目录、README 和目标 CDDMBench/README.md 未发现 CDDMBench 项目级再分发许可。CDDMBench/Qwen-VL/LICENSE 为第三方组件许可；Multimodal-Intelligent-Traffic-Surveillance/LICENSE 属于另一个无关基准目录。",
+  "source_file_count": 0,
+  "code_file_count": 0,
+  "omitted": [],
+  "provenance_file": "SOURCE.md"
+}

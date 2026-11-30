@@ -1,0 +1,13 @@
+{
+  "folder": "PCSS-WSSS",
+  "repo": "kwonhoyong3/PCSS-WSSS",
+  "status": "link_only",
+  "resolved_repo": "VILAB-git/PCSS-WSSS",
+  "checked_on": "2026-11-30",
+  "license_label": "unverified",
+  "reason": "Original listed repository API returns 404. GitHub repository search finds VILAB-git/PCSS-WSSS, whose readme.md explicitly identifies itself as official ECCV 2024 implementation of the same Phase Concentration and Shortcut Suppression paper by Hoyong Kwon et al. Replacement main recursive tree (52 entries, untruncated) has no license/COPYING/NOTICE file and readme.md has no redistribution grant; keep link-only and retain both original and replacement provenance.",
+  "source_file_count": 0,
+  "code_file_count": 0,
+  "omitted": [],
+  "provenance_file": "SOURCE.md"
+}

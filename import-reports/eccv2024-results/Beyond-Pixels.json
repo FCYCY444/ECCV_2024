@@ -1,0 +1,13 @@
+{
+  "folder": "Beyond-Pixels",
+  "repo": "cvlab-stonybrook/Beyond-Pixels",
+  "status": "link_only",
+  "resolved_repo": "cvlab-stonybrook/Beyond-Pixels",
+  "checked_on": "2026-11-30",
+  "license_label": "unverified",
+  "reason": "已核对指定分支根目录、完整递归文件树及 README；未发现项目级许可证文件或明确的代码再分发授权，保留原仓库链接。",
+  "source_file_count": 0,
+  "code_file_count": 0,
+  "omitted": [],
+  "provenance_file": "SOURCE.md"
+}
