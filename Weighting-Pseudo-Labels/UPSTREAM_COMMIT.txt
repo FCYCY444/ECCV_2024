@@ -1,0 +1,6 @@
+Original source: https://github.com/cvlab-stonybrook/Weighting-Pseudo-Labels
+Resolved source: https://github.com/cvlab-stonybrook/Weighting-Pseudo-Labels
+Imported upstream SHA: b0492232d773aa372e718ddae425d4c86354c0b2
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30
