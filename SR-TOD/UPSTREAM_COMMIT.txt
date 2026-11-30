@@ -1,0 +1,6 @@
+Original source: https://github.com/Hiyuur/SR-TOD
+Resolved source: https://github.com/Hiyuur/SR-TOD
+Imported upstream SHA: 1c4d93b104450055ecbfed178e6ffbbf1aedc9f6
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30
