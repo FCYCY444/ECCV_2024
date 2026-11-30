@@ -1,0 +1,240 @@
+{
+  "folder": "MOD-UV",
+  "repo": "YihongSun/MOD-UV",
+  "resolved_repo": "YihongSun/MOD-UV",
+  "status": "imported",
+  "upstream_commit": "8c45106e1a12e500e4b12763a8254b50262506bc",
+  "ref": "main",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "9ff85e55ab4b8d72ea30319b36fe3c178575ad640af130c196425f10ade92bc2",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 36,
+  "code_file_count": 17,
+  "source_bytes": 16353693,
+  "example_file": "demo.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "5b0487af5e9c7ba1fc79c5450c2249cc14a261eb",
+      "mode": "100644",
+      "bytes": 3100
+    },
+    {
+      "path": "LICENSE",
+      "sha": "57e3f06db7f1d4715734f2c35db043b83b952d3d",
+      "mode": "100644",
+      "bytes": 1067
+    },
+    {
+      "path": "README.md",
+      "sha": "c23b555d1c548014dacd4cf5c4cc91caa6e5c864",
+      "mode": "100644",
+      "bytes": 5314
+    },
+    {
+      "path": "assets/teaser.jpg",
+      "sha": "2f168fdd40ca1aa2dc7ee7d11ff2d7c62f272f15",
+      "mode": "100644",
+      "bytes": 760965
+    },
+    {
+      "path": "data/coco/val2017/000000166391.jpg",
+      "sha": "1302fea2d237142e5ee9fe0cb5fa06dfd618b07c",
+      "mode": "100644",
+      "bytes": 121273
+    },
+    {
+      "path": "data/coco/val2017/000000555050.jpg",
+      "sha": "a1f011ff55a101bb099676ffd388ed33a8eeca0a",
+      "mode": "100644",
+      "bytes": 123959
+    },
+    {
+      "path": "data/kitti/000095.png",
+      "sha": "c92846bea621db5e508623b6c9220f4f83c6c1ca",
+      "mode": "100644",
+      "bytes": 837239
+    },
+    {
+      "path": "data/kitti/000369.png",
+      "sha": "5f88d19f91e309fcc27bea5f6350fab15e786aba",
+      "mode": "100644",
+      "bytes": 686636
+    },
+    {
+      "path": "data/nuscenes/n003-2018-01-02-14-02-53+0800__CAM_FRONT__1514873037537643.jpg",
+      "sha": "54009c0071d51efebfaf90c7e172a7fba1223837",
+      "mode": "100644",
+      "bytes": 122010
+    },
+    {
+      "path": "data/nuscenes/n008-2018-09-12-10-03-46-0400__CAM_FRONT__1536761770762404.jpg",
+      "sha": "8d10ba6e875b5b3273b0034e41857ac3658be7a7",
+      "mode": "100644",
+      "bytes": 172614
+    },
+    {
+      "path": "data/waymo/train/segment-1255991971750044803_1700_000_1720_000/000045.jpg",
+      "sha": "703cc750e579f8553de58c27ec09abe25313f6e9",
+      "mode": "100644",
+      "bytes": 653730
+    },
+    {
+      "path": "data/waymo/val/segment-11048712972908676520_545_000_565_000/000033.jpg",
+      "sha": "f9b525a096e25e538c13f41d44d5655879ac6210",
+      "mode": "100644",
+      "bytes": 392545
+    },
+    {
+      "path": "data/waymo/val/segment-17694030326265859208_2340_000_2360_000/000034.jpg",
+      "sha": "648eccbe9c1f073d71502b4ea634bb077a15ca9f",
+      "mode": "100644",
+      "bytes": 636754
+    },
+    {
+      "path": "data/waymo/val/segment-4575389405178805994_4900_000_4920_000/000009.jpg",
+      "sha": "115d824e32b62bb178e6cd7ce02ffd66a95b6e84",
+      "mode": "100644",
+      "bytes": 614492
+    },
+    {
+      "path": "data/waymo/val/segment-5847910688643719375_180_000_200_000/000196.jpg",
+      "sha": "220e25bb68149a6b2b763d79bb6e476d40e9b4f2",
+      "mode": "100644",
+      "bytes": 487109
+    },
+    {
+      "path": "demo.ipynb",
+      "sha": "c7ecd5e4d0aab50ff5ecb5e7abe6500a43fa2dcf",
+      "mode": "100644",
+      "bytes": 7457894
+    },
+    {
+      "path": "demo.py",
+      "sha": "982f107f9ba33f9a9bd94961e59de0655fe8b175",
+      "mode": "100644",
+      "bytes": 1706
+    },
+    {
+      "path": "moduv/datasets/ScaleJitter.py",
+      "sha": "05adaf9cf43d599c1c0b1f17e87f4808e52cbc0b",
+      "mode": "100644",
+      "bytes": 4342
+    },
+    {
+      "path": "moduv/datasets/dataset.py",
+      "sha": "6db97a2d0b366436ce7ea27c51c2cdc4609506a9",
+      "mode": "100644",
+      "bytes": 4123
+    },
+    {
+      "path": "moduv/model/__init__.py",
+      "sha": "45c4dedc1b2cac6dbf7dafa0175b227296c2153b",
+      "mode": "100644",
+      "bytes": 28
+    },
+    {
+      "path": "moduv/model/detector.py",
+      "sha": "a1cd8884ef83866700765ed77ecb5b3538bbc5b4",
+      "mode": "100644",
+      "bytes": 3905
+    },
+    {
+      "path": "moduv/options.py",
+      "sha": "1012645a90cca547ae183cca65ba2a12ee4fdef8",
+      "mode": "100644",
+      "bytes": 5779
+    },
+    {
+      "path": "moduv/pseudo_labels/init_labels.py",
+      "sha": "dc0a14bf8f27f2afda7438d7e124810ce0a328f4",
+      "mode": "100644",
+      "bytes": 6693
+    },
+    {
+      "path": "moduv/pseudo_labels/save_agg_pred.py",
+      "sha": "7a6bb7e113b76c31dddebc1ff28b4e81e82be837",
+      "mode": "100644",
+      "bytes": 6690
+    },
+    {
+      "path": "moduv/pseudo_labels/save_pred.py",
+      "sha": "36a94a21084de87206c36780db38fefd068cf4f4",
+      "mode": "100644",
+      "bytes": 2048
+    },
+    {
+      "path": "moduv/splits/waymo/example_train_files.txt",
+      "sha": "634b34cb0001568f945574eaa18ac8e0cb13e3c3",
+      "mode": "100644",
+      "bytes": 54
+    },
+    {
+      "path": "moduv/splits/waymo/train_files.txt",
+      "sha": "efdf8f1687bc56d621b5f8673e56551fc3e983fd",
+      "mode": "100644",
+      "bytes": 1958600
+    },
+    {
+      "path": "moduv/splits/waymo/val_files.txt",
+      "sha": "a8c1ee97e323dad58e022761a94797c14fabeb39",
+      "mode": "100644",
+      "bytes": 33993
+    },
+    {
+      "path": "moduv/train.py",
+      "sha": "49df1f70646968abd6c52dd38494efdac06ed43b",
+      "mode": "100644",
+      "bytes": 6956
+    },
+    {
+      "path": "moduv/utils.py",
+      "sha": "c19a2ad217e9ccb364ceb498ed4a7714bfba45c1",
+      "mode": "100644",
+      "bytes": 10122
+    },
+    {
+      "path": "save/dynamo_out-waymo/train/segment-1255991971750044803_1700_000_1720_000/000045.npz",
+      "sha": "c21618add2bc0da39bdbbc89441b5ed2d36a31ab",
+      "mode": "100644",
+      "bytes": 1229618
+    },
+    {
+      "path": "scripts/0_download_ckpts.py",
+      "sha": "8d69dc9c4f5ff6084a1079a29f50df092a217882",
+      "mode": "100644",
+      "bytes": 212
+    },
+    {
+      "path": "scripts/1_download_pseudo_labels.py",
+      "sha": "4e8ec7902c2f4880ffefe24a23cd2acce5002b84",
+      "mode": "100644",
+      "bytes": 380
+    },
+    {
+      "path": "scripts/2_moving2mobile.sh",
+      "sha": "56cef2c8eeb2a298dd7575201a83b5bc95627232",
+      "mode": "100644",
+      "bytes": 476
+    },
+    {
+      "path": "scripts/3_large2small.sh",
+      "sha": "4e5b5030486e3dffe2f0220e4a75de5b6ad304d3",
+      "mode": "100644",
+      "bytes": 950
+    },
+    {
+      "path": "scripts/4_final.sh",
+      "sha": "cfa7fd727fac19bc84f6b7061205ca4c03b4c0f0",
+      "mode": "100644",
+      "bytes": 317
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

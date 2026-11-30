@@ -1,0 +1,6 @@
+Original source: https://github.com/YihongSun/MOD-UV
+Resolved source: https://github.com/YihongSun/MOD-UV
+Imported upstream SHA: 8c45106e1a12e500e4b12763a8254b50262506bc
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30
