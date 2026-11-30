@@ -1,0 +1,6 @@
+Original source: https://github.com/google-research/semivl
+Resolved source: https://github.com/google-research/semivl
+Imported upstream SHA: 13ee65d6f27e197e0b55d987b346fc880fc811ca
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30
