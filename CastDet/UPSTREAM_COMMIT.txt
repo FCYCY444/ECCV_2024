@@ -1,0 +1,6 @@
+Original source: https://github.com/lizzy8587/CastDet
+Resolved source: https://github.com/VisionXLab/CastDet
+Imported upstream SHA: e0f28f053d6aa8262de6920b85b4b63fae365f67
+Branch: main_obb
+Scope: all tracked files
+Snapshot checked on: 2026-11-30
