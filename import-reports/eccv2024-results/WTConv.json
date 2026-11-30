@@ -1,0 +1,330 @@
+{
+  "folder": "WTConv",
+  "repo": "BGU-CS-VIL/WTConv",
+  "resolved_repo": "BGU-CS-VIL/WTConv",
+  "status": "imported",
+  "upstream_commit": "4a84da2218924b3973de2235d641f2ecf969c346",
+  "ref": "main",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "b252b1ed5b01257d2b052acb9e99d3720779c0f72b8052a8de7b2547cc9f0c9b",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 51,
+  "code_file_count": 32,
+  "source_bytes": 13264479,
+  "example_file": "erf.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "82f927558a3dff0ea8c20858856e70779fd02c93",
+      "mode": "100644",
+      "bytes": 3139
+    },
+    {
+      "path": "LICENSE",
+      "sha": "a3dfc47985a15657941eb30d1da051eec65f8aa5",
+      "mode": "100644",
+      "bytes": 1112
+    },
+    {
+      "path": "README.md",
+      "sha": "2d6ae9e415dfe2dd0e47d1e999236d114f2116ea",
+      "mode": "100644",
+      "bytes": 7545
+    },
+    {
+      "path": "erf.py",
+      "sha": "ec0247a9cbd81f880e32503b674b0e07ae1c34fe",
+      "mode": "100644",
+      "bytes": 6227
+    },
+    {
+      "path": "fast_wtconv/README.md",
+      "sha": "85166443f1381144e364c4ba2c0ac9accae0f4b9",
+      "mode": "100644",
+      "bytes": 4074
+    },
+    {
+      "path": "fast_wtconv/cuda_haar/__init__.py",
+      "sha": "0ee3f7bb3dc42d1819efbcb160ba553988508dfc",
+      "mode": "100644",
+      "bytes": 1739
+    },
+    {
+      "path": "fast_wtconv/cuda_haar/depthwise_grad.cu",
+      "sha": "25c8023681794f520f5b52e697be28977db19939",
+      "mode": "100644",
+      "bytes": 6614
+    },
+    {
+      "path": "fast_wtconv/cuda_haar/fused_haar_conv.cu",
+      "sha": "90cbabfffb5fc06f1d1d760865b7d50ce6376172",
+      "mode": "100644",
+      "bytes": 24717
+    },
+    {
+      "path": "fast_wtconv/cuda_haar/haar.cpp",
+      "sha": "27807ca13804df1a5e8fff1ae22e8d67a15a7b10",
+      "mode": "100644",
+      "bytes": 2232
+    },
+    {
+      "path": "fast_wtconv/cuda_haar/haar_common.cuh",
+      "sha": "44384e31a51d71a4e6028e362168e1eb6812bc06",
+      "mode": "100644",
+      "bytes": 10993
+    },
+    {
+      "path": "fast_wtconv/cuda_haar/haar_cuda.py",
+      "sha": "5088d589d700bfa8383ea8d1945119a8dcf55693",
+      "mode": "100644",
+      "bytes": 25748
+    },
+    {
+      "path": "fast_wtconv/cuda_haar/ihaar_cascade.cu",
+      "sha": "9460e022c951441255c6dc882ec1b884690a020f",
+      "mode": "100644",
+      "bytes": 8857
+    },
+    {
+      "path": "fast_wtconv/metal_haar/__init__.py",
+      "sha": "ac62fde54c4ffea4ed98790f625bfaccdf7393b1",
+      "mode": "100644",
+      "bytes": 1583
+    },
+    {
+      "path": "fast_wtconv/metal_haar/haar.mm",
+      "sha": "fcf079f1bd7a8f8691f5f3c5baf848db913a9f82",
+      "mode": "100644",
+      "bytes": 33567
+    },
+    {
+      "path": "fast_wtconv/metal_haar/haar_bridge.mm",
+      "sha": "a594d119f271127fd4ea07d0b21216cb1c78caf4",
+      "mode": "100644",
+      "bytes": 20929
+    },
+    {
+      "path": "fast_wtconv/metal_haar/haar_forward_cascade.metal",
+      "sha": "8a99618a47816397ead8a67c33e1f80dac7c4027",
+      "mode": "100644",
+      "bytes": 33473
+    },
+    {
+      "path": "fast_wtconv/metal_haar/haar_inverse.metal",
+      "sha": "ca8cc92798c9987a66f5f66b6a01dab7359f38c9",
+      "mode": "100644",
+      "bytes": 6298
+    },
+    {
+      "path": "fast_wtconv/metal_haar/haar_inverse_cascade.metal",
+      "sha": "fc9ab5a389ccc5fa1a8b36a649cdc28bd987accf",
+      "mode": "100644",
+      "bytes": 24707
+    },
+    {
+      "path": "fast_wtconv/metal_haar/haar_metal.py",
+      "sha": "e5645f87f3120bcadc3edbdddca1d3ee5a3834be",
+      "mode": "100644",
+      "bytes": 22240
+    },
+    {
+      "path": "fast_wtconv/metal_haar/haar_single.metal",
+      "sha": "293c7945f2108faa8acf87dcd171d5fe19c44c4a",
+      "mode": "100644",
+      "bytes": 6445
+    },
+    {
+      "path": "fast_wtconv/triton_haar/__init__.py",
+      "sha": "f9879f03a2bf984979f0e38f1045cd3d1eb2f353",
+      "mode": "100644",
+      "bytes": 269
+    },
+    {
+      "path": "fast_wtconv/triton_haar/triton_depthwise.py",
+      "sha": "4e8f02222179e49acc66f7fad7c6f110413befbe",
+      "mode": "100644",
+      "bytes": 3673
+    },
+    {
+      "path": "fast_wtconv/triton_haar/triton_haar.py",
+      "sha": "264b9263be30a1a492829e370eb515168b334b5a",
+      "mode": "100644",
+      "bytes": 23994
+    },
+    {
+      "path": "fast_wtconv/triton_haar/triton_ihaar.py",
+      "sha": "a551bdb91a1e2bb8cf2af800d87ece2f6eb9a99e",
+      "mode": "100644",
+      "bytes": 17158
+    },
+    {
+      "path": "fast_wtconv/wtconv_cuda.py",
+      "sha": "85d18d9916f4f76ec404450c14c707cae2c28e84",
+      "mode": "100644",
+      "bytes": 5027
+    },
+    {
+      "path": "fast_wtconv/wtconv_metal.py",
+      "sha": "a209b2540af4af7c6683c400f68a96958784e760",
+      "mode": "100644",
+      "bytes": 5722
+    },
+    {
+      "path": "fast_wtconv/wtconv_triton.py",
+      "sha": "5190b464fd27e286444e7edf915b1c7424322b1f",
+      "mode": "100644",
+      "bytes": 6261
+    },
+    {
+      "path": "images/ERF.jpg",
+      "sha": "0ae68e254ad8de2f3352c2beeddb1ee88abf737a",
+      "mode": "100644",
+      "bytes": 126604
+    },
+    {
+      "path": "images/Example.jpg",
+      "sha": "99fbe3d64ed90a36d75ecc8fa6c556701048bcc4",
+      "mode": "100644",
+      "bytes": 90979
+    },
+    {
+      "path": "logs/val_base.out",
+      "sha": "d13d398b38293b5ac5af9b8e41c1769babb700f5",
+      "mode": "100644",
+      "bytes": 3342
+    },
+    {
+      "path": "logs/val_small.out",
+      "sha": "00ae622f63a3f8759028bf0be5fe00a01ea775e2",
+      "mode": "100644",
+      "bytes": 3346
+    },
+    {
+      "path": "logs/val_tiny.out",
+      "sha": "d2f7760b9614a91697add2546f1f9c5f39d2e9f3",
+      "mode": "100644",
+      "bytes": 3337
+    },
+    {
+      "path": "outputs_erf/pre_computed/RepLK-T_31.npy",
+      "sha": "e012b2c67fb7b1df84377428e3f58f2a75a67530",
+      "mode": "100644",
+      "bytes": 4194432
+    },
+    {
+      "path": "outputs_erf/pre_computed/SLaK-T_51.npy",
+      "sha": "189634d3cec20528443df15ff726a450c7b72c69",
+      "mode": "100644",
+      "bytes": 4194432
+    },
+    {
+      "path": "outputs_erf/pre_computed/WTConvNext-T_5.npy",
+      "sha": "322211f4241616f07fbce81e741fa6b417ec9d3b",
+      "mode": "100644",
+      "bytes": 4194432
+    },
+    {
+      "path": "semantic_segmentation/README.md",
+      "sha": "3ca6215cee483f8c857cfbfd3c6be18ff095f8ff",
+      "mode": "100644",
+      "bytes": 1008
+    },
+    {
+      "path": "semantic_segmentation/configs/wtconvnext/upernet_wtconvnext.py",
+      "sha": "8d895d909b320f29b3200bd7aa50bcce6f0a0fab",
+      "mode": "100644",
+      "bytes": 1685
+    },
+    {
+      "path": "semantic_segmentation/configs/wtconvnext/wtconvnext-base_upernet_8xb2-amp-160k_ade20k-512x512.py",
+      "sha": "67c9c2981534a411188d92e53ff2fffd67c24c07",
+      "mode": "100644",
+      "bytes": 1311
+    },
+    {
+      "path": "semantic_segmentation/configs/wtconvnext/wtconvnext-small_upernet_8xb2-amp-160k_ade20k-512x512.py",
+      "sha": "16e506ae3ac3a9cddb0e5775d58059aaac0c5c14",
+      "mode": "100644",
+      "bytes": 1709
+    },
+    {
+      "path": "semantic_segmentation/configs/wtconvnext/wtconvnext-tiny_upernet_8xb2-amp-160k_ade20k-512x512.py",
+      "sha": "8b1850088b65cd44e9d4b80aec6fa3500824ced7",
+      "mode": "100644",
+      "bytes": 1706
+    },
+    {
+      "path": "semantic_segmentation/mmseg/models/backbones/wtconvnext.py",
+      "sha": "63c06ba3738670054084bfcaed8ec809d0d9d9dd",
+      "mode": "100644",
+      "bytes": 21541
+    },
+    {
+      "path": "semantic_segmentation/translate_model_to_mmseg.py",
+      "sha": "c7ace4cfdd6fb7d93b60687e5f67510c91f7cbe9",
+      "mode": "100644",
+      "bytes": 1562
+    },
+    {
+      "path": "train.py",
+      "sha": "f4f60e9cae75a45e8d98050de11c074a144c84d2",
+      "mode": "100644",
+      "bytes": 54657
+    },
+    {
+      "path": "validate.py",
+      "sha": "5b4cb5b8996d268942977cc990eeb64a440240c6",
+      "mode": "100644",
+      "bytes": 21207
+    },
+    {
+      "path": "wtconv/__init__.py",
+      "sha": "0db88cc422a7686225eb70e6294fbd33a98fdb6f",
+      "mode": "100644",
+      "bytes": 31
+    },
+    {
+      "path": "wtconv/util/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "wtconv/util/wavelet.py",
+      "sha": "be86ad41ea7d075e334ddc03879169aff746a3a5",
+      "mode": "100644",
+      "bytes": 2694
+    },
+    {
+      "path": "wtconv/wtconv1d.py",
+      "sha": "d339ad1648b73d666cee85b0546c3cf29e998d9d",
+      "mode": "100644",
+      "bytes": 3408
+    },
+    {
+      "path": "wtconv/wtconv2d.py",
+      "sha": "775ba9b1895852eb7a2b5043e5af737369520c04",
+      "mode": "100644",
+      "bytes": 3492
+    },
+    {
+      "path": "wtconvnext/__init__.py",
+      "sha": "dab0b787df195fcf00d1a49c0e80f4349a3e6670",
+      "mode": "100644",
+      "bytes": 26
+    },
+    {
+      "path": "wtconvnext/wtconvnext.py",
+      "sha": "f036a089389e895562a426ba1e06cb064b1ca4e0",
+      "mode": "100644",
+      "bytes": 23195
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

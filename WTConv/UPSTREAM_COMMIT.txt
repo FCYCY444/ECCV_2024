@@ -1,0 +1,6 @@
+Original source: https://github.com/BGU-CS-VIL/WTConv
+Resolved source: https://github.com/BGU-CS-VIL/WTConv
+Imported upstream SHA: 4a84da2218924b3973de2235d641f2ecf969c346
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30
