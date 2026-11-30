@@ -1,0 +1,2980 @@
+{
+  "version": 1,
+  "target": "FCYCY444/ECCV_2024",
+  "checked_on": "2026-11-30",
+  "records": [
+    {
+      "repo": "RuiXing123/PDT_CWC_YOLO-DP",
+      "folder": "PDT_CWC_YOLO-DP",
+      "paper_ids": [
+        "E24-3622"
+      ],
+      "titles": [
+        "PDT: Uav Target Detection Dataset for Pests and Diseases Tree"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "冠层图": "E24-3622\n\nPDT: Uav Target Detection Dataset for Pests and Diseases Tree\n\n- 作者检测与数据工具。查看 YOLO-DP 实现及数据划分代码，数据位置和下载说明见 README。 [作者仓库](https://github.com/RuiXing123/PDT_CWC_YOLO-DP)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\PDT_CWC_YOLO-DP`。\n- 查看入口 [README](https://github.com/RuiXing123/PDT_CWC_YOLO-DP/blob/main/README.md)、[images_split.py](https://github.com/RuiXing123/PDT_CWC_YOLO-DP/blob/main/images_split.py)、[aoto_split_yolo.py](https://github.com/RuiXing123/PDT_CWC_YOLO-DP/blob/main/aoto_split_yolo.py)。许可证待核实。"
+      },
+      "resolved_repo": "RuiXing123/PDT_CWC_YOLO-DP",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "No license file found in the complete recursive tree, and README contains no applicable redistribution grant. Keep link-only; do not infer permission from public availability.",
+      "evidence_urls": [
+        "https://github.com/RuiXing123/PDT_CWC_YOLO-DP/tree/main",
+        "https://github.com/RuiXing123/PDT_CWC_YOLO-DP/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "AlanLi1997/rethinking-fpn",
+      "folder": "rethinking-fpn",
+      "paper_ids": [
+        "E24-3825"
+      ],
+      "titles": [
+        "Rethinking Features-Fused-Pyramid-Neck for Object Detection"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "GPL-3.0",
+      "source_entries": {
+        "冠层图": "E24-3825\n\nRethinking Features-Fused-Pyramid-Neck for Object Detection\n\n- 作者实现。从 slimneck_v2 和 YOLO 训练入口核对插值、颈部构件及超参数。 [作者仓库](https://github.com/AlanLi1997/rethinking-fpn)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\rethinking-fpn`。\n- 查看入口 [slimneck_v2](https://github.com/AlanLi1997/rethinking-fpn/tree/main/slimneck_v2)、[README](https://github.com/AlanLi1997/rethinking-fpn/blob/main/README.md)、[train_sn2fpn.py](https://github.com/AlanLi1997/rethinking-fpn/blob/main/train_sn2fpn.py)、[train_sn2yolo.py](https://github.com/AlanLi1997/rethinking-fpn/blob/main/train_sn2yolo.py)。[GPL-3.0](https://github.com/AlanLi1997/rethinking-fpn/blob/main/LICENSE)。",
+        "叶面斑块": "E24-3825\n\nRethinking Features-Fused-Pyramid-Neck for Object Detection\n\n- 作者实现。从 slimneck_v2 和 YOLO 训练入口核对插值、颈部构件及超参数。 [作者仓库](https://github.com/AlanLi1997/rethinking-fpn)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\rethinking-fpn`。\n- 查看入口 [slimneck_v2](https://github.com/AlanLi1997/rethinking-fpn/tree/main/slimneck_v2)、[README](https://github.com/AlanLi1997/rethinking-fpn/blob/main/README.md)、[train_sn2fpn.py](https://github.com/AlanLi1997/rethinking-fpn/blob/main/train_sn2fpn.py)、[train_sn2yolo.py](https://github.com/AlanLi1997/rethinking-fpn/blob/main/train_sn2yolo.py)。[GPL-3.0](https://github.com/AlanLi1997/rethinking-fpn/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "AlanLi1997/rethinking-fpn",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/AlanLi1997/rethinking-fpn/blob/main/LICENSE"
+      ],
+      "pinned_commit": "a7c5ba02a54a4b39c620b56f85b4d89233515c37",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "BGU-CS-VIL/WTConv",
+      "folder": "WTConv",
+      "paper_ids": [
+        "E24-4386"
+      ],
+      "titles": [
+        "Wavelet Convolutions for Large Receptive Fields"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "MIT",
+      "source_entries": {
+        "冠层图": "E24-4386\n\nWavelet Convolutions for Large Receptive Fields\n\n- 作者实现。查看 WTConv 源码和模型目录，先复现原算子及特征尺寸，再测板端。 [作者仓库](https://github.com/BGU-CS-VIL/WTConv)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\WTConv`。\n- 查看入口 [wtconv](https://github.com/BGU-CS-VIL/WTConv/tree/main/wtconv)、[README](https://github.com/BGU-CS-VIL/WTConv/blob/main/README.md)、[train.py](https://github.com/BGU-CS-VIL/WTConv/blob/main/train.py)、[erf.py](https://github.com/BGU-CS-VIL/WTConv/blob/main/erf.py)。[MIT](https://github.com/BGU-CS-VIL/WTConv/blob/main/LICENSE)。",
+        "叶面斑块": "E24-4386\n\nWavelet Convolutions for Large Receptive Fields\n\n- 作者实现。查看 WTConv 源码和模型目录，先复现原算子及特征尺寸，再测板端。 [作者仓库](https://github.com/BGU-CS-VIL/WTConv)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\WTConv`。\n- 查看入口 [wtconv](https://github.com/BGU-CS-VIL/WTConv/tree/main/wtconv)、[README](https://github.com/BGU-CS-VIL/WTConv/blob/main/README.md)、[train.py](https://github.com/BGU-CS-VIL/WTConv/blob/main/train.py)、[erf.py](https://github.com/BGU-CS-VIL/WTConv/blob/main/erf.py)。[MIT](https://github.com/BGU-CS-VIL/WTConv/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "BGU-CS-VIL/WTConv",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "a3dfc47985a15657941eb30d1da051eec65f8aa5"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/BGU-CS-VIL/WTConv/blob/main/LICENSE"
+      ],
+      "pinned_commit": "4a84da2218924b3973de2235d641f2ecf969c346",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "LeapLabTHU/Agent-Attention",
+      "folder": "Agent-Attention",
+      "paper_ids": [
+        "E24-2154"
+      ],
+      "titles": [
+        "Agent Attention: On the Integration of Softmax and Linear Attention"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "license_label": "unverified",
+      "source_entries": {
+        "冠层图": "E24-2154\n\nAgent Attention: On the Integration of Softmax and Linear Attention\n\n- 作者实现。Agent Attention 用中介 token 汇总全局上下文，减少直接查询成本。 [作者仓库](https://github.com/LeapLabTHU/Agent-Attention)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\Agent-Attention`。\n- 查看入口 [README](https://github.com/LeapLabTHU/Agent-Attention/blob/master/README.md)。许可证待核实。",
+        "叶面斑块": "E24-2154\n\nAgent Attention: On the Integration of Softmax and Linear Attention\n\n- 作者实现。Agent Attention 用中介 token 汇总全局上下文，减少直接查询成本。 [作者仓库](https://github.com/LeapLabTHU/Agent-Attention)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\Agent-Attention`。\n- 查看入口 [README](https://github.com/LeapLabTHU/Agent-Attention/blob/master/README.md)。许可证待核实。"
+      },
+      "resolved_repo": "LeapLabTHU/Agent-Attention",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "No repository-level license or redistribution permission in README. Apache-2.0 licenses are present only within downstream/detection and downstream/segmentation; these do not establish a license for agent_transformer, agentsd, or all project additions. Keep whole repository link-only pending clarification.",
+      "evidence_urls": [
+        "https://github.com/LeapLabTHU/Agent-Attention/tree/master",
+        "https://github.com/LeapLabTHU/Agent-Attention/blob/master/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "tensorflow/models",
+      "folder": "models",
+      "paper_ids": [
+        "E24-3405"
+      ],
+      "titles": [
+        "MobileNetV4: Universal Models for the Mobile Ecosystem"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "license_label": "Apache-2.0",
+      "source_entries": {
+        "冠层图": "E24-3405\n\nMobileNetV4: Universal Models for the Mobile Ecosystem\n\n- 作者官方组件。使用 Model Garden 的 MobileNetV4 相关实现，重点查 UIB 和纯卷积分支。 [作者仓库](https://github.com/tensorflow/models)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\models`。\n- 查看入口 [MobileNet 骨干源码](https://github.com/tensorflow/models/blob/master/official/vision/modeling/backbones/mobilenet.py)、[README](https://github.com/tensorflow/models/blob/master/README.md)。[Apache-2.0](https://github.com/tensorflow/models/blob/master/LICENSE)。",
+        "叶面斑块": "E24-3405\n\nMobileNetV4: Universal Models for the Mobile Ecosystem\n\n- 作者官方组件。使用 Model Garden 的 MobileNetV4 相关实现，重点查 UIB 和纯卷积分支。 [作者仓库](https://github.com/tensorflow/models)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\models`。\n- 查看入口 [MobileNet 骨干源码](https://github.com/tensorflow/models/blob/master/official/vision/modeling/backbones/mobilenet.py)、[README](https://github.com/tensorflow/models/blob/master/README.md)。[Apache-2.0](https://github.com/tensorflow/models/blob/master/LICENSE)。"
+      },
+      "resolved_repo": "tensorflow/models",
+      "scope_paths": [
+        "official",
+        "orbit",
+        "tensorflow_models"
+      ],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "12736ccd678d7be692590dcccf004a26233141df"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/tensorflow/models/blob/master/LICENSE"
+      ],
+      "pinned_commit": "8f3b2e48fff92a7fa8d504908b51a6eb51e868a0",
+      "scope_notes": "原清单对应 MobileNetV4。保存 official/、orbit/、tensorflow_models/ 及根目录文件；不包含其他研究项目目录。"
+    },
+    {
+      "repo": "WongKinYiu/yolov9",
+      "folder": "yolov9",
+      "paper_ids": [
+        "E24-4422"
+      ],
+      "titles": [
+        "YOLOv9: Learning What You Want to Learn Using Programmable Gradient Information"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "GPL-3.0",
+      "source_entries": {
+        "冠层图": "E24-4422\n\nYOLOv9: Learning What You Want to Learn Using Programmable Gradient Information\n\n- 作者实现。查看模型、训练与 segment 子目录。移植前核对推理结构和训练辅助分支。 [作者仓库](https://github.com/WongKinYiu/yolov9)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\yolov9`。\n- 查看入口 [models](https://github.com/WongKinYiu/yolov9/tree/main/models)、[README](https://github.com/WongKinYiu/yolov9/blob/main/README.md)、[train.py](https://github.com/WongKinYiu/yolov9/blob/main/train.py)、[detect.py](https://github.com/WongKinYiu/yolov9/blob/main/detect.py)。[GPL-3.0](https://github.com/WongKinYiu/yolov9/blob/main/LICENSE.md)。",
+        "叶面斑块": "E24-4422\n\nYOLOv9: Learning What You Want to Learn Using Programmable Gradient Information\n\n- 作者实现。查看模型、训练与 segment 子目录。移植前核对推理结构和训练辅助分支。 [作者仓库](https://github.com/WongKinYiu/yolov9)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\yolov9`。\n- 查看入口 [models](https://github.com/WongKinYiu/yolov9/tree/main/models)、[README](https://github.com/WongKinYiu/yolov9/blob/main/README.md)、[train.py](https://github.com/WongKinYiu/yolov9/blob/main/train.py)、[detect.py](https://github.com/WongKinYiu/yolov9/blob/main/detect.py)。[GPL-3.0](https://github.com/WongKinYiu/yolov9/blob/main/LICENSE.md)。"
+      },
+      "resolved_repo": "WongKinYiu/yolov9",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE.md",
+          "sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/WongKinYiu/yolov9/blob/main/LICENSE.md"
+      ],
+      "pinned_commit": "5b1ea9a8b3f0ffe4fe0e203ec6232d788bb3fcff",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "mit-han-lab/sparserefine",
+      "folder": "sparserefine",
+      "paper_ids": [
+        "E24-4036"
+      ],
+      "titles": [
+        "Sparse Refinement for Efficient High-Resolution Semantic Segmentation"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "license_label": "MIT",
+      "source_entries": {
+        "冠层图": "E24-4036\n\nSparse Refinement for Efficient High-Resolution Semantic Segmentation\n\n- 作者实现。SparseRefine 只重算低分辨率预测的不确定区域。 [作者仓库](https://github.com/mit-han-lab/sparserefine)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\sparserefine`。\n- 查看入口 [README](https://github.com/mit-han-lab/sparserefine/blob/master/README.md)、[run.sh](https://github.com/mit-han-lab/sparserefine/blob/master/run.sh)、[configs](https://github.com/mit-han-lab/sparserefine/tree/master/configs)。[MIT](https://github.com/mit-han-lab/sparserefine/blob/master/LICENSE)。",
+        "叶面斑块": "E24-4036\n\nSparse Refinement for Efficient High-Resolution Semantic Segmentation\n\n- 作者实现。SparseRefine 只重算低分辨率预测的不确定区域。 [作者仓库](https://github.com/mit-han-lab/sparserefine)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\sparserefine`。\n- 查看入口 [README](https://github.com/mit-han-lab/sparserefine/blob/master/README.md)、[run.sh](https://github.com/mit-han-lab/sparserefine/blob/master/run.sh)、[configs](https://github.com/mit-han-lab/sparserefine/tree/master/configs)。[MIT](https://github.com/mit-han-lab/sparserefine/blob/master/LICENSE)。"
+      },
+      "resolved_repo": "mit-han-lab/sparserefine",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "5b2c9650f969fcedf302458ede198c2f6d45c7fa"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/mit-han-lab/sparserefine/blob/master/LICENSE"
+      ],
+      "pinned_commit": "8bf3f4b8e78a510b65e923d65a26f38b8f5589e1",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "nizhenliang/CGRSeg",
+      "folder": "CGRSeg",
+      "paper_ids": [
+        "E24-2411"
+      ],
+      "titles": [
+        "Context-Guided Spatial Feature Reconstruction for Efficient Semantic Segmentation"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "license_label": "Apache-2.0",
+      "source_entries": {
+        "冠层图": "E24-2411\n\nContext-Guided Spatial Feature Reconstruction for Efficient Semantic Segmentation\n\n- 作者实现。CGRSeg 用矩形自校准提取方向上下文并重建空间特征。 [作者仓库](https://github.com/nizhenliang/CGRSeg)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\CGRSeg`。\n- 查看入口 [README](https://github.com/nizhenliang/CGRSeg/blob/master/README.md)、[model-index.yml](https://github.com/nizhenliang/CGRSeg/blob/master/model-index.yml)、[setup.py](https://github.com/nizhenliang/CGRSeg/blob/master/setup.py)、[configs](https://github.com/nizhenliang/CGRSeg/tree/master/configs)。[Apache-2.0](https://github.com/nizhenliang/CGRSeg/blob/master/LICENSE)。",
+        "叶面斑块": "E24-2411\n\nContext-Guided Spatial Feature Reconstruction for Efficient Semantic Segmentation\n\n- 作者实现。CGRSeg 用矩形自校准提取方向上下文并重建空间特征。 [作者仓库](https://github.com/nizhenliang/CGRSeg)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\CGRSeg`。\n- 查看入口 [README](https://github.com/nizhenliang/CGRSeg/blob/master/README.md)、[model-index.yml](https://github.com/nizhenliang/CGRSeg/blob/master/model-index.yml)、[setup.py](https://github.com/nizhenliang/CGRSeg/blob/master/setup.py)、[configs](https://github.com/nizhenliang/CGRSeg/tree/master/configs)。[Apache-2.0](https://github.com/nizhenliang/CGRSeg/blob/master/LICENSE)。"
+      },
+      "resolved_repo": "nizhenliang/CGRSeg",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "38e625bf59f9ba58f16f758bebaad865030c1e3e"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/nizhenliang/CGRSeg/blob/master/LICENSE"
+      ],
+      "pinned_commit": "0bc4d30556c6e380ba1e7ea8ab692f84d849ac61",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "VainF/Isomorphic-Pruning",
+      "folder": "Isomorphic-Pruning",
+      "paper_ids": [
+        "E24-3139"
+      ],
+      "titles": [
+        "Isomorphic Pruning for Vision Models"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "冠层图": "E24-3139\n\nIsomorphic Pruning for Vision Models\n\n- 作者实现。从 prune.py 和训练入口核对同构分组及剪枝后回训。 [作者仓库](https://github.com/VainF/Isomorphic-Pruning)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\Isomorphic-Pruning`。\n- 查看入口 [prune.py](https://github.com/VainF/Isomorphic-Pruning/blob/main/prune.py)、[README](https://github.com/VainF/Isomorphic-Pruning/blob/main/README.md)、[train.py](https://github.com/VainF/Isomorphic-Pruning/blob/main/train.py)。许可证待核实。",
+        "叶面斑块": "E24-3139\n\nIsomorphic Pruning for Vision Models\n\n- 作者实现。从 prune.py 和训练入口核对同构分组及剪枝后回训。 [作者仓库](https://github.com/VainF/Isomorphic-Pruning)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\Isomorphic-Pruning`。\n- 查看入口 [prune.py](https://github.com/VainF/Isomorphic-Pruning/blob/main/prune.py)、[README](https://github.com/VainF/Isomorphic-Pruning/blob/main/README.md)、[train.py](https://github.com/VainF/Isomorphic-Pruning/blob/main/train.py)。许可证待核实。"
+      },
+      "resolved_repo": "VainF/Isomorphic-Pruning",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "No license file found in the complete recursive tree, and README contains no applicable redistribution grant. Keep link-only; do not infer permission from public availability.",
+      "evidence_urls": [
+        "https://github.com/VainF/Isomorphic-Pruning/tree/main",
+        "https://github.com/VainF/Isomorphic-Pruning/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "kupynOrest/instance_augmentation",
+      "folder": "instance_augmentation",
+      "paper_ids": [
+        "E24-2478"
+      ],
+      "titles": [
+        "Dataset Enhancement with Instance-Level Augmentations"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "MIT",
+      "source_entries": {
+        "冠层图": "E24-2478\n\nDataset Enhancement with Instance-Level Augmentations\n\n- 作者实现。作者实例级重绘增强实现，从 examples 核对形状约束和原掩膜处理。 [作者仓库](https://github.com/kupynOrest/instance_augmentation)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\instance_augmentation`。\n- 查看入口 [README](https://github.com/kupynOrest/instance_augmentation/blob/main/README.md)、[setup.py](https://github.com/kupynOrest/instance_augmentation/blob/main/setup.py)、[environment.yml](https://github.com/kupynOrest/instance_augmentation/blob/main/environment.yml)、[examples](https://github.com/kupynOrest/instance_augmentation/tree/main/examples)。[MIT](https://github.com/kupynOrest/instance_augmentation/blob/main/LICENSE)。",
+        "叶面斑块": "E24-2478\n\nDataset Enhancement with Instance-Level Augmentations\n\n- 作者实现。作者实例级重绘增强实现，从 examples 核对形状约束和原掩膜处理。 [作者仓库](https://github.com/kupynOrest/instance_augmentation)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\instance_augmentation`。\n- 查看入口 [README](https://github.com/kupynOrest/instance_augmentation/blob/main/README.md)、[setup.py](https://github.com/kupynOrest/instance_augmentation/blob/main/setup.py)、[environment.yml](https://github.com/kupynOrest/instance_augmentation/blob/main/environment.yml)、[examples](https://github.com/kupynOrest/instance_augmentation/tree/main/examples)。[MIT](https://github.com/kupynOrest/instance_augmentation/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "kupynOrest/instance_augmentation",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "a3e5d89d4f8f5c2ca6e3092af1443447550ff63d"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/kupynOrest/instance_augmentation/blob/main/LICENSE"
+      ],
+      "pinned_commit": "8f7647688e8ce8d12841bfcb2ce977b4574e807d",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "Hiyuur/SR-TOD",
+      "folder": "SR-TOD",
+      "paper_ids": [
+        "E24-4360"
+      ],
+      "titles": [
+        "Visible and Clear: Finding Tiny Objects in Difference Map"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "license_label": "Apache-2.0",
+      "source_entries": {
+        "冠层图": "E24-4360\n\nVisible and Clear: Finding Tiny Objects in Difference Map\n\n- 作者实现。背景重建差异强调弱小目标。 [作者仓库](https://github.com/Hiyuur/SR-TOD)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\SR-TOD`。\n- 查看入口 [README](https://github.com/Hiyuur/SR-TOD/blob/main/README.md)、[model-index.yml](https://github.com/Hiyuur/SR-TOD/blob/main/model-index.yml)、[setup.py](https://github.com/Hiyuur/SR-TOD/blob/main/setup.py)、[configs](https://github.com/Hiyuur/SR-TOD/tree/main/configs)。[Apache-2.0](https://github.com/Hiyuur/SR-TOD/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "Hiyuur/SR-TOD",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "1bfc23e48f92245b229cdd57c77e79bc10a1cc27"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/Hiyuur/SR-TOD/blob/main/LICENSE"
+      ],
+      "pinned_commit": "1c4d93b104450055ecbfed178e6ffbbf1aedc9f6",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "FelixCaae/CrowdSAM",
+      "folder": "CrowdSAM",
+      "paper_ids": [
+        "E24-2456"
+      ],
+      "titles": [
+        "Crowd-SAM: SAM as a Smart Annotator for Object Detection in Crowded Scenes"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "license_label": "MIT",
+      "source_entries": {
+        "冠层图": "E24-2456\n\nCrowd-SAM: SAM as a Smart Annotator for Object Detection in Crowded Scenes\n\n- 作者实现。查看 crowdsam 提示模块与 configs，再复验拥挤小叶的离线产框。 [作者仓库](https://github.com/FelixCaae/CrowdSAM)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\CrowdSAM`。\n- 查看入口 [crowdsam](https://github.com/FelixCaae/CrowdSAM/tree/main/crowdsam)、[README](https://github.com/FelixCaae/CrowdSAM/blob/main/README.md)、[setup.py](https://github.com/FelixCaae/CrowdSAM/blob/main/setup.py)、[configs](https://github.com/FelixCaae/CrowdSAM/tree/main/configs)。[MIT](https://github.com/FelixCaae/CrowdSAM/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "FelixCaae/CrowdSAM",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "a94d680bfdc3975164572b4bab63b43b511cde60"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/FelixCaae/CrowdSAM/blob/main/LICENSE"
+      ],
+      "pinned_commit": "c23278e7100cb9a7f7b2db8d11411c79dfd94c63",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "hustvl/CoStudent",
+      "folder": "CoStudent",
+      "paper_ids": [
+        "E24-2360"
+      ],
+      "titles": [
+        "Co-Student: Collaborating Strong and Weak Students for Sparsely Annotated Object Detection"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "license_label": "Apache-2.0",
+      "source_entries": {
+        "冠层图": "E24-2360\n\nCo-Student: Collaborating Strong and Weak Students for Sparsely Annotated Object Detection\n\n- 作者实现。先看 Co-Student 的 COCO 少标配置及强弱学生训练定义。 [作者仓库](https://github.com/hustvl/CoStudent)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\CoStudent`。\n- 查看入口 [configs/CoStudent_fcos.res50.score.05.teahcer_score.06.cocomiss50](https://github.com/hustvl/CoStudent/tree/main/configs/CoStudent_fcos.res50.score.05.teahcer_score.06.cocomiss50)、[README](https://github.com/hustvl/CoStudent/blob/main/README.md)、[setup.py](https://github.com/hustvl/CoStudent/blob/main/setup.py)、[.pre-commit-config.yaml](https://github.com/hustvl/CoStudent/blob/main/.pre-commit-config.yaml)。[Apache-2.0](https://github.com/hustvl/CoStudent/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "hustvl/CoStudent",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/hustvl/CoStudent/blob/main/LICENSE"
+      ],
+      "pinned_commit": "6cc0c6d419f4ebd397043dd8696dbb8007db44ed",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "junia3/LPLD",
+      "folder": "LPLD",
+      "paper_ids": [
+        "E24-2735"
+      ],
+      "titles": [
+        "Enhancing Source-Free Domain Adaptive Object Detection with Low-confidence Pseudo Label Distillation"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "冠层图": "E24-2735\n\nEnhancing Source-Free Domain Adaptive Object Detection with Low-confidence Pseudo Label Distillation\n\n- 作者实现。低置信伪标签用于跨光照检测。 [作者仓库](https://github.com/junia3/LPLD)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\LPLD`。\n- 查看入口 [README](https://github.com/junia3/LPLD/blob/main/README.md)、[setup.py](https://github.com/junia3/LPLD/blob/main/setup.py)、[configs](https://github.com/junia3/LPLD/tree/main/configs)。许可证待核实。"
+      },
+      "resolved_repo": "junia3/LPLD",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "No license file found in the complete recursive tree, and README contains no applicable redistribution grant. Keep link-only; do not infer permission from public availability.",
+      "evidence_urls": [
+        "https://github.com/junia3/LPLD/tree/main",
+        "https://github.com/junia3/LPLD/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "FFDD-diffusion/DefectDiffu",
+      "folder": "DefectDiffu",
+      "paper_ids": [
+        "E24-2817"
+      ],
+      "titles": [
+        "Few-shot Defect Image Generation based on Consistency Modeling"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "冠层图": "E24-2817\n\nFew-shot Defect Image Generation based on Consistency Modeling\n\n- 作者实现。DefectDiffu 作者实现，优先查看生成训练与缺陷一致性模块。 [作者仓库](https://github.com/FFDD-diffusion/DefectDiffu)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\DefectDiffu`。\n- 查看入口 [README](https://github.com/FFDD-diffusion/DefectDiffu/blob/main/README.md)、[train.py](https://github.com/FFDD-diffusion/DefectDiffu/blob/main/train.py)、[models_add_cross_concate.py](https://github.com/FFDD-diffusion/DefectDiffu/blob/main/models_add_cross_concate.py)。许可证待核实。",
+        "叶面斑块": "E24-2817\n\nFew-shot Defect Image Generation based on Consistency Modeling\n\n- 作者实现。DefectDiffu 作者实现，优先查看生成训练与缺陷一致性模块。 [作者仓库](https://github.com/FFDD-diffusion/DefectDiffu)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\DefectDiffu`。\n- 查看入口 [README](https://github.com/FFDD-diffusion/DefectDiffu/blob/main/README.md)、[train.py](https://github.com/FFDD-diffusion/DefectDiffu/blob/main/train.py)、[models_add_cross_concate.py](https://github.com/FFDD-diffusion/DefectDiffu/blob/main/models_add_cross_concate.py)。许可证待核实。"
+      },
+      "resolved_repo": "FFDD-diffusion/DefectDiffu",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "No license file found in the complete recursive tree, and README contains no applicable redistribution grant. Keep link-only; do not infer permission from public availability.",
+      "evidence_urls": [
+        "https://github.com/FFDD-diffusion/DefectDiffu/tree/main",
+        "https://github.com/FFDD-diffusion/DefectDiffu/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "CSYSI/FSEL",
+      "folder": "FSEL",
+      "paper_ids": [
+        "E24-2875"
+      ],
+      "titles": [
+        "Frequency-Spatial Entanglement Learning for Camouflaged Object Detection"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "MIT",
+      "source_entries": {
+        "冠层图": "E24-2875\n\nFrequency-Spatial Entanglement Learning for Camouflaged Object Detection\n\n- 作者实现。查看 FSEL_ECCV_2024 目录内的频率和空间融合。 [作者仓库](https://github.com/CSYSI/FSEL)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\FSEL`。\n- 查看入口 [FSEL_ECCV_2024](https://github.com/CSYSI/FSEL/tree/main/FSEL_ECCV_2024)、[README](https://github.com/CSYSI/FSEL/blob/main/README.md)。[MIT](https://github.com/CSYSI/FSEL/blob/main/LICENSE)。",
+        "叶面斑块": "E24-2875\n\nFrequency-Spatial Entanglement Learning for Camouflaged Object Detection\n\n- 作者实现。查看 FSEL_ECCV_2024 目录内的频率和空间融合。 [作者仓库](https://github.com/CSYSI/FSEL)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\FSEL`。\n- 查看入口 [FSEL_ECCV_2024](https://github.com/CSYSI/FSEL/tree/main/FSEL_ECCV_2024)、[README](https://github.com/CSYSI/FSEL/blob/main/README.md)。[MIT](https://github.com/CSYSI/FSEL/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "CSYSI/FSEL",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "929bd47985e5a5f9752db55bd49cde039f5eb1b2"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/CSYSI/FSEL/blob/main/LICENSE"
+      ],
+      "pinned_commit": "f3be46404486f70404c79f1c1b93025e77a7233e",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "skyshoumeng/Label_Assisted_Distillation",
+      "folder": "Label_Assisted_Distillation",
+      "paper_ids": [
+        "E24-3329"
+      ],
+      "titles": [
+        "Make a Strong Teacher with Label Assistance: A Novel Knowledge Distillation Approach for Semantic Segmentation"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "冠层图": "E24-3329\n\nMake a Strong Teacher with Label Assistance: A Novel Knowledge Distillation Approach for Semantic Segmentation\n\n- 作者实现。查看 losses、教师模型和训练入口，区分标签辅助与常规蒸馏。 [作者仓库](https://github.com/skyshoumeng/Label_Assisted_Distillation)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\Label_Assisted_Distillation`。\n- 查看入口 [losses](https://github.com/skyshoumeng/Label_Assisted_Distillation/tree/main/losses)、[README](https://github.com/skyshoumeng/Label_Assisted_Distillation/blob/main/README.md)、[eval.py](https://github.com/skyshoumeng/Label_Assisted_Distillation/blob/main/eval.py)、[evals.sh](https://github.com/skyshoumeng/Label_Assisted_Distillation/blob/main/evals.sh)、[dataset](https://github.com/skyshoumeng/Label_Assisted_Distillation/tree/main/dataset)。许可证待核实。",
+        "叶面斑块": "E24-3329\n\nMake a Strong Teacher with Label Assistance: A Novel Knowledge Distillation Approach for Semantic Segmentation\n\n- 作者实现。查看 losses、教师模型和训练入口，区分标签辅助与常规蒸馏。 [作者仓库](https://github.com/skyshoumeng/Label_Assisted_Distillation)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\Label_Assisted_Distillation`。\n- 查看入口 [losses](https://github.com/skyshoumeng/Label_Assisted_Distillation/tree/main/losses)、[README](https://github.com/skyshoumeng/Label_Assisted_Distillation/blob/main/README.md)、[eval.py](https://github.com/skyshoumeng/Label_Assisted_Distillation/blob/main/eval.py)、[evals.sh](https://github.com/skyshoumeng/Label_Assisted_Distillation/blob/main/evals.sh)、[dataset](https://github.com/skyshoumeng/Label_Assisted_Distillation/tree/main/dataset)。许可证待核实。"
+      },
+      "resolved_repo": "skyshoumeng/Label_Assisted_Distillation",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "No license file found in the complete recursive tree, and README contains no applicable redistribution grant. Keep link-only; do not infer permission from public availability.",
+      "evidence_urls": [
+        "https://github.com/skyshoumeng/Label_Assisted_Distillation/tree/main",
+        "https://github.com/skyshoumeng/Label_Assisted_Distillation/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "saksham-s/lift",
+      "folder": "lift",
+      "paper_ids": [
+        "E24-3268"
+      ],
+      "titles": [
+        "LiFT: A Surprisingly Simple Lightweight Feature Transform for Dense ViT Descriptors"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "MIT",
+      "source_entries": {
+        "冠层图": "E24-3268\n\nLiFT: A Surprisingly Simple Lightweight Feature Transform for Dense ViT Descriptors\n\n- 作者实现。LiFT 为低分辨率视觉特征补充细粒度局部结构。 [作者仓库](https://github.com/saksham-s/lift)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\lift`。\n- 查看入口 [README](https://github.com/saksham-s/lift/blob/main/README.md)、[eval_davis.py](https://github.com/saksham-s/lift/blob/main/eval_davis.py)、[eval_spair.py](https://github.com/saksham-s/lift/blob/main/eval_spair.py)。[MIT](https://github.com/saksham-s/lift/blob/main/LICENSE)。",
+        "叶面斑块": "E24-3268\n\nLiFT: A Surprisingly Simple Lightweight Feature Transform for Dense ViT Descriptors\n\n- 作者实现。LiFT 为低分辨率视觉特征补充细粒度局部结构。 [作者仓库](https://github.com/saksham-s/lift)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\lift`。\n- 查看入口 [README](https://github.com/saksham-s/lift/blob/main/README.md)、[eval_davis.py](https://github.com/saksham-s/lift/blob/main/eval_davis.py)、[eval_spair.py](https://github.com/saksham-s/lift/blob/main/eval_spair.py)。[MIT](https://github.com/saksham-s/lift/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "saksham-s/lift",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "65ce9e2121d9d1c003d69ba191349f50f70866ab"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/saksham-s/lift/blob/main/LICENSE"
+      ],
+      "pinned_commit": "fd6d929a7c2108905c89d76ebf80e16f03877139",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "RuiZiHan/SLS",
+      "folder": "SLS",
+      "paper_ids": [
+        "E24-4077"
+      ],
+      "titles": [
+        "Straightforward Layer-wise Pruning for More Efficient Visual Adaptation"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "冠层图": "E24-4077\n\nStraightforward Layer-wise Pruning for More Efficient Visual Adaptation\n\n- 作者实现。SLS 为视觉 Transformer 定位可安全移除的层。 [作者仓库](https://github.com/RuiZiHan/SLS)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\SLS`。\n- 查看入口 [README](https://github.com/RuiZiHan/SLS/blob/main/README.md)、[prune.py](https://github.com/RuiZiHan/SLS/blob/main/prune.py)、[train.py](https://github.com/RuiZiHan/SLS/blob/main/train.py)。许可证待核实。",
+        "叶面斑块": "E24-4077\n\nStraightforward Layer-wise Pruning for More Efficient Visual Adaptation\n\n- 作者实现。SLS 为视觉 Transformer 定位可安全移除的层。 [作者仓库](https://github.com/RuiZiHan/SLS)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\SLS`。\n- 查看入口 [README](https://github.com/RuiZiHan/SLS/blob/main/README.md)、[prune.py](https://github.com/RuiZiHan/SLS/blob/main/prune.py)、[train.py](https://github.com/RuiZiHan/SLS/blob/main/train.py)。许可证待核实。"
+      },
+      "resolved_repo": "RuiZiHan/SLS",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "No license file found in the complete recursive tree, and README contains no applicable redistribution grant. Keep link-only; do not infer permission from public availability.",
+      "evidence_urls": [
+        "https://github.com/RuiZiHan/SLS/tree/main",
+        "https://github.com/RuiZiHan/SLS/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "blisgard/BucketedRankingBasedLosses",
+      "folder": "BucketedRankingBasedLosses",
+      "paper_ids": [
+        "E24-2288"
+      ],
+      "titles": [
+        "Bucketed Ranking-based Losses for Efficient Training of Object Detectors"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "Apache-2.0",
+      "source_entries": {
+        "冠层图": "E24-2288\n\nBucketed Ranking-based Losses for Efficient Training of Object Detectors\n\n- 作者实现。分桶排名损失减少目标排名的训练计算并处理正负样本失衡。 [作者仓库](https://github.com/blisgard/BucketedRankingBasedLosses)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\BucketedRankingBasedLosses`。\n- 查看入口 [README](https://github.com/blisgard/BucketedRankingBasedLosses/blob/main/README.md)、[setup.py](https://github.com/blisgard/BucketedRankingBasedLosses/blob/main/setup.py)、[configs](https://github.com/blisgard/BucketedRankingBasedLosses/tree/main/configs)。[Apache-2.0](https://github.com/blisgard/BucketedRankingBasedLosses/blob/main/LICENSE)。",
+        "叶面斑块": "E24-2288\n\nBucketed Ranking-based Losses for Efficient Training of Object Detectors\n\n- 作者实现。分桶排名损失减少目标排名的训练计算并处理正负样本失衡。 [作者仓库](https://github.com/blisgard/BucketedRankingBasedLosses)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\BucketedRankingBasedLosses`。\n- 查看入口 [README](https://github.com/blisgard/BucketedRankingBasedLosses/blob/main/README.md)、[setup.py](https://github.com/blisgard/BucketedRankingBasedLosses/blob/main/setup.py)、[configs](https://github.com/blisgard/BucketedRankingBasedLosses/tree/main/configs)。[Apache-2.0](https://github.com/blisgard/BucketedRankingBasedLosses/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "blisgard/BucketedRankingBasedLosses",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/blisgard/BucketedRankingBasedLosses/blob/main/LICENSE"
+      ],
+      "pinned_commit": "fc0ff20f02cff9bce7c329e1b019c263af7f714c",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "fiveai/detection_calibration",
+      "folder": "detection_calibration",
+      "paper_ids": [
+        "E24-3536"
+      ],
+      "titles": [
+        "On Calibration of Object Detectors: Pitfalls, Evaluation and Baselines"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "license_label": "CC-BY-NC-SA-4.0 (detection_calibration); Apache-2.0 (mmdetection)",
+      "source_entries": {
+        "冠层图": "E24-3536\n\nOn Calibration of Object Detectors: Pitfalls, Evaluation and Baselines\n\n- 作者实现。把目标检测精度和置信度校准一起评价。 [作者仓库](https://github.com/fiveai/detection_calibration)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\detection_calibration`。\n- 查看入口 [README](https://github.com/fiveai/detection_calibration/blob/main/README.md)、[setup.py](https://github.com/fiveai/detection_calibration/blob/main/setup.py)。[Apache-2.0](https://github.com/fiveai/detection_calibration/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "fiveai/detection_calibration",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "744a4356063d2a099d88039aeb3687657c8ce678"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "The first LICENSE section explicitly applies CC BY-NC-SA 4.0 to src/detection_calibration/DetectionCalibration.py, coco_calibration.py, lvis_calibration.py, platt_scaling.py, and utils.py; the following Apache-2.0 text covers mmdetection. Preserve the complete mixed-license file and all notices. Non-commercial source redistribution is permitted under attribution/share-alike conditions; do not call the whole repository Apache-2.0.",
+      "evidence_urls": [
+        "https://github.com/fiveai/detection_calibration/blob/main/LICENSE"
+      ],
+      "pinned_commit": "bf59c92f5416ac4b66a7c2c67b44487777ff2ea4",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "jin-s13/UniFS",
+      "folder": "UniFS",
+      "paper_ids": [
+        "E24-4285"
+      ],
+      "titles": [
+        "UniFS: Universal Few-shot Instance Perception with Point Representations"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "Custom non-commercial redistribution permission (README)",
+      "source_entries": {
+        "冠层图": "E24-4285\n\nUniFS: Universal Few-shot Instance Perception with Point Representations\n\n- 作者实现。先看 configs 和 main.py，核对框与分割的点表征及数据格式。 [作者仓库](https://github.com/jin-s13/UniFS)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\UniFS`。\n- 查看入口 [main.py](https://github.com/jin-s13/UniFS/blob/main/main.py)、[README](https://github.com/jin-s13/UniFS/blob/main/README.md)、[prepare.sh](https://github.com/jin-s13/UniFS/blob/main/prepare.sh)、[configs](https://github.com/jin-s13/UniFS/tree/main/configs)。许可证待核实。",
+        "叶面斑块": "E24-4285\n\nUniFS: Universal Few-shot Instance Perception with Point Representations\n\n- 作者实现。先看 configs 和 main.py，核对框与分割的点表征及数据格式。 [作者仓库](https://github.com/jin-s13/UniFS)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\UniFS`。\n- 查看入口 [main.py](https://github.com/jin-s13/UniFS/blob/main/main.py)、[README](https://github.com/jin-s13/UniFS/blob/main/README.md)、[prepare.sh](https://github.com/jin-s13/UniFS/blob/main/prepare.sh)、[configs](https://github.com/jin-s13/UniFS/tree/main/configs)。许可证待核实。"
+      },
+      "resolved_repo": "jin-s13/UniFS",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "README.md",
+          "sha": "ee6e81a892341f76768d05a68913cac5d1734ab5"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "README License section explicitly permits free non-commercial use and redistribution under these conditions; preserve the entire README, source attribution, and this limitation. Not a permissive or OSI-approved license.",
+      "evidence_urls": [
+        "https://github.com/jin-s13/UniFS/tree/main",
+        "https://github.com/jin-s13/UniFS/blob/main/README.md"
+      ],
+      "pinned_commit": "bee4f0a86849dbc2b8bf950c43adb0bde99f6606",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "zhongshsh/ASR",
+      "folder": "ASR",
+      "paper_ids": [
+        "E24-4082"
+      ],
+      "titles": [
+        "Stripe Observation Guided Inference Cost-free Attention Mechanism"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "MIT",
+      "source_entries": {
+        "冠层图": "E24-4082\n\nStripe Observation Guided Inference Cost-free Attention Mechanism\n\n- 作者实现。ASR 从条带观察提出训练期注意力向静态结构折叠的方案。 [作者仓库](https://github.com/zhongshsh/ASR)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\ASR`。\n- 查看入口 [README](https://github.com/zhongshsh/ASR/blob/main/README.md)、[run.py](https://github.com/zhongshsh/ASR/blob/main/run.py)、[models](https://github.com/zhongshsh/ASR/tree/main/models)。[MIT](https://github.com/zhongshsh/ASR/blob/main/LICENSE)。",
+        "叶面斑块": "E24-4082\n\nStripe Observation Guided Inference Cost-free Attention Mechanism\n\n- 作者实现。ASR 从条带观察提出训练期注意力向静态结构折叠的方案。 [作者仓库](https://github.com/zhongshsh/ASR)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\ASR`。\n- 查看入口 [README](https://github.com/zhongshsh/ASR/blob/main/README.md)、[run.py](https://github.com/zhongshsh/ASR/blob/main/run.py)、[models](https://github.com/zhongshsh/ASR/tree/main/models)。[MIT](https://github.com/zhongshsh/ASR/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "zhongshsh/ASR",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "d565447fdc796812819c4adce707a00299273da0"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/zhongshsh/ASR/blob/main/LICENSE"
+      ],
+      "pinned_commit": "59c07a3c1945a709d7cd5514be25e9d9c79cc097",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "zhiqin1998/bdc",
+      "folder": "bdc",
+      "paper_ids": [
+        "E24-2232"
+      ],
+      "titles": [
+        "Bayesian Detector Combination for Object Detection with Crowdsourced Annotations"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "license_label": "BSD-3-Clause",
+      "source_entries": {
+        "冠层图": "E24-2232\n\nBayesian Detector Combination for Object Detection with Crowdsourced Annotations\n\n- 作者实现。从多标注者估计框位置与一致性。 [作者仓库](https://github.com/zhiqin1998/bdc)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\bdc`。\n- 查看入口 [README](https://github.com/zhiqin1998/bdc/blob/main/readme.md)、[train_eva.py](https://github.com/zhiqin1998/bdc/blob/main/train_eva.py)、[train_rpn.py](https://github.com/zhiqin1998/bdc/blob/main/train_rpn.py)、[datasets](https://github.com/zhiqin1998/bdc/tree/main/datasets)。[BSD](https://github.com/zhiqin1998/bdc/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "zhiqin1998/bdc",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "196120a95e5138b05389c8208269c2cc3bf22fcd"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/zhiqin1998/bdc/blob/main/LICENSE"
+      ],
+      "pinned_commit": "dfd0257bfa248f1e23d027a9e1a229720678e208",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "WangYZ1608/Knowledge-Distillation-via-ND",
+      "folder": "Knowledge-Distillation-via-ND",
+      "paper_ids": [
+        "E24-3090"
+      ],
+      "titles": [
+        "Improving Knowledge Distillation via Regularizing Feature Direction and Norm"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "冠层图": "E24-3090\n\nImproving Knowledge Distillation via Regularizing Feature Direction and Norm\n\n- 作者实现。Detection 目录对应检测蒸馏，优先查方向和范数损失。 [作者仓库](https://github.com/WangYZ1608/Knowledge-Distillation-via-ND)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\Knowledge-Distillation-via-ND`。\n- 查看入口 [Detection](https://github.com/WangYZ1608/Knowledge-Distillation-via-ND/tree/main/Detection)、[README](https://github.com/WangYZ1608/Knowledge-Distillation-via-ND/blob/main/README.md)。许可证待核实。",
+        "叶面斑块": "E24-3090\n\nImproving Knowledge Distillation via Regularizing Feature Direction and Norm\n\n- 作者实现。Detection 目录对应检测蒸馏，优先查方向和范数损失。 [作者仓库](https://github.com/WangYZ1608/Knowledge-Distillation-via-ND)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\Knowledge-Distillation-via-ND`。\n- 查看入口 [Detection](https://github.com/WangYZ1608/Knowledge-Distillation-via-ND/tree/main/Detection)、[README](https://github.com/WangYZ1608/Knowledge-Distillation-via-ND/blob/main/README.md)。许可证待核实。"
+      },
+      "resolved_repo": "WangYZ1608/Knowledge-Distillation-via-ND",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "No license file found in the complete recursive tree, and README contains no applicable redistribution grant. Keep link-only; do not infer permission from public availability.",
+      "evidence_urls": [
+        "https://github.com/WangYZ1608/Knowledge-Distillation-via-ND/tree/main",
+        "https://github.com/WangYZ1608/Knowledge-Distillation-via-ND/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "lbktrinh/DRU",
+      "folder": "DRU",
+      "paper_ids": [
+        "E24-2649"
+      ],
+      "titles": [
+        "Dynamic Retraining-Updating Mean Teacher for Source-Free Object Detection"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "冠层图": "E24-2649\n\nDynamic Retraining-Updating Mean Teacher for Source-Free Object Detection\n\n- 作者实现。教师的重新训练和自适应更新。 [作者仓库](https://github.com/lbktrinh/DRU)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\DRU`。\n- 查看入口 [README](https://github.com/lbktrinh/DRU/blob/main/README.md)、[main.py](https://github.com/lbktrinh/DRU/blob/main/main.py)、[build_modules.py](https://github.com/lbktrinh/DRU/blob/main/build_modules.py)、[datasets](https://github.com/lbktrinh/DRU/tree/main/datasets)。许可证待核实。"
+      },
+      "resolved_repo": "lbktrinh/DRU",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "No license file found in the complete recursive tree, and README contains no applicable redistribution grant. Keep link-only; do not infer permission from public availability.",
+      "evidence_urls": [
+        "https://github.com/lbktrinh/DRU/tree/main",
+        "https://github.com/lbktrinh/DRU/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "EPFL-IMOS/simple-SFOD",
+      "folder": "simple-SFOD",
+      "paper_ids": [
+        "E24-3997"
+      ],
+      "titles": [
+        "Simplifying Source-Free Domain Adaptation for Object Detection: Effective Self-Training Strategies and Performance Insights"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "冠层图": "E24-3997\n\nSimplifying Source-Free Domain Adaptation for Object Detection: Effective Self-Training Strategies and Performance Insights\n\n- 作者实现。强弱增广与域适配的简单基线。 [作者仓库](https://github.com/EPFL-IMOS/simple-SFOD)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\simple-SFOD`。\n- 查看入口 [README](https://github.com/EPFL-IMOS/simple-SFOD/blob/main/README.md)、[train_net.py](https://github.com/EPFL-IMOS/simple-SFOD/blob/main/train_net.py)、[train_net_mt.py](https://github.com/EPFL-IMOS/simple-SFOD/blob/main/train_net_mt.py)、[configs](https://github.com/EPFL-IMOS/simple-SFOD/tree/main/configs)。许可证待核实。"
+      },
+      "resolved_repo": "EPFL-IMOS/simple-SFOD",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "No license file found in the complete recursive tree, and README contains no applicable redistribution grant. Keep link-only; do not infer permission from public availability.",
+      "evidence_urls": [
+        "https://github.com/EPFL-IMOS/simple-SFOD/tree/main",
+        "https://github.com/EPFL-IMOS/simple-SFOD/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "xiuqhou/Relation-DETR",
+      "folder": "Relation-DETR",
+      "paper_ids": [
+        "E24-3791"
+      ],
+      "titles": [
+        "Relation DETR: Exploring Explicit Position Relation Prior for Object Detection"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "license_label": "Apache-2.0",
+      "source_entries": {
+        "冠层图": "E24-3791\n\nRelation DETR: Exploring Explicit Position Relation Prior for Object Detection\n\n- 作者实现。显式候选位置关系与渐进交互。 [作者仓库](https://github.com/xiuqhou/Relation-DETR)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\Relation-DETR`。\n- 查看入口 [README](https://github.com/xiuqhou/Relation-DETR/blob/main/README.md)、[main.py](https://github.com/xiuqhou/Relation-DETR/blob/main/main.py)、[inference.py](https://github.com/xiuqhou/Relation-DETR/blob/main/inference.py)、[configs](https://github.com/xiuqhou/Relation-DETR/tree/main/configs)。[Apache-2.0](https://github.com/xiuqhou/Relation-DETR/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "xiuqhou/Relation-DETR",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/xiuqhou/Relation-DETR/blob/main/LICENSE"
+      ],
+      "pinned_commit": "b485955c72452788240600da6d0f0b8cc49f33c7",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "IDEA-Research/GroundingDINO",
+      "folder": "GroundingDINO",
+      "paper_ids": [
+        "E24-2973"
+      ],
+      "titles": [
+        "Grounding DINO: Marrying DINO with Grounded Pre-Training for Open-Set Object Detection"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "Apache-2.0",
+      "source_entries": {
+        "冠层图": "E24-2973\n\nGrounding DINO: Marrying DINO with Grounded Pre-Training for Open-Set Object Detection\n\n- 作者实现。开放词汇框教师与人工审核。 [作者仓库](https://github.com/IDEA-Research/GroundingDINO)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\GroundingDINO`。\n- 查看入口 [README](https://github.com/IDEA-Research/GroundingDINO/blob/main/README.md)、[setup.py](https://github.com/IDEA-Research/GroundingDINO/blob/main/setup.py)、[test.ipynb](https://github.com/IDEA-Research/GroundingDINO/blob/main/test.ipynb)。[Apache-2.0](https://github.com/IDEA-Research/GroundingDINO/blob/main/LICENSE)。",
+        "叶面斑块": "E24-2973\n\nGrounding DINO: Marrying DINO with Grounded Pre-Training for Open-Set Object Detection\n\n- 作者实现。开放词汇框教师与人工审核。 [作者仓库](https://github.com/IDEA-Research/GroundingDINO)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\GroundingDINO`。\n- 查看入口 [README](https://github.com/IDEA-Research/GroundingDINO/blob/main/README.md)、[setup.py](https://github.com/IDEA-Research/GroundingDINO/blob/main/setup.py)、[test.ipynb](https://github.com/IDEA-Research/GroundingDINO/blob/main/test.ipynb)。[Apache-2.0](https://github.com/IDEA-Research/GroundingDINO/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "IDEA-Research/GroundingDINO",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "f1460f5e6ad1e90abb720a1536a46e3d057686a9"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/IDEA-Research/GroundingDINO/blob/main/LICENSE"
+      ],
+      "pinned_commit": "856dde20aee659246248e20734ef9ba5214f5e44",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "wkfdb/MarvelOVD",
+      "folder": "MarvelOVD",
+      "paper_ids": [
+        "E24-3345"
+      ],
+      "titles": [
+        "MarvelOVD: Marrying Object Recognition and Vision-Language Models for Robust Open-Vocabulary Object Detection"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "冠层图": "E24-3345\n\nMarvelOVD: Marrying Object Recognition and Vision-Language Models for Robust Open-Vocabulary Object Detection\n\n- 作者实现。多种伪标签的开放词汇检测训练。 [作者仓库](https://github.com/wkfdb/MarvelOVD)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\MarvelOVD`。\n- 查看入口 [README](https://github.com/wkfdb/MarvelOVD/blob/main/README.md)、[train_net.py](https://github.com/wkfdb/MarvelOVD/blob/main/train_net.py)、[configs](https://github.com/wkfdb/MarvelOVD/tree/main/configs)。许可证待核实。"
+      },
+      "resolved_repo": "wkfdb/MarvelOVD",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "No license file found in the complete recursive tree, and README contains no applicable redistribution grant. Keep link-only; do not infer permission from public availability.",
+      "evidence_urls": [
+        "https://github.com/wkfdb/MarvelOVD/tree/main",
+        "https://github.com/wkfdb/MarvelOVD/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "floatingstarZ/MutDet",
+      "folder": "MutDet",
+      "paper_ids": [
+        "E24-3461"
+      ],
+      "titles": [
+        "MutDet: Mutually Optimizing Pre-training for Remote Sensing Object Detection"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "冠层图": "E24-3461\n\nMutDet: Mutually Optimizing Pre-training for Remote Sensing Object Detection\n\n- 作者实现。用分类与定位共同构造适配预训练。 [作者仓库](https://github.com/floatingstarZ/MutDet)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\MutDet`。\n- 查看入口 [README](https://github.com/floatingstarZ/MutDet/blob/main/README.md)、[train.py](https://github.com/floatingstarZ/MutDet/blob/main/train.py)、[setup.py](https://github.com/floatingstarZ/MutDet/blob/main/setup.py)、[configs](https://github.com/floatingstarZ/MutDet/tree/main/configs)。许可证待核实。"
+      },
+      "resolved_repo": "floatingstarZ/MutDet",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "No license file found in the complete recursive tree, and README contains no applicable redistribution grant. Keep link-only; do not infer permission from public availability.",
+      "evidence_urls": [
+        "https://github.com/floatingstarZ/MutDet/tree/main",
+        "https://github.com/floatingstarZ/MutDet/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "amajee11us/SMILe-FSOD",
+      "folder": "SMILe-FSOD",
+      "paper_ids": [
+        "E24-4018"
+      ],
+      "titles": [
+        "SMILe: Leveraging Submodular Mutual Information For Robust Few-Shot Object Detection"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "license_label": "Apache-2.0",
+      "source_entries": {
+        "冠层图": "E24-4018\n\nSMILe: Leveraging Submodular Mutual Information For Robust Few-Shot Object Detection\n\n- 作者实现。用类别内多样性改进少样本目标表示。 [作者仓库](https://github.com/amajee11us/SMILe-FSOD)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\SMILe-FSOD`。\n- 查看入口 [README](https://github.com/amajee11us/SMILe-FSOD/blob/main/README.md)、[setup.py](https://github.com/amajee11us/SMILe-FSOD/blob/main/setup.py)、[setup_conda.sh](https://github.com/amajee11us/SMILe-FSOD/blob/main/setup_conda.sh)、[configs](https://github.com/amajee11us/SMILe-FSOD/tree/main/configs)。[Apache-2.0](https://github.com/amajee11us/SMILe-FSOD/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "amajee11us/SMILe-FSOD",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "5a90478a33957a01c8b1c16fb4d9bf8d0687affd"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/amajee11us/SMILe-FSOD/blob/main/LICENSE"
+      ],
+      "pinned_commit": "1e1a5a7c35a1fd9961afb17a3141a22f0526b80d",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "IDEA-Research/T-Rex",
+      "folder": "T-Rex",
+      "paper_ids": [
+        "E24-4116"
+      ],
+      "titles": [
+        "T-Rex2: Towards Generic Object Detection via Text-Visual Prompt Synergy"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "trex2",
+      "license_label": "IDEA License 1.0 (non-commercial research)",
+      "source_entries": {
+        "冠层图": "E24-4116\n\nT-Rex2: Towards Generic Object Detection via Text-Visual Prompt Synergy\n\n- 作者 API 与演示。核实到 T-Rex2 的 API/演示请求代码，模型训练实现尚待核实。 [作者仓库](https://github.com/IDEA-Research/T-Rex)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\T-Rex`。\n- 查看入口 [gradio_demo.py](https://github.com/IDEA-Research/T-Rex/blob/trex2/gradio_demo.py)、[README](https://github.com/IDEA-Research/T-Rex/blob/trex2/README.md)、[setup.py](https://github.com/IDEA-Research/T-Rex/blob/trex2/setup.py)。[仓库许可文件](https://github.com/IDEA-Research/T-Rex/blob/trex2/LICENSE)。",
+        "叶面斑块": "E24-4116\n\nT-Rex2: Towards Generic Object Detection via Text-Visual Prompt Synergy\n\n- 作者 API 与演示。核实到 T-Rex2 的 API/演示请求代码，模型训练实现尚待核实。 [作者仓库](https://github.com/IDEA-Research/T-Rex)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\T-Rex`。\n- 查看入口 [gradio_demo.py](https://github.com/IDEA-Research/T-Rex/blob/trex2/gradio_demo.py)、[README](https://github.com/IDEA-Research/T-Rex/blob/trex2/README.md)、[setup.py](https://github.com/IDEA-Research/T-Rex/blob/trex2/setup.py)。[仓库许可文件](https://github.com/IDEA-Research/T-Rex/blob/trex2/LICENSE)。"
+      },
+      "resolved_repo": "IDEA-Research/T-Rex",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "b6c5464b8b1f4feb20c4e46a54e28f47c2ff7ecd"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "License §1(a) permits reproduction/distribution only for non-commercial research; §2 requires a copy of the agreement and retention of the exact attribution notice. Preserve all notices. The trex2 branch contains API/demo client code rather than a released model training implementation.",
+      "evidence_urls": [
+        "https://github.com/IDEA-Research/T-Rex/blob/trex2/LICENSE"
+      ],
+      "required_attribution": "T  is licensed under the IDEA License 1.0, Copyright (c) IDEA. All Rights Reserved.",
+      "pinned_commit": "e5fd60fb94cd4abb29d5ec180a616e2e0fb36c9f",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "lizzy8587/CastDet",
+      "folder": "CastDet",
+      "paper_ids": [
+        "E24-4195"
+      ],
+      "titles": [
+        "Toward Open Vocabulary Aerial Object Detection with CLIP-Activated Student-Teacher Learning"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main_obb",
+      "license_label": "Apache-2.0",
+      "source_entries": {
+        "冠层图": "E24-4195\n\nToward Open Vocabulary Aerial Object Detection with CLIP-Activated Student-Teacher Learning\n\n- 作者实现。分类伪标和候选定位分别筛选。 [作者仓库](https://github.com/lizzy8587/CastDet)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\CastDet`。\n- 查看入口 [README](https://github.com/lizzy8587/CastDet/blob/main_obb/README.md)、[model-index.yml](https://github.com/lizzy8587/CastDet/blob/main_obb/model-index.yml)、[setup.py](https://github.com/lizzy8587/CastDet/blob/main_obb/setup.py)、[configs](https://github.com/lizzy8587/CastDet/tree/main_obb/configs)。[Apache-2.0](https://github.com/lizzy8587/CastDet/blob/main_obb/LICENSE)。"
+      },
+      "resolved_repo": "VisionXLab/CastDet",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/VisionXLab/CastDet/blob/main_obb/LICENSE"
+      ],
+      "pinned_commit": "e0f28f053d6aa8262de6920b85b4b63fae365f67",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "GoatWu/AdaLog",
+      "folder": "AdaLog",
+      "paper_ids": [
+        "E24-2120"
+      ],
+      "titles": [
+        "AdaLog: Post-Training Quantization for Vision Transformers with Adaptive Logarithm Quantizer"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "license_label": "Apache-2.0",
+      "source_entries": {
+        "冠层图": "E24-2120\n\nAdaLog: Post-Training Quantization for Vision Transformers with Adaptive Logarithm Quantizer\n\n- 作者实现。AdaLog 对视觉 Transformer 偏斜激活进行可调整的对数量化。 [作者仓库](https://github.com/GoatWu/AdaLog)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\AdaLog`。\n- 查看入口 [README](https://github.com/GoatWu/AdaLog/blob/master/README.md)、[test_quant.py](https://github.com/GoatWu/AdaLog/blob/master/test_quant.py)、[__init__.py](https://github.com/GoatWu/AdaLog/blob/master/__init__.py)、[configs](https://github.com/GoatWu/AdaLog/tree/master/configs)。[Apache-2.0](https://github.com/GoatWu/AdaLog/blob/master/LICENSE)。",
+        "叶面斑块": "E24-2120\n\nAdaLog: Post-Training Quantization for Vision Transformers with Adaptive Logarithm Quantizer\n\n- 作者实现。AdaLog 对视觉 Transformer 偏斜激活进行可调整的对数量化。 [作者仓库](https://github.com/GoatWu/AdaLog)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\AdaLog`。\n- 查看入口 [README](https://github.com/GoatWu/AdaLog/blob/master/README.md)、[test_quant.py](https://github.com/GoatWu/AdaLog/blob/master/test_quant.py)、[__init__.py](https://github.com/GoatWu/AdaLog/blob/master/__init__.py)、[configs](https://github.com/GoatWu/AdaLog/tree/master/configs)。[Apache-2.0](https://github.com/GoatWu/AdaLog/blob/master/LICENSE)。"
+      },
+      "resolved_repo": "GoatWu/AdaLog",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/GoatWu/AdaLog/blob/master/LICENSE"
+      ],
+      "pinned_commit": "75a57d2515521bb1711159ea229d1a37665f3fed",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "georgia-tech-synergy-lab/CLAMP-ViT",
+      "folder": "CLAMP-ViT",
+      "paper_ids": [
+        "E24-2335"
+      ],
+      "titles": [
+        "CLAMP-ViT: Contrastive Data-Free Learning for Adaptive Post-Training Quantization of ViTs"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "MIT",
+      "source_entries": {
+        "冠层图": "E24-2335\n\nCLAMP-ViT: Contrastive Data-Free Learning for Adaptive Post-Training Quantization of ViTs\n\n- 作者实现。CLAMP-ViT 面向激活的混合精度分配。 [作者仓库](https://github.com/georgia-tech-synergy-lab/CLAMP-ViT)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\CLAMP-ViT`。\n- 查看入口 [README](https://github.com/georgia-tech-synergy-lab/CLAMP-ViT/blob/main/README.md)、[config.py](https://github.com/georgia-tech-synergy-lab/CLAMP-ViT/blob/main/config.py)、[test_clamp_vit.py](https://github.com/georgia-tech-synergy-lab/CLAMP-ViT/blob/main/test_clamp_vit.py)、[models](https://github.com/georgia-tech-synergy-lab/CLAMP-ViT/tree/main/models)。[MIT](https://github.com/georgia-tech-synergy-lab/CLAMP-ViT/blob/main/LICENSE)。",
+        "叶面斑块": "E24-2335\n\nCLAMP-ViT: Contrastive Data-Free Learning for Adaptive Post-Training Quantization of ViTs\n\n- 作者实现。CLAMP-ViT 面向激活的混合精度分配。 [作者仓库](https://github.com/georgia-tech-synergy-lab/CLAMP-ViT)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\CLAMP-ViT`。\n- 查看入口 [README](https://github.com/georgia-tech-synergy-lab/CLAMP-ViT/blob/main/README.md)、[config.py](https://github.com/georgia-tech-synergy-lab/CLAMP-ViT/blob/main/config.py)、[test_clamp_vit.py](https://github.com/georgia-tech-synergy-lab/CLAMP-ViT/blob/main/test_clamp_vit.py)、[models](https://github.com/georgia-tech-synergy-lab/CLAMP-ViT/tree/main/models)。[MIT](https://github.com/georgia-tech-synergy-lab/CLAMP-ViT/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "gt-synergy-lab/CLAMP-ViT",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "c3538ffaf16ffc22740712cc789323117f7c2b83"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/gt-synergy-lab/CLAMP-ViT/blob/main/LICENSE"
+      ],
+      "pinned_commit": "76dd4561e26eb1e96adfc36f1bfaac1d3bfa7d12",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "tangjialiang97/4Ds",
+      "folder": "4Ds",
+      "paper_ids": [
+        "E24-2572"
+      ],
+      "titles": [
+        "Direct Distillation between Different Domains"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "冠层图": "E24-2572\n\nDirect Distillation between Different Domains\n\n- 作者实现。4Ds 在跨域知识传递时控制教师和学生的领域差异。 [作者仓库](https://github.com/tangjialiang97/4Ds)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\4Ds`。\n- 查看入口 [README](https://github.com/tangjialiang97/4Ds/blob/main/README.md)、[train_student.py](https://github.com/tangjialiang97/4Ds/blob/main/train_student.py)、[train_teacher.py](https://github.com/tangjialiang97/4Ds/blob/main/train_teacher.py)、[dataset](https://github.com/tangjialiang97/4Ds/tree/main/dataset)。许可证待核实。",
+        "叶面斑块": "E24-2572\n\nDirect Distillation between Different Domains\n\n- 作者实现。4Ds 在跨域知识传递时控制教师和学生的领域差异。 [作者仓库](https://github.com/tangjialiang97/4Ds)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\4Ds`。\n- 查看入口 [README](https://github.com/tangjialiang97/4Ds/blob/main/README.md)、[train_student.py](https://github.com/tangjialiang97/4Ds/blob/main/train_student.py)、[train_teacher.py](https://github.com/tangjialiang97/4Ds/blob/main/train_teacher.py)、[dataset](https://github.com/tangjialiang97/4Ds/tree/main/dataset)。许可证待核实。"
+      },
+      "resolved_repo": "tangjialiang97/4Ds",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "No license file found in the complete recursive tree, and README contains no applicable redistribution grant. Keep link-only; do not infer permission from public availability.",
+      "evidence_urls": [
+        "https://github.com/tangjialiang97/4Ds/tree/main",
+        "https://github.com/tangjialiang97/4Ds/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "tanvir-utexas/PaPr",
+      "folder": "PaPr",
+      "paper_ids": [
+        "E24-3600"
+      ],
+      "titles": [
+        "PaPr: Training-Free One-Step Patch Pruning with Lightweight ConvNets for Faster Inference"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "UT Austin Research License (redistribution prohibited)",
+      "source_entries": {
+        "冠层图": "E24-3600\n\nPaPr: Training-Free One-Step Patch Pruning with Lightweight ConvNets for Faster Inference\n\n- 作者实现。PaPr 按图像内容减少视觉 Transformer 的 token。 [作者仓库](https://github.com/tanvir-utexas/PaPr)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\PaPr`。\n- 查看入口 [README](https://github.com/tanvir-utexas/PaPr/blob/main/Readme.md)。[仓库许可文件](https://github.com/tanvir-utexas/PaPr/blob/main/LICENSE)。",
+        "叶面斑块": "E24-3600\n\nPaPr: Training-Free One-Step Patch Pruning with Lightweight ConvNets for Faster Inference\n\n- 作者实现。PaPr 按图像内容减少视觉 Transformer 的 token。 [作者仓库](https://github.com/tanvir-utexas/PaPr)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\PaPr`。\n- 查看入口 [README](https://github.com/tanvir-utexas/PaPr/blob/main/Readme.md)。[仓库许可文件](https://github.com/tanvir-utexas/PaPr/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "tanvir-utexas/PaPr",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "f780dd397e9f8d9615aafa2f3e6877a08d2e13b6"
+        }
+      ],
+      "decision": "link_only",
+      "license_notes": "UTRL §3.1(a) explicitly prohibits distributing, sublicensing, or transferring copies or rights, and its preamble requires a separate paid license for distribution. Academic/research use permission alone does not permit mirroring.",
+      "evidence_urls": [
+        "https://github.com/tanvir-utexas/PaPr/blob/main/LICENSE"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "Nota-NetsPresso/SNP",
+      "folder": "SNP",
+      "paper_ids": [
+        "E24-4022"
+      ],
+      "titles": [
+        "SNP: Structured Neuron-level Pruning to Preserve Attention Scores"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "BSD-3-Clause",
+      "source_entries": {
+        "冠层图": "E24-4022\n\nSNP: Structured Neuron-level Pruning to Preserve Attention Scores\n\n- 作者实现。SNP 为视觉 Transformer 做结构化裁剪。 [作者仓库](https://github.com/Nota-NetsPresso/SNP)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\SNP`。\n- 查看入口 [README](https://github.com/Nota-NetsPresso/SNP/blob/main/README.md)、[main.sh](https://github.com/Nota-NetsPresso/SNP/blob/main/main.sh)、[train.py](https://github.com/Nota-NetsPresso/SNP/blob/main/train.py)、[dataset](https://github.com/Nota-NetsPresso/SNP/tree/main/dataset)。[BSD](https://github.com/Nota-NetsPresso/SNP/blob/main/LICENSE)。",
+        "叶面斑块": "E24-4022\n\nSNP: Structured Neuron-level Pruning to Preserve Attention Scores\n\n- 作者实现。SNP 为视觉 Transformer 做结构化裁剪。 [作者仓库](https://github.com/Nota-NetsPresso/SNP)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\SNP`。\n- 查看入口 [README](https://github.com/Nota-NetsPresso/SNP/blob/main/README.md)、[main.sh](https://github.com/Nota-NetsPresso/SNP/blob/main/main.sh)、[train.py](https://github.com/Nota-NetsPresso/SNP/blob/main/train.py)、[dataset](https://github.com/Nota-NetsPresso/SNP/tree/main/dataset)。[BSD](https://github.com/Nota-NetsPresso/SNP/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "Nota-NetsPresso/SNP",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "ef3d5334797f129f9e7f89dd2c86e15cceb4924f"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/Nota-NetsPresso/SNP/blob/main/LICENSE"
+      ],
+      "pinned_commit": "168603352a65064d271d074be6ca63178bf74d7a",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "effl-lab/MaskedKD",
+      "folder": "MaskedKD",
+      "paper_ids": [
+        "E24-4170"
+      ],
+      "titles": [
+        "The Role of Masking for Efficient Supervised Knowledge Distillation of Vision Transformers"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "冠层图": "E24-4170\n\nThe Role of Masking for Efficient Supervised Knowledge Distillation of Vision Transformers\n\n- 作者实现。MaskedKD 在 ViT 蒸馏中对教师输入做掩蔽来减少训练成本。 [作者仓库](https://github.com/effl-lab/MaskedKD)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\MaskedKD`。\n- 查看入口 [README](https://github.com/effl-lab/MaskedKD/blob/main/README.md)、[main.py](https://github.com/effl-lab/MaskedKD/blob/main/main.py)、[models_student.py](https://github.com/effl-lab/MaskedKD/blob/main/models_student.py)。许可证待核实。",
+        "叶面斑块": "E24-4170\n\nThe Role of Masking for Efficient Supervised Knowledge Distillation of Vision Transformers\n\n- 作者实现。MaskedKD 在 ViT 蒸馏中对教师输入做掩蔽来减少训练成本。 [作者仓库](https://github.com/effl-lab/MaskedKD)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\MaskedKD`。\n- 查看入口 [README](https://github.com/effl-lab/MaskedKD/blob/main/README.md)、[main.py](https://github.com/effl-lab/MaskedKD/blob/main/main.py)、[models_student.py](https://github.com/effl-lab/MaskedKD/blob/main/models_student.py)。许可证待核实。"
+      },
+      "resolved_repo": "effl-lab/MaskedKD",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "No license file found in the complete recursive tree, and README contains no applicable redistribution grant. Keep link-only; do not infer permission from public availability.",
+      "evidence_urls": [
+        "https://github.com/effl-lab/MaskedKD/tree/main",
+        "https://github.com/effl-lab/MaskedKD/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "CVMI-Lab/SyncOOD",
+      "folder": "SyncOOD",
+      "paper_ids": [
+        "E24-2300"
+      ],
+      "titles": [
+        "Can OOD Object Detectors Learn from Foundation Models?"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "license_label": "Apache-2.0",
+      "source_entries": {
+        "冠层图": "E24-2300\n\nCan OOD Object Detectors Learn from Foundation Models?\n\n- 作者实现。SyncOOD 合成分布外样本改善模型对陌生目标的拒绝。 [作者仓库](https://github.com/CVMI-Lab/SyncOOD)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\SyncOOD`。\n- 查看入口 [README](https://github.com/CVMI-Lab/SyncOOD/blob/main/README.md)、[requirements.yml](https://github.com/CVMI-Lab/SyncOOD/blob/main/requirements.yml)。[Apache-2.0](https://github.com/CVMI-Lab/SyncOOD/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "CVMI-Lab/SyncOOD",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/CVMI-Lab/SyncOOD/blob/main/LICENSE"
+      ],
+      "pinned_commit": "7704e5f9163290c4f85e8d0af4d0e37f27ce98f1",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "YihongSun/MOD-UV",
+      "folder": "MOD-UV",
+      "paper_ids": [
+        "E24-3406"
+      ],
+      "titles": [
+        "MOD-UV: Learning Mobile Object Detectors from Unlabeled Videos"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "license_label": "MIT",
+      "source_entries": {
+        "冠层图": "E24-3406\n\nMOD-UV: Learning Mobile Object Detectors from Unlabeled Videos\n\n- 作者实现。MOD-UV 从未标视频挑选高可信伪框训练移动端检测器。 [作者仓库](https://github.com/YihongSun/MOD-UV)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\MOD-UV`。\n- 查看入口 [README](https://github.com/YihongSun/MOD-UV/blob/main/README.md)、[demo.py](https://github.com/YihongSun/MOD-UV/blob/main/demo.py)、[demo.ipynb](https://github.com/YihongSun/MOD-UV/blob/main/demo.ipynb)。[MIT](https://github.com/YihongSun/MOD-UV/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "YihongSun/MOD-UV",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "57e3f06db7f1d4715734f2c35db043b83b952d3d"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/YihongSun/MOD-UV/blob/main/LICENSE"
+      ],
+      "pinned_commit": "8c45106e1a12e500e4b12763a8254b50262506bc",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "ChengShiest/Plain-Det",
+      "folder": "Plain-Det",
+      "paper_ids": [
+        "E24-3652"
+      ],
+      "titles": [
+        "Plain-Det: A Plain Multi-Dataset Object Detector"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "license_label": "MIT",
+      "source_entries": {
+        "冠层图": "E24-3652\n\nPlain-Det: A Plain Multi-Dataset Object Detector\n\n- 作者实现。Plain-Det 分别处理多检测数据集的采样与标签来源。 [作者仓库](https://github.com/ChengShiest/Plain-Det)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\Plain-Det`。\n- 查看入口 [README](https://github.com/ChengShiest/Plain-Det/blob/main/README.md)、[setup.py](https://github.com/ChengShiest/Plain-Det/blob/main/setup.py)、[debugProxy.py](https://github.com/ChengShiest/Plain-Det/blob/main/debugProxy.py)、[configs](https://github.com/ChengShiest/Plain-Det/tree/main/configs)。[MIT](https://github.com/ChengShiest/Plain-Det/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "SooLab/Plain-Det",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "de3978d1b6c078ef71b5c13c8f4fc812def26bd6"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/SooLab/Plain-Det/blob/main/LICENSE"
+      ],
+      "pinned_commit": "ca4bda1e51d99d1ef07230ed1616fd4c377f1a9e",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "google-research/google-research",
+      "folder": "google-research",
+      "paper_ids": [
+        "E24-3782"
+      ],
+      "titles": [
+        "Region-centric Image-Language Pretraining for Open-Vocabulary Detection"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "license_label": "Apache-2.0",
+      "source_entries": {
+        "冠层图": "E24-3782\n\nRegion-centric Image-Language Pretraining for Open-Vocabulary Detection\n\n- 作者官方组件。Google Research 大仓中的 fvlm/dito 路径对应本论文。 [作者仓库](https://github.com/google-research/google-research)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\google-research`。\n- 查看入口 [fvlm/dito](https://github.com/google-research/google-research/tree/master/fvlm/dito)、[README](https://github.com/google-research/google-research/blob/master/README.md)。[Apache-2.0](https://github.com/google-research/google-research/blob/master/LICENSE)。",
+        "叶面斑块": "E24-3782\n\nRegion-centric Image-Language Pretraining for Open-Vocabulary Detection\n\n- 作者官方组件。Google Research 大仓中的 fvlm/dito 路径对应本论文。 [作者仓库](https://github.com/google-research/google-research)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\google-research`。\n- 查看入口 [fvlm/dito](https://github.com/google-research/google-research/tree/master/fvlm/dito)、[README](https://github.com/google-research/google-research/blob/master/README.md)。[Apache-2.0](https://github.com/google-research/google-research/blob/master/LICENSE)。"
+      },
+      "resolved_repo": "google-research/google-research",
+      "scope_paths": [
+        "fvlm"
+      ],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/google-research/google-research/blob/master/LICENSE"
+      ],
+      "pinned_commit": "215d34f3e54ac2151a866002fdbe6243a6a04631",
+      "scope_notes": "原清单对应 DITO。保存 fvlm/（含 fvlm/dito/ 及相关实现）及根目录文件；不包含其他研究项目目录。"
+    },
+    {
+      "repo": "valeoai/GenVal",
+      "folder": "GenVal",
+      "paper_ids": [
+        "E24-3792"
+      ],
+      "titles": [
+        "Reliability in Semantic Segmentation: Can We Use Synthetic Data?"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "冠层图": "E24-3792\n\nReliability in Semantic Segmentation: Can We Use Synthetic Data?\n\n- 作者实现。GenVal 用受控生成测试分割模型遇到域变化时的可靠性。 [作者仓库](https://github.com/valeoai/GenVal)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\GenVal`。\n- 查看入口 [README](https://github.com/valeoai/GenVal/blob/main/README.md)。许可证待核实。",
+        "叶面斑块": "E24-3792\n\nReliability in Semantic Segmentation: Can We Use Synthetic Data?\n\n- 作者实现。GenVal 用受控生成测试分割模型遇到域变化时的可靠性。 [作者仓库](https://github.com/valeoai/GenVal)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\GenVal`。\n- 查看入口 [README](https://github.com/valeoai/GenVal/blob/main/README.md)。许可证待核实。"
+      },
+      "resolved_repo": "valeoai/GenVal",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "指定分支根目录及 README 未发现覆盖 GenVal 自有代码的再分发许可。ControlNet、Grounded-Segment-Anything、relis 等子目录带有其各自第三方许可；relis/LICENSE.txt 明确为 Naver Relis 的 CC BY-NC-SA 4.0 及例外，不能扩展为整个 GenVal 仓库的许可。",
+      "evidence_urls": [
+        "https://github.com/valeoai/GenVal/tree/main",
+        "https://github.com/valeoai/GenVal/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "kostas1515/AGLU",
+      "folder": "AGLU",
+      "paper_ids": [
+        "E24-2135"
+      ],
+      "titles": [
+        "Adaptive Parametric Activation"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "license_label": "unverified",
+      "source_entries": {
+        "冠层图": "E24-2135\n\nAdaptive Parametric Activation\n\n- 作者实现。AGLU 让激活的形状可学习，减轻长尾梯度偏向。 [作者仓库](https://github.com/kostas1515/AGLU)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\AGLU`。\n- 查看入口 [README](https://github.com/kostas1515/AGLU/blob/master/README.md)。许可证待核实。",
+        "叶面斑块": "E24-2135\n\nAdaptive Parametric Activation\n\n- 作者实现。AGLU 让激活的形状可学习，减轻长尾梯度偏向。 [作者仓库](https://github.com/kostas1515/AGLU)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\AGLU`。\n- 查看入口 [README](https://github.com/kostas1515/AGLU/blob/master/README.md)。许可证待核实。"
+      },
+      "resolved_repo": "kostas1515/AGLU",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "根目录及 README、classification/README.md 均未发现项目级再分发许可。mmdetection_v3.2/LICENSE 为 Copyright 2018–2023 OpenMMLab Apache-2.0，只能确认该组件，不能覆盖 AGLU 自有分类实现。",
+      "evidence_urls": [
+        "https://github.com/kostas1515/AGLU/tree/master",
+        "https://github.com/kostas1515/AGLU/blob/master/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "naver-ai/rdnet",
+      "folder": "rdnet",
+      "paper_ids": [
+        "E24-2517"
+      ],
+      "titles": [
+        "DenseNets Reloaded: Paradigm Shift Beyond ResNets and ViTs"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "Apache-2.0",
+      "source_entries": {
+        "冠层图": "E24-2517\n\nDenseNets Reloaded: Paradigm Shift Beyond ResNets and ViTs\n\n- 作者实现。RDNet 作者实现，先看 detection 与骨干压缩对照，按各子目录核对发布状态。 [作者仓库](https://github.com/naver-ai/rdnet)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\rdnet`。\n- 查看入口 [README](https://github.com/naver-ai/rdnet/blob/main/README.md)、[train.py](https://github.com/naver-ai/rdnet/blob/main/train.py)、[validate.py](https://github.com/naver-ai/rdnet/blob/main/validate.py)、[detection](https://github.com/naver-ai/rdnet/tree/main/detection)。[Apache-2.0](https://github.com/naver-ai/rdnet/blob/main/LICENSE)。",
+        "叶面斑块": "E24-2517\n\nDenseNets Reloaded: Paradigm Shift Beyond ResNets and ViTs\n\n- 作者实现。RDNet 作者实现，先看 detection 与骨干压缩对照，按各子目录核对发布状态。 [作者仓库](https://github.com/naver-ai/rdnet)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\rdnet`。\n- 查看入口 [README](https://github.com/naver-ai/rdnet/blob/main/README.md)、[train.py](https://github.com/naver-ai/rdnet/blob/main/train.py)、[validate.py](https://github.com/naver-ai/rdnet/blob/main/validate.py)、[detection](https://github.com/naver-ai/rdnet/tree/main/detection)。[Apache-2.0](https://github.com/naver-ai/rdnet/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "naver-ai/rdnet",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "273b097f7bab369d33f4e20b2a0c494d9a320a3e"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/naver-ai/rdnet/blob/main/LICENSE"
+      ],
+      "pinned_commit": "6739093bf0af0ec53af163ff15e91d46d66dbe9e",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "ziplab/SN-Netv2",
+      "folder": "SN-Netv2",
+      "paper_ids": [
+        "E24-4075"
+      ],
+      "titles": [
+        "Stitched ViTs are Flexible Vision Backbones"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "Apache-2.0",
+      "source_entries": {
+        "冠层图": "E24-4075\n\nStitched ViTs are Flexible Vision Backbones\n\n- 作者实现。SN-Netv2 拼接不同深度视觉骨干，给出可比较的开销配置。 [作者仓库](https://github.com/ziplab/SN-Netv2)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\SN-Netv2`。\n- 查看入口 [README](https://github.com/ziplab/SN-Netv2/blob/main/README.md)、[segmentation](https://github.com/ziplab/SN-Netv2/tree/main/segmentation)。[Apache-2.0](https://github.com/ziplab/SN-Netv2/blob/main/LICENSE)。",
+        "叶面斑块": "E24-4075\n\nStitched ViTs are Flexible Vision Backbones\n\n- 作者实现。SN-Netv2 拼接不同深度视觉骨干，给出可比较的开销配置。 [作者仓库](https://github.com/ziplab/SN-Netv2)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\SN-Netv2`。\n- 查看入口 [README](https://github.com/ziplab/SN-Netv2/blob/main/README.md)、[segmentation](https://github.com/ziplab/SN-Netv2/tree/main/segmentation)。[Apache-2.0](https://github.com/ziplab/SN-Netv2/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "ziplab/SN-Netv2",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/ziplab/SN-Netv2/blob/main/LICENSE"
+      ],
+      "pinned_commit": "dd17607f350c704023b4969672ec07c28aa1c4e0",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "alextimans/conformal-od",
+      "folder": "conformal-od",
+      "paper_ids": [
+        "E24-2127"
+      ],
+      "titles": [
+        "Adaptive Bounding Box Uncertainties via Two-Step Conformal Prediction"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "license_label": "AGPL-3.0",
+      "source_entries": {
+        "冠层图": "E24-2127\n\nAdaptive Bounding Box Uncertainties via Two-Step Conformal Prediction\n\n- 作者实现。用两阶段保形预测给目标框提供坐标不确定区间。 [作者仓库](https://github.com/alextimans/conformal-od)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\conformal-od`。\n- 查看入口 [README](https://github.com/alextimans/conformal-od/blob/main/README.md)、[run.sh](https://github.com/alextimans/conformal-od/blob/main/run.sh)、[main.py](https://github.com/alextimans/conformal-od/blob/main/main.py)、[evaluation](https://github.com/alextimans/conformal-od/tree/main/evaluation)。[仓库许可文件](https://github.com/alextimans/conformal-od/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "alextimans/conformal-od",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "0ad25db4bd1d86c452db3f9602ccdbe172438f52"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "The LICENSE is the GNU Affero General Public License v3. Preserve LICENSE and copyright notices; distribute the source snapshot under its existing terms; do not relabel it MIT/Apache.",
+      "evidence_urls": [
+        "https://github.com/alextimans/conformal-od/blob/main/LICENSE"
+      ],
+      "pinned_commit": "26ce702505eaf2c9354a86c068649e20e7db8b38",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "JaesoonBaik1213/DaSC",
+      "folder": "DaSC",
+      "paper_ids": [
+        "E24-2590"
+      ],
+      "titles": [
+        "Distribution-Aware Robust Learning from Long-Tailed Data with Noisy Labels"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "MIT",
+      "source_entries": {
+        "冠层图": "E24-2590\n\nDistribution-Aware Robust Learning from Long-Tailed Data with Noisy Labels\n\n- 作者实现。DaSC 将标签噪声和类别数量不平衡一起建模。 [作者仓库](https://github.com/JaesoonBaik1213/DaSC)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\DaSC`。\n- 查看入口 [README](https://github.com/JaesoonBaik1213/DaSC/blob/main/README.md)、[cifar10.sh](https://github.com/JaesoonBaik1213/DaSC/blob/main/cifar10.sh)、[randaugment.py](https://github.com/JaesoonBaik1213/DaSC/blob/main/randaugment.py)、[models](https://github.com/JaesoonBaik1213/DaSC/tree/main/models)。[MIT](https://github.com/JaesoonBaik1213/DaSC/blob/main/LICENSE)。",
+        "叶面斑块": "E24-2590\n\nDistribution-Aware Robust Learning from Long-Tailed Data with Noisy Labels\n\n- 作者实现。DaSC 将标签噪声和类别数量不平衡一起建模。 [作者仓库](https://github.com/JaesoonBaik1213/DaSC)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\DaSC`。\n- 查看入口 [README](https://github.com/JaesoonBaik1213/DaSC/blob/main/README.md)、[cifar10.sh](https://github.com/JaesoonBaik1213/DaSC/blob/main/cifar10.sh)、[randaugment.py](https://github.com/JaesoonBaik1213/DaSC/blob/main/randaugment.py)、[models](https://github.com/JaesoonBaik1213/DaSC/tree/main/models)。[MIT](https://github.com/JaesoonBaik1213/DaSC/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "JaesoonBaik1213/DaSC",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "214fad26a27b175e3dc5985e8103bbbb71cdb125"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/JaesoonBaik1213/DaSC/blob/main/LICENSE"
+      ],
+      "pinned_commit": "1937cede167940b45d4468ebfb7ecc95a33f3843",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "WeitaiKang/SegVG",
+      "folder": "SegVG",
+      "paper_ids": [
+        "E24-3937"
+      ],
+      "titles": [
+        "SegVG: Transferring Object Bounding Box to Segmentation for Visual Grounding"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "冠层图": "E24-3937\n\nSegVG: Transferring Object Bounding Box to Segmentation for Visual Grounding\n\n- 作者实现。由框得到粗分割，用于增加稀疏区域标注的训练信号。 [作者仓库](https://github.com/WeitaiKang/SegVG)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\SegVG`。\n- 查看入口 [README](https://github.com/WeitaiKang/SegVG/blob/main/README.md)、[eval.py](https://github.com/WeitaiKang/SegVG/blob/main/eval.py)、[train.py](https://github.com/WeitaiKang/SegVG/blob/main/train.py)、[datasets](https://github.com/WeitaiKang/SegVG/tree/main/datasets)。许可证待核实。",
+        "叶面斑块": "E24-3937\n\nSegVG: Transferring Object Bounding Box to Segmentation for Visual Grounding\n\n- 作者实现。由框得到粗分割，用于增加稀疏区域标注的训练信号。 [作者仓库](https://github.com/WeitaiKang/SegVG)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\SegVG`。\n- 查看入口 [README](https://github.com/WeitaiKang/SegVG/blob/main/README.md)、[eval.py](https://github.com/WeitaiKang/SegVG/blob/main/eval.py)、[train.py](https://github.com/WeitaiKang/SegVG/blob/main/train.py)、[datasets](https://github.com/WeitaiKang/SegVG/tree/main/datasets)。许可证待核实。"
+      },
+      "resolved_repo": "WeitaiKang/SegVG",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "已核对指定分支根目录、完整递归文件树及 README；未发现项目级许可证文件或明确的代码再分发授权，保留原仓库链接。",
+      "evidence_urls": [
+        "https://github.com/WeitaiKang/SegVG/tree/main",
+        "https://github.com/WeitaiKang/SegVG/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "lliai/AttnZero",
+      "folder": "AttnZero",
+      "paper_ids": [
+        "E24-2209"
+      ],
+      "titles": [
+        "AttnZero: Efficient Attention Discovery for Vision Transformers"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "Apache-2.0",
+      "source_entries": {
+        "冠层图": "E24-2209\n\nAttnZero: Efficient Attention Discovery for Vision Transformers\n\n- 作者实现。AttnZero 给出自动发现的线性注意力配置供组件对照。 [作者仓库](https://github.com/lliai/AttnZero)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\AttnZero`。\n- 查看入口 [README](https://github.com/lliai/AttnZero/blob/main/README.md)、[detection](https://github.com/lliai/AttnZero/tree/main/detection)。[Apache-2.0](https://github.com/lliai/AttnZero/blob/main/LICENSE)。",
+        "叶面斑块": "E24-2209\n\nAttnZero: Efficient Attention Discovery for Vision Transformers\n\n- 作者实现。AttnZero 给出自动发现的线性注意力配置供组件对照。 [作者仓库](https://github.com/lliai/AttnZero)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\AttnZero`。\n- 查看入口 [README](https://github.com/lliai/AttnZero/blob/main/README.md)、[detection](https://github.com/lliai/AttnZero/tree/main/detection)。[Apache-2.0](https://github.com/lliai/AttnZero/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "lliai/AttnZero",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/lliai/AttnZero/blob/main/LICENSE"
+      ],
+      "pinned_commit": "671d8f8595ff94232730666c749c4715dba97472",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "m-parchami/GoodTeachersExplain",
+      "folder": "GoodTeachersExplain",
+      "paper_ids": [
+        "E24-2955"
+      ],
+      "titles": [
+        "Good Teachers Explain: Explanation-Enhanced Knowledge Distillation"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "Apache-2.0",
+      "source_entries": {
+        "冠层图": "E24-2955\n\nGood Teachers Explain: Explanation-Enhanced Knowledge Distillation\n\n- 作者实现。用教师解释约束学生注意位置。 [作者仓库](https://github.com/m-parchami/GoodTeachersExplain)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\GoodTeachersExplain`。\n- 查看入口 [README](https://github.com/m-parchami/GoodTeachersExplain/blob/main/README.md)、[run.sh](https://github.com/m-parchami/GoodTeachersExplain/blob/main/run.sh)、[train.py](https://github.com/m-parchami/GoodTeachersExplain/blob/main/train.py)。[Apache-2.0](https://github.com/m-parchami/GoodTeachersExplain/blob/main/LICENSE)。",
+        "叶面斑块": "E24-2955\n\nGood Teachers Explain: Explanation-Enhanced Knowledge Distillation\n\n- 作者实现。用教师解释约束学生注意位置。 [作者仓库](https://github.com/m-parchami/GoodTeachersExplain)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\GoodTeachersExplain`。\n- 查看入口 [README](https://github.com/m-parchami/GoodTeachersExplain/blob/main/README.md)、[run.sh](https://github.com/m-parchami/GoodTeachersExplain/blob/main/run.sh)、[train.py](https://github.com/m-parchami/GoodTeachersExplain/blob/main/train.py)。[Apache-2.0](https://github.com/m-parchami/GoodTeachersExplain/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "m-parchami/GoodTeachersExplain",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "b58baf3c0975a25715ff51e15cdc83d1e7486cea"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/m-parchami/GoodTeachersExplain/blob/main/LICENSE"
+      ],
+      "pinned_commit": "a1b7bb532bff395988e6695d65a49461bfedb099",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "ECCV2024MSE/ECCV_MSE_Teacher",
+      "folder": "ECCV_MSE_Teacher",
+      "paper_ids": [
+        "E24-3029"
+      ],
+      "titles": [
+        "How to Train the Teacher Model for Effective Knowledge Distillation"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "冠层图": "E24-3029\n\nHow to Train the Teacher Model for Effective Knowledge Distillation\n\n- 作者实现。按学生表现选择教师而非只看分类精度。 [作者仓库](https://github.com/ECCV2024MSE/ECCV_MSE_Teacher)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\ECCV_MSE_Teacher`。\n- 查看入口 [README](https://github.com/ECCV2024MSE/ECCV_MSE_Teacher/blob/main/README.md)、[train_student.py](https://github.com/ECCV2024MSE/ECCV_MSE_Teacher/blob/main/train_student.py)、[train_teacher.py](https://github.com/ECCV2024MSE/ECCV_MSE_Teacher/blob/main/train_teacher.py)、[dataset](https://github.com/ECCV2024MSE/ECCV_MSE_Teacher/tree/main/dataset)。许可证待核实。",
+        "叶面斑块": "E24-3029\n\nHow to Train the Teacher Model for Effective Knowledge Distillation\n\n- 作者实现。按学生表现选择教师而非只看分类精度。 [作者仓库](https://github.com/ECCV2024MSE/ECCV_MSE_Teacher)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\ECCV_MSE_Teacher`。\n- 查看入口 [README](https://github.com/ECCV2024MSE/ECCV_MSE_Teacher/blob/main/README.md)、[train_student.py](https://github.com/ECCV2024MSE/ECCV_MSE_Teacher/blob/main/train_student.py)、[train_teacher.py](https://github.com/ECCV2024MSE/ECCV_MSE_Teacher/blob/main/train_teacher.py)、[dataset](https://github.com/ECCV2024MSE/ECCV_MSE_Teacher/tree/main/dataset)。许可证待核实。"
+      },
+      "resolved_repo": "ECCV2024MSE/ECCV_MSE_Teacher",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "已核对指定分支根目录、完整递归文件树及 README；未发现项目级许可证文件或明确的代码再分发授权，保留原仓库链接。",
+      "evidence_urls": [
+        "https://github.com/ECCV2024MSE/ECCV_MSE_Teacher/tree/main",
+        "https://github.com/ECCV2024MSE/ECCV_MSE_Teacher/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "UnicomAI/UnicomBenchmark",
+      "folder": "UnicomBenchmark",
+      "paper_ids": [
+        "E24-2088"
+      ],
+      "titles": [
+        "A Multimodal Benchmark Dataset and Model for Crop Disease Diagnosis"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "冠层图": "E24-2088\n\nA Multimodal Benchmark Dataset and Model for Crop Disease Diagnosis\n\n- 作者基准与数据工具。从 CDDMBench 查看作物诊断数据与使用说明。 [作者仓库](https://github.com/UnicomAI/UnicomBenchmark)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\UnicomBenchmark`。\n- 查看入口 [CDDMBench](https://github.com/UnicomAI/UnicomBenchmark/tree/main/CDDMBench)、[README](https://github.com/UnicomAI/UnicomBenchmark/blob/main/README.md)。许可证待核实。",
+        "叶面斑块": "E24-2088\n\nA Multimodal Benchmark Dataset and Model for Crop Disease Diagnosis\n\n- 作者基准与数据工具。从 CDDMBench 查看作物诊断数据与使用说明。 [作者仓库](https://github.com/UnicomAI/UnicomBenchmark)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\UnicomBenchmark`。\n- 查看入口 [CDDMBench](https://github.com/UnicomAI/UnicomBenchmark/tree/main/CDDMBench)、[README](https://github.com/UnicomAI/UnicomBenchmark/blob/main/README.md)。许可证待核实。"
+      },
+      "resolved_repo": "UnicomAI/UnicomBenchmark",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "根目录、README 和目标 CDDMBench/README.md 未发现 CDDMBench 项目级再分发许可。CDDMBench/Qwen-VL/LICENSE 为第三方组件许可；Multimodal-Intelligent-Traffic-Surveillance/LICENSE 属于另一个无关基准目录。",
+      "evidence_urls": [
+        "https://github.com/UnicomAI/UnicomBenchmark/tree/main",
+        "https://github.com/UnicomAI/UnicomBenchmark/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "emasa/ADELLO-LTSSL",
+      "folder": "ADELLO-LTSSL",
+      "paper_ids": [
+        "E24-2839"
+      ],
+      "titles": [
+        "Flexible Distribution Alignment: Towards Long-tailed Semi-supervised Learning with Proper Calibration"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "MIT",
+      "source_entries": {
+        "冠层图": "E24-2839\n\nFlexible Distribution Alignment: Towards Long-tailed Semi-supervised Learning with Proper Calibration\n\n- 作者实现。灵活分布对齐处理有标签与无标签样本先验不一致。 [作者仓库](https://github.com/emasa/ADELLO-LTSSL)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\ADELLO-LTSSL`。\n- 查看入口 [README](https://github.com/emasa/ADELLO-LTSSL/blob/main/README.md)、[eval.py](https://github.com/emasa/ADELLO-LTSSL/blob/main/eval.py)、[train.py](https://github.com/emasa/ADELLO-LTSSL/blob/main/train.py)。[MIT](https://github.com/emasa/ADELLO-LTSSL/blob/main/LICENSE.txt)。",
+        "叶面斑块": "E24-2839\n\nFlexible Distribution Alignment: Towards Long-tailed Semi-supervised Learning with Proper Calibration\n\n- 作者实现。灵活分布对齐处理有标签与无标签样本先验不一致。 [作者仓库](https://github.com/emasa/ADELLO-LTSSL)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\ADELLO-LTSSL`。\n- 查看入口 [README](https://github.com/emasa/ADELLO-LTSSL/blob/main/README.md)、[eval.py](https://github.com/emasa/ADELLO-LTSSL/blob/main/eval.py)、[train.py](https://github.com/emasa/ADELLO-LTSSL/blob/main/train.py)。[MIT](https://github.com/emasa/ADELLO-LTSSL/blob/main/LICENSE.txt)。"
+      },
+      "resolved_repo": "emasa/ADELLO-LTSSL",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE.txt",
+          "sha": "88d74711643c4b0b2e5c2e857f24e3f6420428d9"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/emasa/ADELLO-LTSSL/blob/main/LICENSE.txt"
+      ],
+      "pinned_commit": "b5f601346ae5b63b2ffd33daf1a3b4e357d56b9e",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "2231122/SAM-COD",
+      "folder": "SAM-COD",
+      "paper_ids": [
+        "E24-3889"
+      ],
+      "titles": [
+        "SAM-COD: SAM-guided Unified Framework for Weakly-Supervised Camouflaged Object Detection"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "叶面斑块": "E24-3889\n\nSAM-COD: SAM-guided Unified Framework for Weakly-Supervised Camouflaged Object Detection\n\n- 作者模块。已看到提示适配和筛选匹配源码，完整训练链需结合 README 和论文。 [作者仓库](https://github.com/2231122/SAM-COD)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\SAM-COD`。\n- 查看入口 [prompt-adapter.py](https://github.com/2231122/SAM-COD/blob/main/prompt-adapter.py)、[README](https://github.com/2231122/SAM-COD/blob/main/README.md)、[Filter_and_Matcher.py](https://github.com/2231122/SAM-COD/blob/main/Filter_and_Matcher.py)。许可证待核实。"
+      },
+      "resolved_repo": "2231122/SAM-COD",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "根目录及 README 未发现 SAM-COD 自有代码的再分发许可。segment-anything-main 和 PySODEvalToolkit 有第三方许可，不能作为 prompt-adapter.py、Filter_and_Matcher.py 等作者代码的授权。",
+      "evidence_urls": [
+        "https://github.com/2231122/SAM-COD/tree/main",
+        "https://github.com/2231122/SAM-COD/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "EnVision-Research/Defect_Spectrum",
+      "folder": "Defect_Spectrum",
+      "paper_ids": [
+        "E24-2510"
+      ],
+      "titles": [
+        "Defect Spectrum: A Granular Look of Large-Scale Defect Datasets with Rich Semantics"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "Apache-2.0",
+      "source_entries": {
+        "叶面斑块": "E24-2510\n\nDefect Spectrum: A Granular Look of Large-Scale Defect Datasets with Rich Semantics\n\n- 作者实现。Defect Spectrum 对原始缺陷数据重标精细缺陷形态，可直接参考 QA 设计。 [作者仓库](https://github.com/EnVision-Research/Defect_Spectrum)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\Defect_Spectrum`。\n- 查看入口 [README](https://github.com/EnVision-Research/Defect_Spectrum/blob/main/README.md)、[train.py](https://github.com/EnVision-Research/Defect_Spectrum/blob/main/train.py)、[setup.py](https://github.com/EnVision-Research/Defect_Spectrum/blob/main/setup.py)、[dataset](https://github.com/EnVision-Research/Defect_Spectrum/tree/main/dataset)。[Apache-2.0](https://github.com/EnVision-Research/Defect_Spectrum/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "EnVision-Research/Defect_Spectrum",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/EnVision-Research/Defect_Spectrum/blob/main/LICENSE"
+      ],
+      "pinned_commit": "1f0803a294629392a6051ed0e1b4fecf1e2ce47c",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "windygoo/PromptNucSeg",
+      "folder": "PromptNucSeg",
+      "paper_ids": [
+        "E24-4299"
+      ],
+      "titles": [
+        "Unleashing the Power of Prompt-driven Nucleus Instance Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "叶面斑块": "E24-4299\n\nUnleashing the Power of Prompt-driven Nucleus Instance Segmentation\n\n- 作者实现。从 prompter 和 segmentor 核对提示与实例掩膜两阶段。 [作者仓库](https://github.com/windygoo/PromptNucSeg)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\PromptNucSeg`。\n- 查看入口 [segmentor](https://github.com/windygoo/PromptNucSeg/tree/main/segmentor)、[README](https://github.com/windygoo/PromptNucSeg/blob/main/README.md)。许可证待核实。"
+      },
+      "resolved_repo": "windygoo/PromptNucSeg",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "已核对指定分支根目录、完整递归文件树及 README；未发现项目级许可证文件或明确的代码再分发授权，保留原仓库链接。",
+      "evidence_urls": [
+        "https://github.com/windygoo/PromptNucSeg/tree/main",
+        "https://github.com/windygoo/PromptNucSeg/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "halleewong/ScribblePrompt",
+      "folder": "ScribblePrompt",
+      "paper_ids": [
+        "E24-3920"
+      ],
+      "titles": [
+        "ScribblePrompt: Fast and Flexible Interactive Segmentation for Any Biomedical Image"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "Apache-2.0",
+      "source_entries": {
+        "叶面斑块": "E24-3920\n\nScribblePrompt: Fast and Flexible Interactive Segmentation for Any Biomedical Image\n\n- 作者实现。ScribblePrompt 用人工涂鸦、点或框快速修正像素掩膜。 [作者仓库](https://github.com/halleewong/ScribblePrompt)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\ScribblePrompt`。\n- 查看入口 [README](https://github.com/halleewong/ScribblePrompt/blob/main/README.md)、[setup.py](https://github.com/halleewong/ScribblePrompt/blob/main/setup.py)、[configs](https://github.com/halleewong/ScribblePrompt/tree/main/configs)。[Apache-2.0](https://github.com/halleewong/ScribblePrompt/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "halleewong/ScribblePrompt",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/halleewong/ScribblePrompt/blob/main/LICENSE"
+      ],
+      "pinned_commit": "182c44975f77749b559974ce8db558c8bde57788",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "zhangjinCV/Noisy-COD",
+      "folder": "Noisy-COD",
+      "paper_ids": [
+        "E24-3203"
+      ],
+      "titles": [
+        "Learning Camouflaged Object Detection from Noisy Pseudo Label"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "MIT",
+      "source_entries": {
+        "叶面斑块": "E24-3203\n\nLearning Camouflaged Object Detection from Noisy Pseudo Label\n\n- 作者实现。Noisy-COD 利用噪声建模修正错标、漏标的伪装掩膜。 [作者仓库](https://github.com/zhangjinCV/Noisy-COD)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\Noisy-COD`。\n- 查看入口 [README](https://github.com/zhangjinCV/Noisy-COD/blob/main/README.md)、[code](https://github.com/zhangjinCV/Noisy-COD/tree/main/code)。[MIT](https://github.com/zhangjinCV/Noisy-COD/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "zhangjinCV/Noisy-COD",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "546b79f19d9ae88004d8ee199420e0964abea16a"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/zhangjinCV/Noisy-COD/blob/main/LICENSE"
+      ],
+      "pinned_commit": "c9d1aec7d99f6bccdb8aa0b3af028d2d186905d2",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "facebookresearch/ProMerge",
+      "folder": "ProMerge",
+      "paper_ids": [
+        "E24-3703"
+      ],
+      "titles": [
+        "ProMerge: Prompt and Merge for Unsupervised Instance Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "CC-BY-NC-SA-4.0; third-party exceptions",
+      "source_entries": {
+        "叶面斑块": "E24-3703\n\nProMerge: Prompt and Merge for Unsupervised Instance Segmentation\n\n- 作者实现。从 promerge 查看弱掩膜合并。仓库已归档，README 说明含非商业许可和第三方例外。 [作者仓库](https://github.com/facebookresearch/ProMerge)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\ProMerge`。\n- 查看入口 [promerge](https://github.com/facebookresearch/ProMerge/tree/main/promerge)、[README](https://github.com/facebookresearch/ProMerge/blob/main/README.md)。[CC BY-NC 及第三方例外](https://github.com/facebookresearch/ProMerge/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "facebookresearch/ProMerge",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "cbe5ad1670406e4402217edfb82d2c56af7e8631"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "Root LICENSE is Creative Commons Attribution-NonCommercial-ShareAlike 4.0. README shortens the label to CC-BY-NC and states CRF is MIT and some components use separate terms. Preserve both LICENSE and README plus all existing third-party notices; conservatively retain the more restrictive NC-SA label. Non-commercial redistribution with attribution is permitted. No blanket relicensing.",
+      "evidence_urls": [
+        "https://github.com/facebookresearch/ProMerge/blob/main/LICENSE",
+        "https://github.com/facebookresearch/ProMerge/blob/main/README.md"
+      ],
+      "pinned_commit": "a5246d6bbbea2cb954d1379fac82a2e4a809dc07",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "cvlab-stonybrook/Weighting-Pseudo-Labels",
+      "folder": "Weighting-Pseudo-Labels",
+      "paper_ids": [
+        "E24-4400"
+      ],
+      "titles": [
+        "Weighting Pseudo-Labels via High-Activation Feature Index Similarity and Object Detection for Semi-Supervised Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "MIT",
+      "source_entries": {
+        "叶面斑块": "E24-4400\n\nWeighting Pseudo-Labels via High-Activation Feature Index Similarity and Object Detection for Semi-Supervised Segmentation\n\n- 作者实现。用高激活特征一致性和目标线索给伪标签加权。 [作者仓库](https://github.com/cvlab-stonybrook/Weighting-Pseudo-Labels)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\Weighting-Pseudo-Labels`。\n- 查看入口 [README](https://github.com/cvlab-stonybrook/Weighting-Pseudo-Labels/blob/main/README.md)、[fixmatch.py](https://github.com/cvlab-stonybrook/Weighting-Pseudo-Labels/blob/main/fixmatch.py)、[unimatch.py](https://github.com/cvlab-stonybrook/Weighting-Pseudo-Labels/blob/main/unimatch.py)、[configs](https://github.com/cvlab-stonybrook/Weighting-Pseudo-Labels/tree/main/configs)。[MIT](https://github.com/cvlab-stonybrook/Weighting-Pseudo-Labels/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "cvlab-stonybrook/Weighting-Pseudo-Labels",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "1ebd144a77bfc68db559ad8a1d2211ce25be3f72"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/cvlab-stonybrook/Weighting-Pseudo-Labels/blob/main/LICENSE"
+      ],
+      "pinned_commit": "b0492232d773aa372e718ddae425d4c86354c0b2",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "cvlab-stonybrook/Beyond-Pixels",
+      "folder": "Beyond-Pixels",
+      "paper_ids": [
+        "E24-2249"
+      ],
+      "titles": [
+        "Beyond Pixels: Semi-Supervised Semantic Segmentation with a Multi-scale Patch-based Multi-Label Classifier"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "叶面斑块": "E24-2249\n\nBeyond Pixels: Semi-Supervised Semantic Segmentation with a Multi-scale Patch-based Multi-Label Classifier\n\n- 作者实现。Beyond Pixels 用多尺度区域多标签预测补充逐像素一致性。 [作者仓库](https://github.com/cvlab-stonybrook/Beyond-Pixels)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\Beyond-Pixels`。\n- 查看入口 [README](https://github.com/cvlab-stonybrook/Beyond-Pixels/blob/main/README.md)、[analyse_segmentation_results.py](https://github.com/cvlab-stonybrook/Beyond-Pixels/blob/main/analyse_segmentation_results.py)、[analyse_segmentation_results_boundingbox.py](https://github.com/cvlab-stonybrook/Beyond-Pixels/blob/main/analyse_segmentation_results_boundingbox.py)、[configs](https://github.com/cvlab-stonybrook/Beyond-Pixels/tree/main/configs)。许可证待核实。"
+      },
+      "resolved_repo": "cvlab-stonybrook/Beyond-Pixels",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "已核对指定分支根目录、完整递归文件树及 README；未发现项目级许可证文件或明确的代码再分发授权，保留原仓库链接。",
+      "evidence_urls": [
+        "https://github.com/cvlab-stonybrook/Beyond-Pixels/tree/main",
+        "https://github.com/cvlab-stonybrook/Beyond-Pixels/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "hyunwoo137/EDAFormer",
+      "folder": "EDAFormer",
+      "paper_ids": [
+        "E24-2710"
+      ],
+      "titles": [
+        "Embedding-Free Transformer with Inference Spatial Reduction for Efficient Semantic Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "Apache-2.0",
+      "source_entries": {
+        "叶面斑块": "E24-2710\n\nEmbedding-Free Transformer with Inference Spatial Reduction for Efficient Semantic Segmentation\n\n- 作者实现。EDAFormer 用无嵌入注意力和推理时空间降采样降低分割成本。 [作者仓库](https://github.com/hyunwoo137/EDAFormer)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\EDAFormer`。\n- 查看入口 [README](https://github.com/hyunwoo137/EDAFormer/blob/main/README.md)、[setup.py](https://github.com/hyunwoo137/EDAFormer/blob/main/setup.py)、[mmseg](https://github.com/hyunwoo137/EDAFormer/tree/main/mmseg)。[Apache-2.0](https://github.com/hyunwoo137/EDAFormer/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "hyunwoo137/EDAFormer",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "5fd03008ed58f674af703b338393dc7aa685eb37"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/hyunwoo137/EDAFormer/blob/main/LICENSE"
+      ],
+      "pinned_commit": "9f98d76866184544e1151ecaf6b312a4d47c31b5",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "google-research/semivl",
+      "folder": "semivl",
+      "paper_ids": [
+        "E24-3968"
+      ],
+      "titles": [
+        "SemiVL: Semi-Supervised Semantic Segmentation with Vision-Language Guidance"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "Apache-2.0",
+      "source_entries": {
+        "叶面斑块": "E24-3968\n\nSemiVL: Semi-Supervised Semantic Segmentation with Vision-Language Guidance\n\n- 作者实现。SemiVL 以视觉语言训练约束减少半监督语义分割的近似类别混淆。 [作者仓库](https://github.com/google-research/semivl)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\semivl`。\n- 查看入口 [README](https://github.com/google-research/semivl/blob/main/README.md)、[semivl.py](https://github.com/google-research/semivl/blob/main/semivl.py)、[version.py](https://github.com/google-research/semivl/blob/main/version.py)、[datasets](https://github.com/google-research/semivl/tree/main/datasets)。[Apache-2.0](https://github.com/google-research/semivl/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "google-research/semivl",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/google-research/semivl/blob/main/LICENSE"
+      ],
+      "pinned_commit": "13ee65d6f27e197e0b55d987b346fc880fc811ca",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "weihao1115/cat-sam",
+      "folder": "cat-sam",
+      "paper_ids": [
+        "E24-2310"
+      ],
+      "titles": [
+        "CAT-SAM: Conditional Tuning for Few-Shot Adaptation of Segment Anything Model"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "MIT",
+      "source_entries": {
+        "叶面斑块": "E24-2310\n\nCAT-SAM: Conditional Tuning for Few-Shot Adaptation of Segment Anything Model\n\n- 作者实现。CAT-SAM 用条件化的少样本参数高效适配训练分割模型。 [作者仓库](https://github.com/weihao1115/cat-sam)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\cat-sam`。\n- 查看入口 [README](https://github.com/weihao1115/cat-sam/blob/main/README.md)、[train.py](https://github.com/weihao1115/cat-sam/blob/main/train.py)、[misc.py](https://github.com/weihao1115/cat-sam/blob/main/misc.py)。[MIT](https://github.com/weihao1115/cat-sam/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "weihao1115/cat-sam",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "1c40bfb9fdcb49945a090efef6e83be252b6395b"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/weihao1115/cat-sam/blob/main/LICENSE"
+      ],
+      "pinned_commit": "47b513bda0f2a97fe406e4035e434ff43b24b096",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "jqtangust/IUF",
+      "folder": "IUF",
+      "paper_ids": [
+        "E24-2175"
+      ],
+      "titles": [
+        "An Incremental Unified Framework for Small Defect Inspection"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "license_label": "unverified",
+      "source_entries": {
+        "叶面斑块": "E24-2175\n\nAn Incremental Unified Framework for Small Defect Inspection\n\n- 作者实现。先对健康和异常外观建增量模型，再复核弱小异常区域。 [作者仓库](https://github.com/jqtangust/IUF)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\IUF`。\n- 查看入口 [README](https://github.com/jqtangust/IUF/blob/master/README.md)、[datasets](https://github.com/jqtangust/IUF/tree/master/datasets)。许可证待核实。"
+      },
+      "resolved_repo": "jqtangust/IUF",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "README 的许可证徽章图像指向 Naereen/StrapDown.js 的许可证状态，链接指向本仓库不存在的 master/LICENSE（复核返回 404）。完整 Git 树中没有许可证文件，不能据该徽章认定 IUF 的许可。",
+      "evidence_urls": [
+        "https://github.com/jqtangust/IUF/tree/master",
+        "https://github.com/jqtangust/IUF/blob/master/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "dragonlee258079/CONDA",
+      "folder": "CONDA",
+      "paper_ids": [
+        "E24-2400"
+      ],
+      "titles": [
+        "CONDA: Condensed Deep Association Learning for Co-Salient Object Detection"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "叶面斑块": "E24-2400\n\nCONDA: Condensed Deep Association Learning for Co-Salient Object Detection\n\n- 作者实现。CONDA 在同组图像中学习像素对应关系以抑制背景。 [作者仓库](https://github.com/dragonlee258079/CONDA)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\CONDA`。\n- 查看入口 [README](https://github.com/dragonlee258079/CONDA/blob/main/README.md)、[train.py](https://github.com/dragonlee258079/CONDA/blob/main/train.py)、[test.py](https://github.com/dragonlee258079/CONDA/blob/main/test.py)、[dataset](https://github.com/dragonlee258079/CONDA/tree/main/dataset)。许可证待核实。"
+      },
+      "resolved_repo": "dragonlee258079/CONDA",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "已核对指定分支根目录、完整递归文件树及 README；未发现项目级许可证文件或明确的代码再分发授权，保留原仓库链接。",
+      "evidence_urls": [
+        "https://github.com/dragonlee258079/CONDA/tree/main",
+        "https://github.com/dragonlee258079/CONDA/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "shjo-april/DHR",
+      "folder": "DHR",
+      "paper_ids": [
+        "E24-2534"
+      ],
+      "titles": [
+        "DHR: Dual Features-Driven Hierarchical Rebalancing in Inter- and Intra-Class Regions for Weakly-Supervised Semantic Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "license_label": "unverified",
+      "source_entries": {
+        "叶面斑块": "E24-2534\n\nDHR: Dual Features-Driven Hierarchical Rebalancing in Inter- and Intra-Class Regions for Weakly-Supervised Semantic Segmentation\n\n- 作者实现。DHR 用双层特征信息分别重新平衡不同类别及同类内部区域。 [作者仓库](https://github.com/shjo-april/DHR)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\DHR`。\n- 查看入口 [README](https://github.com/shjo-april/DHR/blob/master/README.md)、[train.py](https://github.com/shjo-april/DHR/blob/master/train.py)、[evaluate.py](https://github.com/shjo-april/DHR/blob/master/evaluate.py)。许可证待核实。"
+      },
+      "resolved_repo": "shjo-april/DHR",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "已核对指定分支根目录、完整递归文件树及 README；未发现项目级许可证文件或明确的代码再分发授权，保留原仓库链接。",
+      "evidence_urls": [
+        "https://github.com/shjo-april/DHR/tree/master",
+        "https://github.com/shjo-april/DHR/blob/master/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "yoon307/DiG",
+      "folder": "DiG",
+      "paper_ids": [
+        "E24-2565"
+      ],
+      "titles": [
+        "Diffusion-Guided Weakly Supervised Semantic Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "license_label": "unverified",
+      "source_entries": {
+        "叶面斑块": "E24-2565\n\nDiffusion-Guided Weakly Supervised Semantic Segmentation\n\n- 作者实现。DiG 用扩散产生的图像和区域线索强化弱监督掩膜。 [作者仓库](https://github.com/yoon307/DiG)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\DiG`。\n- 查看入口 [README](https://github.com/yoon307/DiG/blob/master/README.md)、[infer_trm.py](https://github.com/yoon307/DiG/blob/master/infer_trm.py)、[train_trm.py](https://github.com/yoon307/DiG/blob/master/train_trm.py)、[models](https://github.com/yoon307/DiG/tree/master/models)。许可证待核实。"
+      },
+      "resolved_repo": "yoon307/DiG",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "已核对指定分支根目录、完整递归文件树及 README；未发现项目级许可证文件或明确的代码再分发授权，保留原仓库链接。",
+      "evidence_urls": [
+        "https://github.com/yoon307/DiG/tree/master",
+        "https://github.com/yoon307/DiG/blob/master/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "JWZhao-uestc/FocusDiffuser",
+      "folder": "FocusDiffuser",
+      "paper_ids": [
+        "E24-2846"
+      ],
+      "titles": [
+        "FocusDiffuser: Perceiving Local Disparities for Camouflaged Object Detection"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "MIT",
+      "source_entries": {
+        "叶面斑块": "E24-2846\n\nFocusDiffuser: Perceiving Local Disparities for Camouflaged Object Detection\n\n- 作者实现。FocusDiffuser 通过显著区域引导迭代并加强细小结构。 [作者仓库](https://github.com/JWZhao-uestc/FocusDiffuser)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\FocusDiffuser`。\n- 查看入口 [README](https://github.com/JWZhao-uestc/FocusDiffuser/blob/main/README.md)、[train_ddet_base_512.sh](https://github.com/JWZhao-uestc/FocusDiffuser/blob/main/train_ddet_base_512.sh)、[test_ddet_base_512.sh](https://github.com/JWZhao-uestc/FocusDiffuser/blob/main/test_ddet_base_512.sh)。[MIT](https://github.com/JWZhao-uestc/FocusDiffuser/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "JWZhao-uestc/FocusDiffuser",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "19170ca8488d6849a6202bfbf1ac8ee169314a17"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/JWZhao-uestc/FocusDiffuser/blob/main/LICENSE"
+      ],
+      "pinned_commit": "372a8fc0092597af606f54efc3f7bea0f1f4d579",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "NUST-Machine-Intelligence-Laboratory/KTSE",
+      "folder": "KTSE",
+      "paper_ids": [
+        "E24-3155"
+      ],
+      "titles": [
+        "Knowledge Transfer with Simulated Inter-Image Erasing for Weakly Supervised Semantic Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "叶面斑块": "E24-3155\n\nKnowledge Transfer with Simulated Inter-Image Erasing for Weakly Supervised Semantic Segmentation\n\n- 作者实现。仓库当前提供 KTSE+，原论文和后续版本对应位置可从 README 核对。 [作者仓库](https://github.com/NUST-Machine-Intelligence-Laboratory/KTSE)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\KTSE`。\n- 查看入口 [README](https://github.com/NUST-Machine-Intelligence-Laboratory/KTSE/blob/main/README.md)、[infer.py](https://github.com/NUST-Machine-Intelligence-Laboratory/KTSE/blob/main/infer.py)、[train.py](https://github.com/NUST-Machine-Intelligence-Laboratory/KTSE/blob/main/train.py)、[models](https://github.com/NUST-Machine-Intelligence-Laboratory/KTSE/tree/main/models)。许可证待核实。"
+      },
+      "resolved_repo": "NUST-Machine-Intelligence-Laboratory/KTSE",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "根目录及 README 未发现 KTSE 自有代码的再分发许可。irn/LICENSE 为 Copyright (c) 2019 Jiwoon Ahn 的 MIT 许可，不能覆盖 KTSE 自有实现。",
+      "evidence_urls": [
+        "https://github.com/NUST-Machine-Intelligence-Laboratory/KTSE/tree/main",
+        "https://github.com/NUST-Machine-Intelligence-Laboratory/KTSE/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "lartpang/OVCamo",
+      "folder": "OVCamo",
+      "paper_ids": [
+        "E24-3567"
+      ],
+      "titles": [
+        "Open-Vocabulary Camouflaged Object Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "MIT",
+      "source_entries": {
+        "叶面斑块": "E24-3567\n\nOpen-Vocabulary Camouflaged Object Segmentation\n\n- 作者资源与工具。OVCamo 将词义和区域对齐，用开放词表区分被背景掩盖的目标。 [作者仓库](https://github.com/lartpang/OVCamo)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\OVCamo`。\n- 查看入口 [README](https://github.com/lartpang/OVCamo/blob/main/readme.md)、[main.py](https://github.com/lartpang/OVCamo/blob/main/main.py)、[evaluate.py](https://github.com/lartpang/OVCamo/blob/main/evaluate.py)、[configs](https://github.com/lartpang/OVCamo/tree/main/configs)。[MIT](https://github.com/lartpang/OVCamo/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "lartpang/OVCamo",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "0a84137043e097a286a6ed20f4283a366d149ae5"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/lartpang/OVCamo/blob/main/LICENSE"
+      ],
+      "pinned_commit": "419c16beea40a9cf0458199f1172b8bdd37d505d",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "kwonhoyong3/PCSS-WSSS",
+      "folder": "PCSS-WSSS",
+      "paper_ids": [
+        "E24-3632"
+      ],
+      "titles": [
+        "Phase Concentration and Shortcut Suppression for Weakly Supervised Semantic Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "叶面斑块": "E24-3632\n\nPhase Concentration and Shortcut Suppression for Weakly Supervised Semantic Segmentation\n\n- 作者实现。PCSS 通过相位信息限制弱监督网络依赖伪相关纹理。 [作者仓库](https://github.com/kwonhoyong3/PCSS-WSSS)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\PCSS-WSSS`。\n- 查看入口 [README](https://github.com/kwonhoyong3/PCSS-WSSS/blob/main/readme.md)、[evaluation.py](https://github.com/kwonhoyong3/PCSS-WSSS/blob/main/evaluation.py)、[infer_PCSS.py](https://github.com/kwonhoyong3/PCSS-WSSS/blob/main/infer_PCSS.py)、[models](https://github.com/kwonhoyong3/PCSS-WSSS/tree/main/models)。许可证待核实。"
+      },
+      "resolved_repo": "VILAB-git/PCSS-WSSS",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "Original listed repository API returns 404. GitHub repository search finds VILAB-git/PCSS-WSSS, whose readme.md explicitly identifies itself as official ECCV 2024 implementation of the same Phase Concentration and Shortcut Suppression paper by Hoyong Kwon et al. Replacement main recursive tree (52 entries, untruncated) has no license/COPYING/NOTICE file and readme.md has no redistribution grant; keep link-only and retain both original and replacement provenance.",
+      "evidence_urls": [
+        "https://api.github.com/repos/kwonhoyong3/PCSS-WSSS",
+        "https://github.com/VILAB-git/PCSS-WSSS/blob/main/readme.md",
+        "https://api.github.com/repos/VILAB-git/PCSS-WSSS/git/trees/main?recursive=1"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "chwilms/SOS",
+      "folder": "SOS",
+      "paper_ids": [
+        "E24-4028"
+      ],
+      "titles": [
+        "SOS: Segment Object System for Open-World Instance Segmentation With Object Priors"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "GPL-3.0",
+      "source_entries": {
+        "叶面斑块": "E24-4028\n\nSOS: Segment Object System for Open-World Instance Segmentation With Object Priors\n\n- 作者实现。从 SOS_MASKRCNN、SOS_SAM 与提示生成代码核对前景和开放实例。 [作者仓库](https://github.com/chwilms/SOS)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\SOS`。\n- 查看入口 [SOS_SAM](https://github.com/chwilms/SOS/blob/main/SOS_SAM)、[README](https://github.com/chwilms/SOS/blob/main/README.md)、[combineAnnotations.py](https://github.com/chwilms/SOS/blob/main/combineAnnotations.py)。[GPL-3.0](https://github.com/chwilms/SOS/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "chwilms/SOS",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/chwilms/SOS/blob/main/LICENSE"
+      ],
+      "pinned_commit": "b0641eeb10269f209b9e709e9e08cf13e7059fe2",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "youshyee/CoSA",
+      "folder": "CoSA",
+      "paper_ids": [
+        "E24-4390"
+      ],
+      "titles": [
+        "Weakly Supervised Co-training with Swapping Assignments for Semantic Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "叶面斑块": "E24-4390\n\nWeakly Supervised Co-training with Swapping Assignments for Semantic Segmentation\n\n- 作者实现。可查看 CoSA 训练与评估入口。仓库说明中 CoSA-MS 发布状态另列。 [作者仓库](https://github.com/youshyee/CoSA)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\CoSA`。\n- 查看入口 [README](https://github.com/youshyee/CoSA/blob/main/README.md)、[main.py](https://github.com/youshyee/CoSA/blob/main/main.py)、[run_voc.sh](https://github.com/youshyee/CoSA/blob/main/run_voc.sh)、[models](https://github.com/youshyee/CoSA/tree/main/models)。许可证待核实。"
+      },
+      "resolved_repo": "youshyee/CoSA",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "Root and complete recursive tree contain no project-wide license/COPYING/NOTICE file; README has no project-wide redistribution grant. Dependency code does not establish a license for the full project.",
+      "evidence_urls": [
+        "https://api.github.com/repos/youshyee/CoSA/git/trees/main?recursive=1",
+        "https://github.com/youshyee/CoSA/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "xjwu1024/WPS-SAM",
+      "folder": "WPS-SAM",
+      "paper_ids": [
+        "E24-4414"
+      ],
+      "titles": [
+        "WPS-SAM: Towards Weakly-Supervised Part Segmentation with Foundation Models"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "叶面斑块": "E24-4414\n\nWPS-SAM: Towards Weakly-Supervised Part Segmentation with Foundation Models\n\n- 作者实现。WPS-SAM 以低成本提示训练部件掩膜。 [作者仓库](https://github.com/xjwu1024/WPS-SAM)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\WPS-SAM`。\n- 查看入口 [README](https://github.com/xjwu1024/WPS-SAM/blob/main/README.md)、[eval.py](https://github.com/xjwu1024/WPS-SAM/blob/main/eval.py)、[train.py](https://github.com/xjwu1024/WPS-SAM/blob/main/train.py)。许可证待核实。"
+      },
+      "resolved_repo": "xjwu1024/WPS-SAM",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "Root and complete recursive tree contain no project-wide license/COPYING/NOTICE file; README has no project-wide redistribution grant. Dependency code does not establish a license for the full project.",
+      "evidence_urls": [
+        "https://api.github.com/repos/xjwu1024/WPS-SAM/git/trees/main?recursive=1",
+        "https://github.com/xjwu1024/WPS-SAM/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "dodooo1/SFRecSAM",
+      "folder": "SFRecSAM",
+      "paper_ids": [
+        "E24-2607"
+      ],
+      "titles": [
+        "Domesticating SAM for Breast Ultrasound Image Segmentation via Spatial-frequency Fusion and Uncertainty Correction"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "叶面斑块": "E24-2607\n\nDomesticating SAM for Breast Ultrasound Image Segmentation via Spatial-frequency Fusion and Uncertainty Correction\n\n- 作者模块。先核实 model 中的空间频率融合及双向错误修正。 [作者仓库](https://github.com/dodooo1/SFRecSAM)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\SFRecSAM`。\n- 查看入口 [model](https://github.com/dodooo1/SFRecSAM/tree/main/model)、[README](https://github.com/dodooo1/SFRecSAM/blob/main/README.md)。许可证待核实。"
+      },
+      "resolved_repo": "dodooo1/SFRecSAM",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "Root and complete recursive tree contain no project-wide license/COPYING/NOTICE file; README has no project-wide redistribution grant. Dependency code does not establish a license for the full project. README also states only core modules and trainable models were released due to confidentiality agreements.",
+      "evidence_urls": [
+        "https://api.github.com/repos/dodooo1/SFRecSAM/git/trees/main?recursive=1",
+        "https://github.com/dodooo1/SFRecSAM/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "EdenHazardan/ADA_superpixel",
+      "folder": "ADA_superpixel",
+      "paper_ids": [
+        "E24-2674"
+      ],
+      "titles": [
+        "Efficient Active Domain Adaptation for Semantic Segmentation by Selecting Information-rich Superpixels"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "license_label": "unverified",
+      "source_entries": {
+        "叶面斑块": "E24-2674\n\nEfficient Active Domain Adaptation for Semantic Segmentation by Selecting Information-rich Superpixels\n\n- 作者实现。用信息量较高的超像素做跨域主动标注。 [作者仓库](https://github.com/EdenHazardan/ADA_superpixel)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\ADA_superpixel`。\n- 查看入口 [README](https://github.com/EdenHazardan/ADA_superpixel/blob/master/README.md)、[model](https://github.com/EdenHazardan/ADA_superpixel/tree/master/model)。许可证待核实。"
+      },
+      "resolved_repo": "EdenHazardan/ADA_superpixel",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "Root and complete recursive tree contain no project-wide license/COPYING/NOTICE file; README has no project-wide redistribution grant. Dependency code does not establish a license for the full project.",
+      "evidence_urls": [
+        "https://api.github.com/repos/EdenHazardan/ADA_superpixel/git/trees/master?recursive=1",
+        "https://github.com/EdenHazardan/ADA_superpixel/blob/master/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "gaobb/AnoGen",
+      "folder": "AnoGen",
+      "paper_ids": [
+        "E24-2815"
+      ],
+      "titles": [
+        "Few-Shot Anomaly-Driven Generation for Anomaly Classification and Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "叶面斑块": "E24-2815\n\nFew-Shot Anomaly-Driven Generation for Anomaly Classification and Segmentation\n\n- 作者实现。AnoGen 受少量异常样本引导生成与实际缺陷更像的样本。 [作者仓库](https://github.com/gaobb/AnoGen)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\AnoGen`。\n- 查看入口 [README](https://github.com/gaobb/AnoGen/blob/main/README.md)。许可证待核实。"
+      },
+      "resolved_repo": "gaobb/AnoGen",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "Root and complete recursive tree contain no project-wide license/COPYING/NOTICE file; README has no project-wide redistribution grant. Dependency code does not establish a license for the full project.",
+      "evidence_urls": [
+        "https://api.github.com/repos/gaobb/AnoGen/git/trees/main?recursive=1",
+        "https://github.com/gaobb/AnoGen/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "sohyun-l/frest",
+      "folder": "frest",
+      "paper_ids": [
+        "E24-2876"
+      ],
+      "titles": [
+        "FREST: Feature RESToration for Semantic Segmentation under Multiple Adverse Conditions"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "叶面斑块": "E24-2876\n\nFREST: Feature RESToration for Semantic Segmentation under Multiple Adverse Conditions\n\n- 作者实现。FREST 拆开天气条件和语义特征，用于只持有源模型的适配。 [作者仓库](https://github.com/sohyun-l/frest)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\frest`。\n- 查看入口 [README](https://github.com/sohyun-l/FREST/blob/main/README.md)、[convert_checkpoint.py](https://github.com/sohyun-l/FREST/blob/main/convert_checkpoint.py)、[configs](https://github.com/sohyun-l/FREST/tree/main/configs)。许可证待核实。"
+      },
+      "resolved_repo": "sohyun-l/frest",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "Root and complete recursive tree contain no project-wide license/COPYING/NOTICE file; README has no project-wide redistribution grant. Dependency code does not establish a license for the full project.",
+      "evidence_urls": [
+        "https://api.github.com/repos/sohyun-l/frest/git/trees/main?recursive=1",
+        "https://github.com/sohyun-l/frest/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "ucwxb/I-MedSAM",
+      "folder": "I-MedSAM",
+      "paper_ids": [
+        "E24-3051"
+      ],
+      "titles": [
+        "I-MedSAM: Implicit Medical Image Segmentation with Segment Anything"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "叶面斑块": "E24-3051\n\nI-MedSAM: Implicit Medical Image Segmentation with Segment Anything\n\n- 作者实现。I-MedSAM 用连续坐标解码加强跨分辨率掩膜。 [作者仓库](https://github.com/ucwxb/I-MedSAM)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\I-MedSAM`。\n- 查看入口 [README](https://github.com/ucwxb/I-MedSAM/blob/main/README.md)、[main.py](https://github.com/ucwxb/I-MedSAM/blob/main/main.py)、[dist.py](https://github.com/ucwxb/I-MedSAM/blob/main/dist.py)、[model](https://github.com/ucwxb/I-MedSAM/tree/main/model)。许可证待核实。"
+      },
+      "resolved_repo": "ucwxb/I-MedSAM",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "Root and complete recursive tree contain no project-wide license/COPYING/NOTICE file; README has no project-wide redistribution grant. Dependency code does not establish a license for the full project.",
+      "evidence_urls": [
+        "https://api.github.com/repos/ucwxb/I-MedSAM/git/trees/main?recursive=1",
+        "https://github.com/ucwxb/I-MedSAM/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "MIC-DKFZ/Skeleton-Recall",
+      "folder": "Skeleton-Recall",
+      "paper_ids": [
+        "E24-4005"
+      ],
+      "titles": [
+        "Skeleton Recall Loss for Connectivity Conserving and Resource Efficient Segmentation of Thin Tubular Structures"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "license_label": "Apache-2.0",
+      "source_entries": {
+        "叶面斑块": "E24-4005\n\nSkeleton Recall Loss for Connectivity Conserving and Resource Efficient Segmentation of Thin Tubular Structures\n\n- 作者实现。用细结构损失做训练对照，参考实现位于本仓库。 [作者仓库](https://github.com/MIC-DKFZ/Skeleton-Recall)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\Skeleton-Recall`。\n- 查看入口 [README](https://github.com/MIC-DKFZ/Skeleton-Recall/blob/master/readme.md)、[setup.py](https://github.com/MIC-DKFZ/Skeleton-Recall/blob/master/setup.py)。[Apache-2.0](https://github.com/MIC-DKFZ/Skeleton-Recall/blob/master/LICENSE)。"
+      },
+      "resolved_repo": "MIC-DKFZ/Skeleton-Recall",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "8bbe09cd335d3da0509c52ee207647cb6cb79368"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/MIC-DKFZ/Skeleton-Recall/blob/master/LICENSE"
+      ],
+      "pinned_commit": "c7bac3c72ca7bb4f3d891235f051f0c4d07d7229",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "byeonghyunpak/TQDM",
+      "folder": "TQDM",
+      "paper_ids": [
+        "E24-4158"
+      ],
+      "titles": [
+        "Textual Query-Driven Mask Transformer for Domain Generalized Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "MIT",
+      "source_entries": {
+        "叶面斑块": "E24-4158\n\nTextual Query-Driven Mask Transformer for Domain Generalized Segmentation\n\n- 作者实现。TQDM 将域不变的文本表征当掩膜查询，提高跨域一致性。 [作者仓库](https://github.com/byeonghyunpak/TQDM)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\TQDM`。\n- 查看入口 [README](https://github.com/byeonghyunpak/TQDM/blob/main/README.md)、[train.py](https://github.com/byeonghyunpak/TQDM/blob/main/train.py)、[dist_train.sh](https://github.com/byeonghyunpak/TQDM/blob/main/dist_train.sh)、[configs](https://github.com/byeonghyunpak/TQDM/tree/main/configs)。[MIT](https://github.com/byeonghyunpak/TQDM/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "byeonghyunpak/TQDM",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "a9f63e254ca309718203e7d42920158b5a05a839"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/byeonghyunpak/TQDM/blob/main/LICENSE"
+      ],
+      "pinned_commit": "75168af4598f6345292add7f43e686b4c223f145",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "xiaozhen228/VCP-CLIP",
+      "folder": "VCP-CLIP",
+      "paper_ids": [
+        "E24-4329"
+      ],
+      "titles": [
+        "VCP-CLIP: A visual context prompting model for zero-shot anomaly segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "MIT (explicit README declaration)",
+      "source_entries": {
+        "叶面斑块": "E24-4329\n\nVCP-CLIP: A visual context prompting model for zero-shot anomaly segmentation\n\n- 作者实现。VCP-CLIP 自适应视觉上下文并做未知异常定位。 [作者仓库](https://github.com/xiaozhen228/VCP-CLIP)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\VCP-CLIP`。\n- 查看入口 [README](https://github.com/xiaozhen228/VCP-CLIP/blob/main/README.md)、[train.py](https://github.com/xiaozhen228/VCP-CLIP/blob/main/train.py)、[train.sh](https://github.com/xiaozhen228/VCP-CLIP/blob/main/train.sh)、[dataset](https://github.com/xiaozhen228/VCP-CLIP/tree/main/dataset)。许可证待核实。"
+      },
+      "resolved_repo": "xiaozhen228/VCP-CLIP",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "README.md",
+          "sha": "26cc45b2c6d0ea70e65c5efc1dac599fe71e25e0"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "README License section explicitly says code and dataset in this repository are licensed under MIT and links https://mit-license.org/. No separate LICENSE file exists. Preserve README declaration/copyrights and include MIT license terms/reference; do not invent a copyright holder or year.",
+      "evidence_urls": [
+        "https://api.github.com/repos/xiaozhen228/VCP-CLIP/git/trees/main?recursive=1",
+        "https://github.com/xiaozhen228/VCP-CLIP/blob/main/README.md"
+      ],
+      "pinned_commit": "f87a3f6dafe1641fd6b88130393032af3ac0cf65",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。",
+      "license_supplement": "上游 README 明确声明代码与数据采用 MIT，并链接 https://mit-license.org/ 。上游未提供独立 LICENSE；以下附 MIT 标准条款。原有版权声明以作者 README 和源码为准，本次整理不补造版权人或年份。\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+    },
+    {
+      "repo": "cicailalala/GALoss",
+      "folder": "GALoss",
+      "paper_ids": [
+        "E24-2959"
+      ],
+      "titles": [
+        "Gradient-Aware for Class-Imbalanced Semi-supervised Medical Image Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "叶面斑块": "E24-2959\n\nGradient-Aware for Class-Imbalanced Semi-supervised Medical Image Segmentation\n\n- 作者实现。GA loss 基于梯度分析降低长尾分割在半监督训练中的偏斜。 [作者仓库](https://github.com/cicailalala/GALoss)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\GALoss`。\n- 查看入口 [README](https://github.com/cicailalala/GALoss/blob/main/README.md)、[train_val.sh](https://github.com/cicailalala/GALoss/blob/main/train_val.sh)、[train_AMOS_CPS.py](https://github.com/cicailalala/GALoss/blob/main/train_AMOS_CPS.py)、[networks](https://github.com/cicailalala/GALoss/tree/main/networks)。许可证待核实。"
+      },
+      "resolved_repo": "cicailalala/GALoss",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "Root and complete recursive tree contain no project-wide license/COPYING/NOTICE file; README has no project-wide redistribution grant. Dependency code does not establish a license for the full project.",
+      "evidence_urls": [
+        "https://api.github.com/repos/cicailalala/GALoss/git/trees/main?recursive=1",
+        "https://github.com/cicailalala/GALoss/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "lyu-yx/ACUMEN",
+      "folder": "ACUMEN",
+      "paper_ids": [
+        "E24-4300"
+      ],
+      "titles": [
+        "Unlocking Attributes’ Contribution to Successful Camouflage: A Combined Textual and Visual Analysis Strategy"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "叶面斑块": "E24-4300\n\nUnlocking Attributes’ Contribution to Successful Camouflage: A Combined Textual and Visual Analysis Strategy\n\n- 作者实现。ACUMEN 分析前景与背景的颜色和纹理等属性如何影响伪装。 [作者仓库](https://github.com/lyu-yx/ACUMEN)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\ACUMEN`。\n- 查看入口 [README](https://github.com/lyu-yx/ACUMEN/blob/main/README.md)、[train_multigpu_noattr.py](https://github.com/lyu-yx/ACUMEN/blob/main/train_multigpu_noattr.py)、[test.py](https://github.com/lyu-yx/ACUMEN/blob/main/test.py)、[model](https://github.com/lyu-yx/ACUMEN/tree/main/model)。许可证待核实。"
+      },
+      "resolved_repo": "lyu-yx/ACUMEN",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "Root and complete recursive tree contain no project-wide license/COPYING/NOTICE file; README has no project-wide redistribution grant. Dependency code does not establish a license for the full project.",
+      "evidence_urls": [
+        "https://api.github.com/repos/lyu-yx/ACUMEN/git/trees/main?recursive=1",
+        "https://github.com/lyu-yx/ACUMEN/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "MilknoCandy/Token-Adapter",
+      "folder": "Token-Adapter",
+      "paper_ids": [
+        "E24-3802"
+      ],
+      "titles": [
+        "Removing Rows and Columns of Tokens in Vision Transformer enables Faster Dense Prediction without Retraining"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "MIT",
+      "source_entries": {
+        "叶面斑块": "E24-3802\n\nRemoving Rows and Columns of Tokens in Vision Transformer enables Faster Dense Prediction without Retraining\n\n- 作者实现。Token-Adapter 删行列而非单点 token，维持密集预测特征在网格上可用。 [作者仓库](https://github.com/MilknoCandy/Token-Adapter)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\Token-Adapter`。\n- 查看入口 [README](https://github.com/MilknoCandy/Token-Adapter/blob/main/README.md)、[utils.py](https://github.com/MilknoCandy/Token-Adapter/blob/main/utils.py)、[__init__.py](https://github.com/MilknoCandy/Token-Adapter/blob/main/__init__.py)。[MIT](https://github.com/MilknoCandy/Token-Adapter/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "MilknoCandy/Token-Adapter",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "e2866c982f52f228862bbef22f0f1308f292e4a4"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/MilknoCandy/Token-Adapter/blob/main/LICENSE"
+      ],
+      "pinned_commit": "619045459e67c21c62a304a7e03cbe898269e6a5",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "sourachakra/SCoSPARC",
+      "folder": "SCoSPARC",
+      "paper_ids": [
+        "E24-3947"
+      ],
+      "titles": [
+        "Self-supervised co-salient object detection via feature correspondences at multiple scales"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "unverified",
+      "source_entries": {
+        "叶面斑块": "E24-3947\n\nSelf-supervised co-salient object detection via feature correspondences at multiple scales\n\n- 作者实现。从同组图像多尺度取特征对应关系，生成自监督共显著掩膜。 [作者仓库](https://github.com/sourachakra/SCoSPARC)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\SCoSPARC`。\n- 查看入口 [README](https://github.com/sourachakra/SCoSPARC/blob/main/README.md)、[train.py](https://github.com/sourachakra/SCoSPARC/blob/main/train.py)、[models.py](https://github.com/sourachakra/SCoSPARC/blob/main/models.py)。许可证待核实。"
+      },
+      "resolved_repo": "sourachakra/SCoSPARC",
+      "scope_paths": [],
+      "license_checks": [],
+      "decision": "link_only",
+      "license_notes": "Root and complete recursive tree contain no project-wide license/COPYING/NOTICE file; README has no project-wide redistribution grant. Dependency code does not establish a license for the full project.",
+      "evidence_urls": [
+        "https://api.github.com/repos/sourachakra/SCoSPARC/git/trees/main?recursive=1",
+        "https://github.com/sourachakra/SCoSPARC/blob/main/README.md"
+      ],
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "mc-lan/ClearCLIP",
+      "folder": "ClearCLIP",
+      "paper_ids": [
+        "E24-2341"
+      ],
+      "titles": [
+        "ClearCLIP: Decomposing CLIP Representations for Dense Vision-Language Inference"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "NTU S-Lab License 1.0 (non-commercial)",
+      "source_entries": {
+        "叶面斑块": "E24-2341\n\nClearCLIP: Decomposing CLIP Representations for Dense Vision-Language Inference\n\n- 作者实现。ClearCLIP 分解视觉编码器中的注意力和残差，改善零样本区域掩膜。 [作者仓库](https://github.com/mc-lan/ClearCLIP)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\ClearCLIP`。\n- 查看入口 [README](https://github.com/mc-lan/ClearCLIP/blob/main/README.md)、[demo.py](https://github.com/mc-lan/ClearCLIP/blob/main/demo.py)、[eval.py](https://github.com/mc-lan/ClearCLIP/blob/main/eval.py)、[configs](https://github.com/mc-lan/ClearCLIP/tree/main/configs)。许可证待核实。"
+      },
+      "resolved_repo": "mc-lan/ClearCLIP",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "S-Lab License 1.0_finalized.doc",
+          "sha": "9d41c05a8d77c195e7c2e9141fd3a2fba0edac9c"
+        },
+        {
+          "path": "README.md",
+          "sha": "9d79c7ebc021aaf71c9058c14364c3627e1c44a8"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "Read actual binary DOC license via fetch_file encoding=base64 and direct text extraction. Allows source/binary redistribution and use for non-commercial purpose, with or without modification, retaining copyright, conditions and disclaimer; no endorsement; commercial use/redistribution requires contacting contributors. DOC contains literal Copyright <YEAR> S-Lab: preserve without replacing placeholder. README adopts this license and links SmooSeg's license (master link stale; main available). BLIP has its own license retained separately.",
+      "evidence_urls": [
+        "https://api.github.com/repos/mc-lan/ClearCLIP/git/trees/main?recursive=1",
+        "https://github.com/mc-lan/ClearCLIP/blob/main/README.md",
+        "https://github.com/mc-lan/ClearCLIP/blob/main/S-Lab%20License%201.0_finalized.doc",
+        "https://github.com/mc-lan/SmooSeg/blob/main/LICENSE"
+      ],
+      "pinned_commit": "ad68a404d55d48d27330b93554eb64a234ff717f",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "baaivision/tokenize-anything",
+      "folder": "tokenize-anything",
+      "paper_ids": [
+        "E24-4191"
+      ],
+      "titles": [
+        "Tokenize Anything via Prompting"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "Apache-2.0",
+      "source_entries": {
+        "叶面斑块": "E24-4191\n\nTokenize Anything via Prompting\n\n- 作者实现。TAP 为每个掩膜增加区域语义 token，用同一提示区分细区域类别。 [作者仓库](https://github.com/baaivision/tokenize-anything)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\tokenize-anything`。\n- 查看入口 [README](https://github.com/baaivision/tokenize-anything/blob/main/README.md)、[setup.py](https://github.com/baaivision/tokenize-anything/blob/main/setup.py)。[Apache-2.0](https://github.com/baaivision/tokenize-anything/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "baaivision/tokenize-anything",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/baaivision/tokenize-anything/blob/main/LICENSE"
+      ],
+      "pinned_commit": "9cefd56ab79438b8087e79cd1ca54efa0b9c27a8",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    },
+    {
+      "repo": "caoyunkang/AdaCLIP",
+      "folder": "AdaCLIP",
+      "paper_ids": [
+        "E24-2114"
+      ],
+      "titles": [
+        "AdaCLIP: Adapting CLIP with Hybrid Learnable Prompts for Zero-Shot Anomaly Detection"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "license_label": "MIT",
+      "source_entries": {
+        "叶面斑块": "E24-2114\n\nAdaCLIP: Adapting CLIP with Hybrid Learnable Prompts for Zero-Shot Anomaly Detection\n\n- 作者实现。AdaCLIP 联合固定与图像动态提示，辅助未见叶斑的少标候选审查。 [作者仓库](https://github.com/caoyunkang/AdaCLIP)\n- 待下载。本地代码目录为 `D:\\mianyeman\\paper\\ECCV2024\\参考代码\\AdaCLIP`。\n- 查看入口 [README](https://github.com/caoyunkang/AdaCLIP/blob/main/README.md)、[train.py](https://github.com/caoyunkang/AdaCLIP/blob/main/train.py)、[train.sh](https://github.com/caoyunkang/AdaCLIP/blob/main/train.sh)、[dataset](https://github.com/caoyunkang/AdaCLIP/tree/main/dataset)。[MIT](https://github.com/caoyunkang/AdaCLIP/blob/main/LICENSE)。"
+      },
+      "resolved_repo": "caoyunkang/AdaCLIP",
+      "scope_paths": [],
+      "license_checks": [
+        {
+          "path": "LICENSE",
+          "sha": "7d48860171a0f51c401b3aa053088fcdee75f75e"
+        }
+      ],
+      "decision": "import",
+      "license_notes": "保留上游许可证、版权及全部第三方声明；本仓库不对各项目统一重新授权。",
+      "evidence_urls": [
+        "https://github.com/caoyunkang/AdaCLIP/blob/main/LICENSE"
+      ],
+      "pinned_commit": "b762ac40c3f33c77e7e513e48cb436f059d456da",
+      "scope_notes": "指定分支源码快照；仅按导入规则排除大文件、LFS 对象、子模块及不安全链接。"
+    }
+  ]
+}
