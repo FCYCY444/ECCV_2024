@@ -1,0 +1,150 @@
+{
+  "folder": "DaSC",
+  "repo": "JaesoonBaik1213/DaSC",
+  "resolved_repo": "JaesoonBaik1213/DaSC",
+  "status": "imported",
+  "upstream_commit": "1937cede167940b45d4468ebfb7ecc95a33f3843",
+  "ref": "main",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "68eb221290a2cc9e66064b44634c1c351b8b7297ec61c256e967d4234ac0d3e2",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 21,
+  "code_file_count": 16,
+  "source_bytes": 1750549,
+  "example_file": "randaugment.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "214fad26a27b175e3dc5985e8103bbbb71cdb125",
+      "mode": "100644",
+      "bytes": 1063
+    },
+    {
+      "path": "README.md",
+      "sha": "972ebd68c144da5b920943f974bb6a58657dc869",
+      "mode": "100644",
+      "bytes": 2482
+    },
+    {
+      "path": "cifar10.sh",
+      "sha": "2557d98da3b37d216eaa5e885e49a01963a4fa9f",
+      "mode": "100755",
+      "bytes": 431
+    },
+    {
+      "path": "datas/data_utils.py",
+      "sha": "c1f6690595243edcd207dae58e8305dd8ad456f1",
+      "mode": "100755",
+      "bytes": 53800
+    },
+    {
+      "path": "datas/data_utils_N.py",
+      "sha": "8a3acd30f61719bc025e0c68c3cef1afeb3d2999",
+      "mode": "100755",
+      "bytes": 33992
+    },
+    {
+      "path": "datas/dataloader_red_mini_imagenet.py",
+      "sha": "d1c217d31f7235cdcdf1677a4c48fe8435a6a268",
+      "mode": "100755",
+      "bytes": 12299
+    },
+    {
+      "path": "datas/randaugment.py",
+      "sha": "e6d10c19fa3432dedc05613ab029b65929c5f1f5",
+      "mode": "100755",
+      "bytes": 24297
+    },
+    {
+      "path": "experiment/train_cifar_ssl.py",
+      "sha": "23915f4d1b340dc33e8cef8da7123d1636ade09e",
+      "mode": "100755",
+      "bytes": 53028
+    },
+    {
+      "path": "experiment/train_cifar_ssl_acceleration.py",
+      "sha": "3c7946233da3e08cb1c00d7032b115ee1522f492",
+      "mode": "100755",
+      "bytes": 23967
+    },
+    {
+      "path": "models/PreResNet.py",
+      "sha": "65a34f560cc14e2ebaaf1c4767d771bb39990cb5",
+      "mode": "100755",
+      "bytes": 10460
+    },
+    {
+      "path": "models/metric.py",
+      "sha": "6cb4e4cf84a27513fd2528c7ff0326da72cb15e2",
+      "mode": "100755",
+      "bytes": 567
+    },
+    {
+      "path": "models/resnet.py",
+      "sha": "d2ca79aa5bc7e6cf00cedebd06b0a3873d9375fe",
+      "mode": "100755",
+      "bytes": 12697
+    },
+    {
+      "path": "overview.png",
+      "sha": "4d56afe96b01c26d206a576260b024f05e88d27c",
+      "mode": "100644",
+      "bytes": 976503
+    },
+    {
+      "path": "overview_DASC.pdf",
+      "sha": "282145758ffd91a135ef7e52d0dcea8b68945881",
+      "mode": "100644",
+      "bytes": 492354
+    },
+    {
+      "path": "randaugment.py",
+      "sha": "e6d10c19fa3432dedc05613ab029b65929c5f1f5",
+      "mode": "100755",
+      "bytes": 24297
+    },
+    {
+      "path": "settings/config.json",
+      "sha": "a080db27200ec8cb043e5abbedbdbbd90aee0ad0",
+      "mode": "100755",
+      "bytes": 513
+    },
+    {
+      "path": "settings/configs.py",
+      "sha": "c7e51331dbd060bf2b728898785f3ef074bca23d",
+      "mode": "100755",
+      "bytes": 6587
+    },
+    {
+      "path": "utils/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100755",
+      "bytes": 0
+    },
+    {
+      "path": "utils/eval.py",
+      "sha": "4bf5b637b2aebd2ca62e12a725f756ff4f1b2fd7",
+      "mode": "100755",
+      "bytes": 584
+    },
+    {
+      "path": "utils/util.py",
+      "sha": "612e299ef0486eb2f792b626dd018314b47e6ffb",
+      "mode": "100755",
+      "bytes": 19051
+    },
+    {
+      "path": "validates/validation.py",
+      "sha": "548697bbc72b3e6ce98332e93d40c9ba8b1b8098",
+      "mode": "100755",
+      "bytes": 1577
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

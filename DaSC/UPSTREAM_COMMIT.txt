@@ -1,0 +1,6 @@
+Original source: https://github.com/JaesoonBaik1213/DaSC
+Resolved source: https://github.com/JaesoonBaik1213/DaSC
+Imported upstream SHA: 1937cede167940b45d4468ebfb7ecc95a33f3843
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30
