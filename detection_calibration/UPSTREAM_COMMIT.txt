@@ -1,0 +1,6 @@
+Original source: https://github.com/fiveai/detection_calibration
+Resolved source: https://github.com/fiveai/detection_calibration
+Imported upstream SHA: bf59c92f5416ac4b66a7c2c67b44487777ff2ea4
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30

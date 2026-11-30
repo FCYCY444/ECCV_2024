@@ -1,0 +1,186 @@
+{
+  "folder": "detection_calibration",
+  "repo": "fiveai/detection_calibration",
+  "resolved_repo": "fiveai/detection_calibration",
+  "status": "imported",
+  "upstream_commit": "bf59c92f5416ac4b66a7c2c67b44487777ff2ea4",
+  "ref": "main",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "605a40465f6405ad699afe64d258b7fb27c43494e9fcd639fe40aed892c80ac5",
+  "scope_paths": [],
+  "license_label": "CC-BY-NC-SA-4.0 (detection_calibration); Apache-2.0 (mmdetection)",
+  "source_file_count": 27,
+  "code_file_count": 20,
+  "source_bytes": 1732905,
+  "example_file": "setup.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "fe319355c5e6e5c36f425cd765f3c1b3f68580ca",
+      "mode": "100644",
+      "bytes": 1494
+    },
+    {
+      "path": "LICENSE",
+      "sha": "744a4356063d2a099d88039aeb3687657c8ce678",
+      "mode": "100644",
+      "bytes": 12455
+    },
+    {
+      "path": "README.md",
+      "sha": "2e78efd583cea281fcc84876adbdbd572e278009",
+      "mode": "100644",
+      "bytes": 6615
+    },
+    {
+      "path": "pyproject.toml",
+      "sha": "9f2fae6ba99358c3cf54da435348b3fbbd40e719",
+      "mode": "100644",
+      "bytes": 769
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "0a2195a8a24aaf8d6f684025f229732a5af5ead6",
+      "mode": "100644",
+      "bytes": 220
+    },
+    {
+      "path": "setup.cfg",
+      "sha": "57019ad1ed20ae6df5bba64142a86a4fd6701857",
+      "mode": "100644",
+      "bytes": 447
+    },
+    {
+      "path": "setup.py",
+      "sha": "8ce6bd957a1bb1225d4555a89c7966ba87454030",
+      "mode": "100644",
+      "bytes": 1299
+    },
+    {
+      "path": "src/detection_calibration/DetectionCalibration.py",
+      "sha": "3ce7fd5d5674500b51dddfc273c853539d272bfe",
+      "mode": "100644",
+      "bytes": 4265
+    },
+    {
+      "path": "src/detection_calibration/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "src/detection_calibration/coco_calibration.py",
+      "sha": "4d35399ae29d699b740a283239f3761d94403285",
+      "mode": "100644",
+      "bytes": 30504
+    },
+    {
+      "path": "src/detection_calibration/lvis/__init__.py",
+      "sha": "c827ff212db853381f9c9b5be02c12a197693229",
+      "mode": "100644",
+      "bytes": 340
+    },
+    {
+      "path": "src/detection_calibration/lvis/colormap.py",
+      "sha": "19e168ea93671419a48d778881bdc1da4ce6c91c",
+      "mode": "100644",
+      "bytes": 3866
+    },
+    {
+      "path": "src/detection_calibration/lvis/eval.py",
+      "sha": "3a0e4814f51f571216c9e544b3c2afdf05bc2aae",
+      "mode": "100644",
+      "bytes": 25687
+    },
+    {
+      "path": "src/detection_calibration/lvis/lvis.py",
+      "sha": "b04b7871940ee28ece21bfbdf31101e35a84e9c5",
+      "mode": "100644",
+      "bytes": 6104
+    },
+    {
+      "path": "src/detection_calibration/lvis/results.py",
+      "sha": "eff5a49b0cb37a5d6104f068c3231cbdc11a8c40",
+      "mode": "100644",
+      "bytes": 3273
+    },
+    {
+      "path": "src/detection_calibration/lvis/vis.py",
+      "sha": "1164f4c6b024e6d776469e52ac5c23e81731a6a7",
+      "mode": "100644",
+      "bytes": 7031
+    },
+    {
+      "path": "src/detection_calibration/lvis_calibration.py",
+      "sha": "79a8834ce0025890fde833b1847eab1808a9c90b",
+      "mode": "100644",
+      "bytes": 31016
+    },
+    {
+      "path": "src/detection_calibration/platt_scaling.py",
+      "sha": "c78571bf840ef36f385e7932efb714e9acb30dde",
+      "mode": "100644",
+      "bytes": 13914
+    },
+    {
+      "path": "src/detection_calibration/pycocotools_lrp/__init__.py",
+      "sha": "3f7d85bba884ea8f83fc6ab2a1e6ade80d98d4d9",
+      "mode": "100644",
+      "bytes": 21
+    },
+    {
+      "path": "src/detection_calibration/pycocotools_lrp/_mask.cpython-38-x86_64-linux-gnu.so",
+      "sha": "b87a01c7b816ac68bbef8849c30df854f5655fe9",
+      "mode": "100755",
+      "bytes": 1465112
+    },
+    {
+      "path": "src/detection_calibration/pycocotools_lrp/coco.py",
+      "sha": "f8baecdc380266eacffe12bc62f88fc722151865",
+      "mode": "100644",
+      "bytes": 19331
+    },
+    {
+      "path": "src/detection_calibration/pycocotools_lrp/cocoeval.py",
+      "sha": "9a2d9125c445c0cfdb249edd48c02b253d0af2d2",
+      "mode": "100644",
+      "bytes": 42328
+    },
+    {
+      "path": "src/detection_calibration/pycocotools_lrp/default_cocoeval.py",
+      "sha": "ac9c2a89820a0f8391c36dcea51952c5039e07e1",
+      "mode": "100644",
+      "bytes": 24791
+    },
+    {
+      "path": "src/detection_calibration/pycocotools_lrp/mask.py",
+      "sha": "04dcf5589c679ead04d797a54dd3a0cb8066183b",
+      "mode": "100644",
+      "bytes": 4584
+    },
+    {
+      "path": "src/detection_calibration/utils.py",
+      "sha": "0306b16866f2e04a743211a5e9a214766c131c0c",
+      "mode": "100644",
+      "bytes": 18468
+    },
+    {
+      "path": "tutorials/autonomous_driving.py",
+      "sha": "b6b9d09433e01afdd2d2ddd3cf668b14a187c215",
+      "mode": "100644",
+      "bytes": 3078
+    },
+    {
+      "path": "tutorials/common_objects.py",
+      "sha": "b0f66e163aeae56df801c85e939adb0729463572",
+      "mode": "100644",
+      "bytes": 5893
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
