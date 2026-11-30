@@ -137,7 +137,7 @@ def is_code(path):
     return PurePosixPath(path).suffix.lower() in CODE_SUFFIXES
 
 
-def tracked_entries(repo):
+def tracked_entries(repo, scopes=None):
     output = git(["ls-files", "--stage", "-z"], cwd=repo).stdout
     entries = []
     for entry in output.split(b"\0"):
@@ -146,6 +146,10 @@ def tracked_entries(repo):
         header, path = entry.split(b"\t", 1)
         mode, sha, stage = header.decode("ascii").split()
         name = path.decode("utf-8", "surrogateescape")
+        # Sparse indexes may still list the whole repository. Paths that are
+        # not being copied must not invalidate the selected source subtree.
+        if not in_scope(name, scopes or []):
+            continue
         if stage != "0" or not valid_relative(name):
             raise ImportFailure(f"Unsafe or unmerged upstream path: {name!r}")
         entries.append({"path": name, "sha": sha, "mode": mode})
@@ -252,7 +256,7 @@ def prepare_snapshot(record, checked_on):
             git(["checkout", "--quiet", "--detach", pin], cwd=clone, timeout=600)
             if git_text(["rev-parse", "HEAD"], cwd=clone) != pin:
                 raise ImportFailure("Checked-out commit does not match the audited pin")
-            entries = tracked_entries(clone)
+            entries = tracked_entries(clone, scopes)
             entry_by_path = {entry["path"]: entry for entry in entries}
             for check in record["license_checks"]:
                 path = clone / check["path"]
@@ -344,6 +348,32 @@ def prepare_snapshot(record, checked_on):
         raise
 
 
+def expected_crlf_checkout(path, entry, data):
+    """Allow only Git's explicit LF-to-CRLF checkout conversion, not edits.
+
+    Read object data without --filters: no clean/smudge program can execute.
+    Both committed tree and index must still contain the recorded source blob.
+    """
+    if entry["mode"] not in ("100644", "100755"):
+        return False
+    relative = path.relative_to(ROOT).as_posix()
+    indexed = git(["ls-files", "--stage", "-z", "--", relative]).stdout
+    expected_index = (entry["mode"] + " " + entry["sha"] + " 0\t").encode() + os.fsencode(relative) + b"\0"
+    if indexed != expected_index:
+        return False
+    tree = git(["ls-tree", "-z", "HEAD", "--", relative]).stdout
+    expected_tree = (entry["mode"] + " blob " + entry["sha"] + "\t").encode() + os.fsencode(relative) + b"\0"
+    if tree != expected_tree:
+        return False
+    attrs = git(["check-attr", "-z", "text", "eol", "--", relative]).stdout.split(b"\0")
+    attributes = {attrs[i + 1]: attrs[i + 2] for i in range(0, len(attrs) - 1, 3)}
+    if attributes.get(b"eol") != b"crlf" or attributes.get(b"text") == b"unset":
+        return False
+    raw = git(["cat-file", "blob", entry["sha"]]).stdout
+    return (blob_sha(raw) == entry["sha"] and b"\r" not in raw and b"\0" not in raw
+            and raw.replace(b"\n", b"\r\n") == data)
+
+
 def verify_existing(record, result):
     if result.get("status") != "imported" or result.get("manifest_fingerprint") != fingerprint(record):
         return False
@@ -361,11 +391,14 @@ def verify_existing(record, result):
             raise ImportFailure(f"Existing snapshot file is missing: {entry['path']}") from exc
         mode_changed = (entry["mode"] in ("100644", "100755")
                         and bool(path.stat().st_mode & 0o111) != (entry["mode"] == "100755"))
-        if blob_sha(data) != entry["sha"] or mode_changed:
+        if mode_changed or (blob_sha(data) != entry["sha"] and not expected_crlf_checkout(path, entry, data)):
             raise ImportFailure(f"Existing snapshot was edited; refusing to overwrite: {entry['path']}")
+    verified_by_path = {entry["path"]: entry for entry in files}
     for check in record["license_checks"]:
         path = folder / check["path"]
-        if path.is_symlink() or not path.is_file() or blob_sha(path.read_bytes()) != check["sha"]:
+        entry = verified_by_path.get(check["path"])
+        if (not entry or entry["sha"] != check["sha"] or entry["mode"] not in ("100644", "100755")
+                or path.is_symlink() or not path.is_file()):
             raise ImportFailure(f"Existing audited license does not match: {check['path']}")
     for path in result.get("metadata_files", []):
         if (folder / path).is_symlink() or not (folder / path).is_file():
