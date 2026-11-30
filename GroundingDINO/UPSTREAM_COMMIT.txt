@@ -1,0 +1,6 @@
+Original source: https://github.com/IDEA-Research/GroundingDINO
+Resolved source: https://github.com/IDEA-Research/GroundingDINO
+Imported upstream SHA: 856dde20aee659246248e20734ef9ba5214f5e44
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30

@@ -1,0 +1,426 @@
+{
+  "folder": "GroundingDINO",
+  "repo": "IDEA-Research/GroundingDINO",
+  "resolved_repo": "IDEA-Research/GroundingDINO",
+  "status": "imported",
+  "upstream_commit": "856dde20aee659246248e20734ef9ba5214f5e44",
+  "ref": "main",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "5052d7f74a4894483d11c32b6f4f81d514be033c2620232d7b04cb6073e918a8",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 67,
+  "code_file_count": 50,
+  "source_bytes": 12524395,
+  "example_file": "docker_test.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".asset/COCO.png",
+      "sha": "50305d02b382222579b26a5008337cd1a34db805",
+      "mode": "100644",
+      "bytes": 261907
+    },
+    {
+      "path": ".asset/GD_GLIGEN.png",
+      "sha": "85f0be4d0dd4cf520cfd9c4756272a3508cfd66e",
+      "mode": "100644",
+      "bytes": 1227831
+    },
+    {
+      "path": ".asset/GD_SD.png",
+      "sha": "b89fd87a3d6e56d9dc3b34e0d953cfaf792b7ff6",
+      "mode": "100644",
+      "bytes": 1161495
+    },
+    {
+      "path": ".asset/ODinW.png",
+      "sha": "2e1adee3db91a101746044b28e6e987beeb6f133",
+      "mode": "100644",
+      "bytes": 292914
+    },
+    {
+      "path": ".asset/arch.png",
+      "sha": "30b23f80ac9c45943120144cb1ba15cf3fbbebd0",
+      "mode": "100644",
+      "bytes": 568439
+    },
+    {
+      "path": ".asset/cat_dog.jpeg",
+      "sha": "8b30a3cb0a80bc951cf4034f2953983c7541daf9",
+      "mode": "100644",
+      "bytes": 123411
+    },
+    {
+      "path": ".asset/cats.png",
+      "sha": "c9b851eec668af5bc5c6467e9ef45c4be5381ead",
+      "mode": "100644",
+      "bytes": 381659
+    },
+    {
+      "path": ".asset/grounding_dino_logo.png",
+      "sha": "14787c29ce545f91063bcbd08a9f34fdbe3647cb",
+      "mode": "100644",
+      "bytes": 362960
+    },
+    {
+      "path": ".asset/hero_figure.png",
+      "sha": "14dae606eb7a2106d8a6fbfc9a1536f09874c272",
+      "mode": "100644",
+      "bytes": 2977749
+    },
+    {
+      "path": ".asset/model_explan1.PNG",
+      "sha": "3ee0a08bc60da327bb354bc4a59f272f2aa4884b",
+      "mode": "100644",
+      "bytes": 483793
+    },
+    {
+      "path": ".asset/model_explan2.PNG",
+      "sha": "c1b9a1654f1692b463183b3ed60a4cc955e1746b",
+      "mode": "100644",
+      "bytes": 467175
+    },
+    {
+      "path": ".gitignore",
+      "sha": "fdc0e71e1652c8f8c4efadf08090f8c18974b230",
+      "mode": "100644",
+      "bytes": 1927
+    },
+    {
+      "path": "Dockerfile",
+      "sha": "cbdd5e8d4207580c975f8232ccc7e2c765801794",
+      "mode": "100644",
+      "bytes": 1065
+    },
+    {
+      "path": "LICENSE",
+      "sha": "f1460f5e6ad1e90abb720a1536a46e3d057686a9",
+      "mode": "100644",
+      "bytes": 11355
+    },
+    {
+      "path": "README.md",
+      "sha": "84e31917958229342cd1054752ca3f31e8831d83",
+      "mode": "100644",
+      "bytes": 19492
+    },
+    {
+      "path": "demo/create_coco_dataset.py",
+      "sha": "a0bb02a7e586d4fb4587635da545ff774f688f18",
+      "mode": "100644",
+      "bytes": 2372
+    },
+    {
+      "path": "demo/gradio_app.py",
+      "sha": "82e85600a8da8023d1b9398490b5d0e5712744dc",
+      "mode": "100644",
+      "bytes": 4479
+    },
+    {
+      "path": "demo/image_editing_with_groundingdino_gligen.ipynb",
+      "sha": "3c71b5702b3e424f81781ca16c1e039fd3e39f5a",
+      "mode": "100644",
+      "bytes": 2160988
+    },
+    {
+      "path": "demo/image_editing_with_groundingdino_stablediffusion.ipynb",
+      "sha": "caf5d98aa229df872ef142ad02af806873c04071",
+      "mode": "100644",
+      "bytes": 1635014
+    },
+    {
+      "path": "demo/inference_on_a_image.py",
+      "sha": "63f09bd18c87d5e307e8139712fc79f7d1f730c9",
+      "mode": "100644",
+      "bytes": 8253
+    },
+    {
+      "path": "demo/test_ap_on_coco.py",
+      "sha": "f1e532fc65ad179da6f196d08259a821935af83c",
+      "mode": "100644",
+      "bytes": 9083
+    },
+    {
+      "path": "docker_test.py",
+      "sha": "8ecfaad0dc0a52c5e8e402f877762ab0eff2b1be",
+      "mode": "100644",
+      "bytes": 292
+    },
+    {
+      "path": "environment.yaml",
+      "sha": "3ac1937dc2eda9b6ea7a3853a37633d8ae215ad5",
+      "mode": "100644",
+      "bytes": 7878
+    },
+    {
+      "path": "groundingdino/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "groundingdino/config/GroundingDINO_SwinB_cfg.py",
+      "sha": "f490c4bbd598a35de43d36ceafcbd769e7ff21bf",
+      "mode": "100644",
+      "bytes": 1007
+    },
+    {
+      "path": "groundingdino/config/GroundingDINO_SwinT_OGC.py",
+      "sha": "9158d5f6260ec74bded95377d382387430d7cd70",
+      "mode": "100644",
+      "bytes": 1006
+    },
+    {
+      "path": "groundingdino/config/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "groundingdino/datasets/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "groundingdino/datasets/cocogrounding_eval.py",
+      "sha": "7693a182d86fcb2b7f707d28371849f019b883c3",
+      "mode": "100644",
+      "bytes": 9398
+    },
+    {
+      "path": "groundingdino/datasets/transforms.py",
+      "sha": "91cf9269e4b31008a3ddca34a19b038a9b399991",
+      "mode": "100644",
+      "bytes": 9711
+    },
+    {
+      "path": "groundingdino/models/GroundingDINO/__init__.py",
+      "sha": "2af819d61d589cfec2e0ca46612a7456f42b831a",
+      "mode": "100644",
+      "bytes": 823
+    },
+    {
+      "path": "groundingdino/models/GroundingDINO/backbone/__init__.py",
+      "sha": "76e4b272b479a26c63d120c818c140870cd8c287",
+      "mode": "100644",
+      "bytes": 37
+    },
+    {
+      "path": "groundingdino/models/GroundingDINO/backbone/backbone.py",
+      "sha": "c8340c723fad8e07e2fc62daaa3912487498814b",
+      "mode": "100644",
+      "bytes": 7972
+    },
+    {
+      "path": "groundingdino/models/GroundingDINO/backbone/position_encoding.py",
+      "sha": "eac7e896bbe85a670824bfe8ef487d0535d5bd99",
+      "mode": "100644",
+      "bytes": 6866
+    },
+    {
+      "path": "groundingdino/models/GroundingDINO/backbone/swin_transformer.py",
+      "sha": "1c66194deb5dd370e797e57e2712f44303e568cc",
+      "mode": "100644",
+      "bytes": 29339
+    },
+    {
+      "path": "groundingdino/models/GroundingDINO/bertwarper.py",
+      "sha": "f0cf9779b270e1aead32845006f8b881fcba37ad",
+      "mode": "100644",
+      "bytes": 12242
+    },
+    {
+      "path": "groundingdino/models/GroundingDINO/csrc/MsDeformAttn/ms_deform_attn.h",
+      "sha": "c7408eba007b424194618baa63726657e36875e3",
+      "mode": "100644",
+      "bytes": 1883
+    },
+    {
+      "path": "groundingdino/models/GroundingDINO/csrc/MsDeformAttn/ms_deform_attn_cpu.cpp",
+      "sha": "551243fdadfd1682b5dc6628623b67a79b3f6c74",
+      "mode": "100644",
+      "bytes": 1311
+    },
+    {
+      "path": "groundingdino/models/GroundingDINO/csrc/MsDeformAttn/ms_deform_attn_cpu.h",
+      "sha": "b2b88e8c46f19b6db0933163e57ccdb51180f517",
+      "mode": "100644",
+      "bytes": 1194
+    },
+    {
+      "path": "groundingdino/models/GroundingDINO/csrc/MsDeformAttn/ms_deform_attn_cuda.cu",
+      "sha": "d04fae8a9a45c11e4e74f3035e94762796da4096",
+      "mode": "100644",
+      "bytes": 7367
+    },
+    {
+      "path": "groundingdino/models/GroundingDINO/csrc/MsDeformAttn/ms_deform_attn_cuda.h",
+      "sha": "ad1311a78f61303616504eb991aaa9c4a93d9948",
+      "mode": "100644",
+      "bytes": 1195
+    },
+    {
+      "path": "groundingdino/models/GroundingDINO/csrc/MsDeformAttn/ms_deform_im2col_cuda.cuh",
+      "sha": "6bc2acb7aea0eab2e9e91e769a16861e1652c284",
+      "mode": "100644",
+      "bytes": 54694
+    },
+    {
+      "path": "groundingdino/models/GroundingDINO/csrc/cuda_version.cu",
+      "sha": "64569e34ffb250964de27e33e7a53f3822270b9e",
+      "mode": "100644",
+      "bytes": 140
+    },
+    {
+      "path": "groundingdino/models/GroundingDINO/csrc/vision.cpp",
+      "sha": "c1f2c50c82909bbd5492c163d634af77a3ba1781",
+      "mode": "100644",
+      "bytes": 1419
+    },
+    {
+      "path": "groundingdino/models/GroundingDINO/fuse_modules.py",
+      "sha": "2753b3ddee43c7a9fe28d1824db5d786e7e1ad59",
+      "mode": "100644",
+      "bytes": 11825
+    },
+    {
+      "path": "groundingdino/models/GroundingDINO/groundingdino.py",
+      "sha": "cd97028df679f89e5e7518e27ab620f2d6b1861d",
+      "mode": "100644",
+      "bytes": 17406
+    },
+    {
+      "path": "groundingdino/models/GroundingDINO/ms_deform_attn.py",
+      "sha": "489d501bef364020212306d81e9b85c8daa27491",
+      "mode": "100644",
+      "bytes": 15482
+    },
+    {
+      "path": "groundingdino/models/GroundingDINO/transformer.py",
+      "sha": "fcb8742dbdde6e80fd38b11d064211f6935aae76",
+      "mode": "100644",
+      "bytes": 36805
+    },
+    {
+      "path": "groundingdino/models/GroundingDINO/transformer_vanilla.py",
+      "sha": "10c0920c1a217af5bb3e1b13077568035ab3b7b5",
+      "mode": "100644",
+      "bytes": 4020
+    },
+    {
+      "path": "groundingdino/models/GroundingDINO/utils.py",
+      "sha": "5bd18f70225e12b2e27fdb4eabcde91d959f8e31",
+      "mode": "100644",
+      "bytes": 10087
+    },
+    {
+      "path": "groundingdino/models/__init__.py",
+      "sha": "e3413961d1d184b99835eb1e919b052d70298bc6",
+      "mode": "100644",
+      "bytes": 754
+    },
+    {
+      "path": "groundingdino/models/registry.py",
+      "sha": "2d22a59eec79a2a19b83fa1779f2adaf5753aec6",
+      "mode": "100644",
+      "bytes": 2143
+    },
+    {
+      "path": "groundingdino/util/__init__.py",
+      "sha": "168f9979a4623806934b0ff1102ac166704e7dec",
+      "mode": "100644",
+      "bytes": 71
+    },
+    {
+      "path": "groundingdino/util/box_ops.py",
+      "sha": "781068d294e576954edb4bd07b6e0f30e4e1bcd9",
+      "mode": "100644",
+      "bytes": 3905
+    },
+    {
+      "path": "groundingdino/util/get_tokenlizer.py",
+      "sha": "dd2d972b4278e04a1ebef7d5e77aecd4eaf4205b",
+      "mode": "100644",
+      "bytes": 1345
+    },
+    {
+      "path": "groundingdino/util/inference.py",
+      "sha": "84a962e9334fcdda8cd94279b476eb27e00eb004",
+      "mode": "100644",
+      "bytes": 9395
+    },
+    {
+      "path": "groundingdino/util/logger.py",
+      "sha": "18145f54c927abd59b95f3fa6e6da8002bc2ce97",
+      "mode": "100644",
+      "bytes": 3303
+    },
+    {
+      "path": "groundingdino/util/misc.py",
+      "sha": "d64b84ef24bea0c98e76824feb1903f6bfebe7a5",
+      "mode": "100644",
+      "bytes": 23348
+    },
+    {
+      "path": "groundingdino/util/slconfig.py",
+      "sha": "672e72ed0b68a54c13ade66c9f146d2d542e97c6",
+      "mode": "100644",
+      "bytes": 14380
+    },
+    {
+      "path": "groundingdino/util/slio.py",
+      "sha": "72c1f0f7b82cdc931d381feef64fe15815ba657e",
+      "mode": "100644",
+      "bytes": 5377
+    },
+    {
+      "path": "groundingdino/util/time_counter.py",
+      "sha": "0aedb2e4d61bfbe7571dca9d50053f0fedaa1359",
+      "mode": "100644",
+      "bytes": 1567
+    },
+    {
+      "path": "groundingdino/util/utils.py",
+      "sha": "8cf83ae03a7865bc48493be16e8b1b2d53a1b09f",
+      "mode": "100644",
+      "bytes": 17828
+    },
+    {
+      "path": "groundingdino/util/visualizer.py",
+      "sha": "7a1b7b101e9b73f75f9136bc67f2063c7c1cf1c1",
+      "mode": "100644",
+      "bytes": 12047
+    },
+    {
+      "path": "groundingdino/util/vl_utils.py",
+      "sha": "c91bb02f584398f08a28e6b7719e2b99f6e28616",
+      "mode": "100644",
+      "bytes": 3489
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "24aa11dc4b31ce3b695d3f0388f181a4a7957360",
+      "mode": "100644",
+      "bytes": 100
+    },
+    {
+      "path": "setup.py",
+      "sha": "275b6fc323713cda8074b2b538a427c46f1c74db",
+      "mode": "100644",
+      "bytes": 7432
+    },
+    {
+      "path": "test.ipynb",
+      "sha": "9138092afbddd18f6680e232a5d713eab19e6f45",
+      "mode": "100644",
+      "bytes": 3151
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
