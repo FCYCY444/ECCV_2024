@@ -1,0 +1,6 @@
+Original source: https://github.com/CSYSI/FSEL
+Resolved source: https://github.com/CSYSI/FSEL
+Imported upstream SHA: f3be46404486f70404c79f1c1b93025e77a7233e
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30

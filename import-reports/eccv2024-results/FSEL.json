@@ -1,0 +1,252 @@
+{
+  "folder": "FSEL",
+  "repo": "CSYSI/FSEL",
+  "resolved_repo": "CSYSI/FSEL",
+  "status": "imported",
+  "upstream_commit": "f3be46404486f70404c79f1c1b93025e77a7233e",
+  "ref": "main",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "a10fa980d49fd683bebfb5ebfdb373860e4bc41ea1abb8241a05db8bfad3b2f0",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 38,
+  "code_file_count": 30,
+  "source_bytes": 183899,
+  "example_file": "FSEL_ECCV_2024/Test.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "FSEL_ECCV_2024/Instructions for lib files and lib_initial files.txt",
+      "sha": "f5d9e6f4e1f89b4c5965cb7e74b36897f2308287",
+      "mode": "100644",
+      "bytes": 303
+    },
+    {
+      "path": "FSEL_ECCV_2024/Test.py",
+      "sha": "61993ad976778597759a8e8b3cdb37d90d3c9207",
+      "mode": "100644",
+      "bytes": 1596
+    },
+    {
+      "path": "FSEL_ECCV_2024/Test_flops.py",
+      "sha": "79388911c3772d5d7df6783b2f24100572cd20ea",
+      "mode": "100644",
+      "bytes": 426
+    },
+    {
+      "path": "FSEL_ECCV_2024/Train.py",
+      "sha": "8a0669724288bdc82481f9fb656a8627c544f2cc",
+      "mode": "100644",
+      "bytes": 10464
+    },
+    {
+      "path": "FSEL_ECCV_2024/environment.txt",
+      "sha": "dd1a99a82b39a387e1ab69945e3cd5301d95474b",
+      "mode": "100644",
+      "bytes": 3886
+    },
+    {
+      "path": "FSEL_ECCV_2024/lib/FSEL_modules.py",
+      "sha": "95cdfd4f8fa0b54f7989875b3eff9a7c3e7c30d9",
+      "mode": "100644",
+      "bytes": 20983
+    },
+    {
+      "path": "FSEL_ECCV_2024/lib/Network_PVT.py",
+      "sha": "cfbdfe523f346074c583ea8976cb9ebfcab65dba",
+      "mode": "100644",
+      "bytes": 2489
+    },
+    {
+      "path": "FSEL_ECCV_2024/lib/Network_Res2Net.py",
+      "sha": "961513e5ff0552f280e43628d6ab6039ad92e3db",
+      "mode": "100644",
+      "bytes": 2880
+    },
+    {
+      "path": "FSEL_ECCV_2024/lib/Network_ResNet.py",
+      "sha": "b17f5698d0e79a5935ea9d97a874b0b4f40804fb",
+      "mode": "100644",
+      "bytes": 2376
+    },
+    {
+      "path": "FSEL_ECCV_2024/lib/Res2Net_v1b.py",
+      "sha": "f6b8272248966e25e34ceb5feccc43c83f5d885f",
+      "mode": "100644",
+      "bytes": 8160
+    },
+    {
+      "path": "FSEL_ECCV_2024/lib/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "FSEL_ECCV_2024/lib/__pycache__/GatedConv.cpython-38.pyc",
+      "sha": "3f7af55ef4dcb0f3d94c1b1c0f3091748d051523",
+      "mode": "100644",
+      "bytes": 1662
+    },
+    {
+      "path": "FSEL_ECCV_2024/lib/__pycache__/Modules.cpython-38.pyc",
+      "sha": "1a113488e26e3593f95ce8b36ac9b40bda34cb5d",
+      "mode": "100644",
+      "bytes": 19986
+    },
+    {
+      "path": "FSEL_ECCV_2024/lib/__pycache__/Network.cpython-38.pyc",
+      "sha": "c8640cc9353391916d2cca4d825ea78a4dff03df",
+      "mode": "100644",
+      "bytes": 2143
+    },
+    {
+      "path": "FSEL_ECCV_2024/lib/__pycache__/__init__.cpython-38.pyc",
+      "sha": "71cbe151d10bbbb22ba3b6a0209d81e4aba1eb28",
+      "mode": "100644",
+      "bytes": 124
+    },
+    {
+      "path": "FSEL_ECCV_2024/lib/pvt_v2.py",
+      "sha": "aeea50c7d3deea35a82992dafaa4c102d87c06e5",
+      "mode": "100644",
+      "bytes": 16231
+    },
+    {
+      "path": "FSEL_ECCV_2024/lib_initial/Network_PVT_initial.py",
+      "sha": "738bd4138faa875eda62ed306671f44be05de792",
+      "mode": "100644",
+      "bytes": 2639
+    },
+    {
+      "path": "FSEL_ECCV_2024/lib_initial/Network_Res2Net_initial.py",
+      "sha": "397a6ecd011bb8712f0a8a35bcd4f4b967bb62a3",
+      "mode": "100644",
+      "bytes": 2989
+    },
+    {
+      "path": "FSEL_ECCV_2024/lib_initial/Network_ResNet_initial.py",
+      "sha": "a6c50fede516e98f1d59129da3e99a6a8bd884f2",
+      "mode": "100644",
+      "bytes": 2518
+    },
+    {
+      "path": "FSEL_ECCV_2024/lib_initial/module_FSEL.py",
+      "sha": "611faf5db1978062f528d7b91977180549e3675f",
+      "mode": "100644",
+      "bytes": 20897
+    },
+    {
+      "path": "FSEL_ECCV_2024/test/saliency_metric.py",
+      "sha": "a0b18032369c48542ee50b616e31aafee5f2b2c3",
+      "mode": "100644",
+      "bytes": 9096
+    },
+    {
+      "path": "FSEL_ECCV_2024/test/sod_metrics.py",
+      "sha": "3fecdc569e6adc826c15a019553dde087fee3762",
+      "mode": "100644",
+      "bytes": 22181
+    },
+    {
+      "path": "FSEL_ECCV_2024/test/test_data.py",
+      "sha": "ecbba05225046d94638b80181eaa32d0ba2c1987",
+      "mode": "100644",
+      "bytes": 1122
+    },
+    {
+      "path": "FSEL_ECCV_2024/test/test_data1.py",
+      "sha": "76c822eefd03b589506603186557b45ef3aaa125",
+      "mode": "100644",
+      "bytes": 1144
+    },
+    {
+      "path": "FSEL_ECCV_2024/test/test_metric_score.py",
+      "sha": "82fe6854b0cca0b2234c641ef0dd6351cd57202d",
+      "mode": "100644",
+      "bytes": 1497
+    },
+    {
+      "path": "FSEL_ECCV_2024/utils/FeatureViz.py",
+      "sha": "42e79105ed8a73071a1282b310cb80c76e7f5124",
+      "mode": "100644",
+      "bytes": 2647
+    },
+    {
+      "path": "FSEL_ECCV_2024/utils/MyFeatureVisulization.py",
+      "sha": "e19daae85380143b8518d956da2ffeb4c632604d",
+      "mode": "100644",
+      "bytes": 1546
+    },
+    {
+      "path": "FSEL_ECCV_2024/utils/cod10k_subclass_split.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "FSEL_ECCV_2024/utils/data_val.py",
+      "sha": "dad035e2addbaa5e0ad32011c27d993a1a318213",
+      "mode": "100644",
+      "bytes": 9205
+    },
+    {
+      "path": "FSEL_ECCV_2024/utils/dataloader.py",
+      "sha": "255445dda52272ae6299d0ca5600cca0c5cf4e14",
+      "mode": "100644",
+      "bytes": 4323
+    },
+    {
+      "path": "FSEL_ECCV_2024/utils/fps.py",
+      "sha": "850f6e8194f6035bf1a0223cf98a1d6b9be7e76f",
+      "mode": "100644",
+      "bytes": 2353
+    },
+    {
+      "path": "FSEL_ECCV_2024/utils/generate_LaTeX.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "FSEL_ECCV_2024/utils/heatmap.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "FSEL_ECCV_2024/utils/pytorch_jittor_convert.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "FSEL_ECCV_2024/utils/tif2png.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "FSEL_ECCV_2024/utils/utils.py",
+      "sha": "e8e921bd7d97d0f3cba601f4a8d8010c705fa46e",
+      "mode": "100644",
+      "bytes": 2829
+    },
+    {
+      "path": "LICENSE",
+      "sha": "929bd47985e5a5f9752db55bd49cde039f5eb1b2",
+      "mode": "100644",
+      "bytes": 1069
+    },
+    {
+      "path": "README.md",
+      "sha": "9ccd347b3896a262642c54a3e2b2c3453f5d829f",
+      "mode": "100644",
+      "bytes": 2135
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
