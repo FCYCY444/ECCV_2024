@@ -1,0 +1,6 @@
+Original source: https://github.com/byeonghyunpak/TQDM
+Resolved source: https://github.com/byeonghyunpak/TQDM
+Imported upstream SHA: 75168af4598f6345292add7f43e686b4c223f145
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30
