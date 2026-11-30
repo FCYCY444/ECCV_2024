@@ -1,0 +1,6 @@
+Original source: https://github.com/amajee11us/SMILe-FSOD
+Resolved source: https://github.com/amajee11us/SMILe-FSOD
+Imported upstream SHA: 1e1a5a7c35a1fd9961afb17a3141a22f0526b80d
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30
