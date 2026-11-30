@@ -1,0 +1,6 @@
+Original source: https://github.com/nizhenliang/CGRSeg
+Resolved source: https://github.com/nizhenliang/CGRSeg
+Imported upstream SHA: 0bc4d30556c6e380ba1e7ea8ab692f84d849ac61
+Branch: master
+Scope: all tracked files
+Snapshot checked on: 2026-11-30
