@@ -1,0 +1,6 @@
+Original source: https://github.com/hyunwoo137/EDAFormer
+Resolved source: https://github.com/hyunwoo137/EDAFormer
+Imported upstream SHA: 9f98d76866184544e1151ecaf6b312a4d47c31b5
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30
