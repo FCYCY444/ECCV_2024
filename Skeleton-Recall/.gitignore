@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+.ipynb_checkpoints/
+
+# Images, preprocessed data and checkpoints from nnU-Net runs
+*.nii
+*.nii.gz
+*.nrrd
+*.mha
+*.npy
+*.npz
+*.pkl
+*.pth
+*.model
+
+# Documentation assets: only explicitly listed files are tracked
+documentation/assets/*
+!documentation/assets/dkfz_logo.png
+!documentation/assets/skeletonrecall.webp

@@ -1,0 +1,132 @@
+{
+  "folder": "Skeleton-Recall",
+  "repo": "MIC-DKFZ/Skeleton-Recall",
+  "resolved_repo": "MIC-DKFZ/Skeleton-Recall",
+  "status": "imported",
+  "upstream_commit": "c7bac3c72ca7bb4f3d891235f051f0c4d07d7229",
+  "ref": "master",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "cc6094a37772d9d4ecf122c62a27745077909de9b84a4ba063981efafc66eb32",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 18,
+  "code_file_count": 11,
+  "source_bytes": 19351602,
+  "example_file": "setup.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".github/workflows/codespell.yml",
+      "sha": "7373affc3838139f000fb51c17c5c9b5865f0dbc",
+      "mode": "100644",
+      "bytes": 355
+    },
+    {
+      "path": ".gitignore",
+      "sha": "733d60e1dd25e1eecf69c4b36e2e739c9ee38751",
+      "mode": "100644",
+      "bytes": 457
+    },
+    {
+      "path": "LICENSE",
+      "sha": "8bbe09cd335d3da0509c52ee207647cb6cb79368",
+      "mode": "100644",
+      "bytes": 11427
+    },
+    {
+      "path": "documentation/assets/dkfz_logo.png",
+      "sha": "42ecf8e7afd3c998945b07a33e4707e6ab2e7d66",
+      "mode": "100644",
+      "bytes": 61581
+    },
+    {
+      "path": "documentation/assets/skeletonrecall.webp",
+      "sha": "df9a99fb2d5846aed13d391635fbc5757c76ae70",
+      "mode": "100644",
+      "bytes": 19259238
+    },
+    {
+      "path": "pyproject.toml",
+      "sha": "21790e8ab3704564d65eaef231abdce14e42ef30",
+      "mode": "100644",
+      "bytes": 1693
+    },
+    {
+      "path": "readme.md",
+      "sha": "8f3b48ceaa967cd227da966ee0e8e834e53f181e",
+      "mode": "100644",
+      "bytes": 6145
+    },
+    {
+      "path": "setup.py",
+      "sha": "1abbd068c1f3c9b52e2159f39f39b7488f3064c5",
+      "mode": "100755",
+      "bytes": 69
+    },
+    {
+      "path": "skeleton_recall/__init__.py",
+      "sha": "7a8e8a913edb511b5eadf6e33584d315263f1eb4",
+      "mode": "100644",
+      "bytes": 167
+    },
+    {
+      "path": "skeleton_recall/training/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "skeleton_recall/training/data_augmentation/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "skeleton_recall/training/data_augmentation/skeletonization.py",
+      "sha": "72d9d1faa9d27f0dc21b0e781f1ca7405194e952",
+      "mode": "100644",
+      "bytes": 1676
+    },
+    {
+      "path": "skeleton_recall/training/loss/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "skeleton_recall/training/loss/compound_losses.py",
+      "sha": "a5df87cfa38eb09a807fc78945c637cfa2d7ffa9",
+      "mode": "100644",
+      "bytes": 1712
+    },
+    {
+      "path": "skeleton_recall/training/loss/dice.py",
+      "sha": "68d0a105c41297364f90b7ab65a553418f49d435",
+      "mode": "100644",
+      "bytes": 2001
+    },
+    {
+      "path": "skeleton_recall/training/nnUNetTrainer/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "skeleton_recall/training/nnUNetTrainer/nnUNetTrainerSkeletonRecall.py",
+      "sha": "7b89bb56fdea9344f2b1f2325d82ed2195e3afbb",
+      "mode": "100644",
+      "bytes": 4318
+    },
+    {
+      "path": "skeleton_recall/training/nnUNetTrainer/nnUNetTrainerSkeletonRecallNoMirroring.py",
+      "sha": "69a5596e13aee22064eb30e72d00188bbc824da2",
+      "mode": "100644",
+      "bytes": 763
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

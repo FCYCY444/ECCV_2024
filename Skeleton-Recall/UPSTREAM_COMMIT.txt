@@ -1,0 +1,6 @@
+Original source: https://github.com/MIC-DKFZ/Skeleton-Recall
+Resolved source: https://github.com/MIC-DKFZ/Skeleton-Recall
+Imported upstream SHA: c7bac3c72ca7bb4f3d891235f051f0c4d07d7229
+Branch: master
+Scope: all tracked files
+Snapshot checked on: 2026-11-30
