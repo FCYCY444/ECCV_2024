@@ -1,0 +1,6 @@
+Original source: https://github.com/emasa/ADELLO-LTSSL
+Resolved source: https://github.com/emasa/ADELLO-LTSSL
+Imported upstream SHA: b5f601346ae5b63b2ffd33daf1a3b4e357d56b9e
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30
