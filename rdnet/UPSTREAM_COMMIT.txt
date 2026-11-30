@@ -1,0 +1,6 @@
+Original source: https://github.com/naver-ai/rdnet
+Resolved source: https://github.com/naver-ai/rdnet
+Imported upstream SHA: 6739093bf0af0ec53af163ff15e91d46d66dbe9e
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30

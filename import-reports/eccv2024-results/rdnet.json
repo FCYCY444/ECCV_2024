@@ -1,0 +1,306 @@
+{
+  "folder": "rdnet",
+  "repo": "naver-ai/rdnet",
+  "resolved_repo": "naver-ai/rdnet",
+  "status": "imported",
+  "upstream_commit": "6739093bf0af0ec53af163ff15e91d46d66dbe9e",
+  "ref": "main",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "7005b6e4523d4eb2ae64595700e9021c834280345665eaa782ac390ed45d033d",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 47,
+  "code_file_count": 28,
+  "source_bytes": 13427043,
+  "example_file": "benchmark.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "e4e0ac05fcb8b04455935288dfd4fdba436f3e82",
+      "mode": "100644",
+      "bytes": 1805
+    },
+    {
+      "path": "LICENSE",
+      "sha": "273b097f7bab369d33f4e20b2a0c494d9a320a3e",
+      "mode": "100644",
+      "bytes": 11359
+    },
+    {
+      "path": "NOTICE",
+      "sha": "bf16ea11aa638bebd662ff5823fc33cf03f3f426",
+      "mode": "100644",
+      "bytes": 3395
+    },
+    {
+      "path": "README.md",
+      "sha": "85db827c86fe117ab6ad70708d24a7fe0429229b",
+      "mode": "100644",
+      "bytes": 7430
+    },
+    {
+      "path": "TRAINING.md",
+      "sha": "bcec30dde44948c921ab9d6ea2291f1fa2f90920",
+      "mode": "100644",
+      "bytes": 2376
+    },
+    {
+      "path": "benchmark.py",
+      "sha": "6f5ed5d2cc2000f3311b3d57deabae5fa84fd0b3",
+      "mode": "100644",
+      "bytes": 28488
+    },
+    {
+      "path": "detection/README.md",
+      "sha": "b3aa83d438f9b6cfe4b2d4cab2755c5da34ff567",
+      "mode": "100644",
+      "bytes": 3320
+    },
+    {
+      "path": "detection/backbone/__init__.py",
+      "sha": "4c14251de658c1858e6807ef908832b9e7698a6e",
+      "mode": "100644",
+      "bytes": 5410
+    },
+    {
+      "path": "detection/backbone/rdnet.py",
+      "sha": "1ac9fc5b5dd1b7e36e53ff86f4994aa2b0b926c6",
+      "mode": "100644",
+      "bytes": 13841
+    },
+    {
+      "path": "detection/configs/_base_/datasets/coco_instance.py",
+      "sha": "812eba19d094eb6e381fda84e2cdf8844a143d30",
+      "mode": "100644",
+      "bytes": 1899
+    },
+    {
+      "path": "detection/configs/_base_/default_runtime.py",
+      "sha": "a4c7c8b490ee5742dec49c0db9a3f3e4b24cf4fa",
+      "mode": "100644",
+      "bytes": 1113
+    },
+    {
+      "path": "detection/configs/_base_/models/cascade_mask_rcnn_r50_fpn.py",
+      "sha": "7e5d9c963f46aa50b73262a4391a12ae07f28c07",
+      "mode": "100644",
+      "bytes": 7069
+    },
+    {
+      "path": "detection/configs/_base_/models/mask_rcnn_r50_fpn.py",
+      "sha": "45d1f2d7c565efaa8b45a5ee37d5590f22d18c7e",
+      "mode": "100644",
+      "bytes": 4165
+    },
+    {
+      "path": "detection/configs/_base_/schedules/schedule_1x.py",
+      "sha": "4406b6dc3faefe5141abd1036d1882bd06bedd5a",
+      "mode": "100644",
+      "bytes": 427
+    },
+    {
+      "path": "detection/configs/rdnet/cascade_mask_rcnn_rdnet_base_3x.py",
+      "sha": "db099ad9c430bf7c9c11f1cf9b82a8794d88f200",
+      "mode": "100644",
+      "bytes": 5482
+    },
+    {
+      "path": "detection/configs/rdnet/cascade_mask_rcnn_rdnet_small_3x.py",
+      "sha": "dccc0b022f2344580f6439fd543ed5ecf7aa2d32",
+      "mode": "100644",
+      "bytes": 5491
+    },
+    {
+      "path": "detection/configs/rdnet/cascade_mask_rcnn_rdnet_tiny_3x.py",
+      "sha": "db5f652566a4e20d4a4918ede13b397a18af1caf",
+      "mode": "100644",
+      "bytes": 5490
+    },
+    {
+      "path": "detection/configs/rdnet/mask_rcnn_rdnet_tiny_3x.py",
+      "sha": "7f22df2357606d4bbff833d04ad1f52001b48db7",
+      "mode": "100644",
+      "bytes": 3289
+    },
+    {
+      "path": "detection/train.py",
+      "sha": "6279e7d33697b9735ede0ff0f42b6bc99372c674",
+      "mode": "100644",
+      "bytes": 9273
+    },
+    {
+      "path": "pyproject.toml",
+      "sha": "73a57a00663e7c931497250a3f9e04ff39074ece",
+      "mode": "100644",
+      "bytes": 692
+    },
+    {
+      "path": "rdnet/__init__.py",
+      "sha": "55f3398fccab3ed58bc22107b0532695c9aad6ec",
+      "mode": "100644",
+      "bytes": 25
+    },
+    {
+      "path": "rdnet/rdnet.py",
+      "sha": "1ac9fc5b5dd1b7e36e53ff86f4994aa2b0b926c6",
+      "mode": "100644",
+      "bytes": 13841
+    },
+    {
+      "path": "resources/hfhub_model_cards/rdnet_base.nv_in1k.md",
+      "sha": "d9d3251748d484615c33567c3764c717a0db84ea",
+      "mode": "100644",
+      "bytes": 3517
+    },
+    {
+      "path": "resources/hfhub_model_cards/rdnet_large.nv_in1k.md",
+      "sha": "032a5aa0e1dccc8c5dd49fdd76112a37a8d560de",
+      "mode": "100644",
+      "bytes": 3523
+    },
+    {
+      "path": "resources/hfhub_model_cards/rdnet_large.nv_in1k_ft_in1k_384.md",
+      "sha": "51e2d1a6d4729ab020f585eafb646c788add5a80",
+      "mode": "100644",
+      "bytes": 3576
+    },
+    {
+      "path": "resources/hfhub_model_cards/rdnet_small.nv_in1k.md",
+      "sha": "aef989656831ddccba70e59d7d77d40023555460",
+      "mode": "100644",
+      "bytes": 3519
+    },
+    {
+      "path": "resources/hfhub_model_cards/rdnet_tiny.nv_in1k.md",
+      "sha": "29cf74c23c8d3b510c2b1a64f0ef2e0a16d7be62",
+      "mode": "100644",
+      "bytes": 3515
+    },
+    {
+      "path": "resources/images/densenet_becomes_rdnet.gif",
+      "sha": "47f9a154019c6b9d2abd2b8f6a233e1dc867e1eb",
+      "mode": "100644",
+      "bytes": 10091326
+    },
+    {
+      "path": "resources/images/rdnet_reloaded.gif",
+      "sha": "3f716843eb6d5f624793ff3711c40c50ba496b5e",
+      "mode": "100644",
+      "bytes": 2524192
+    },
+    {
+      "path": "resources/images/tradeoff.png",
+      "sha": "8ec50775808c917793f9bdc8b4b3acc190b5a9d0",
+      "mode": "100644",
+      "bytes": 299835
+    },
+    {
+      "path": "resources/images/tradeoff_sota.png",
+      "sha": "33ec9d596bf0bafcd791c657a29303f3b9b592e0",
+      "mode": "100644",
+      "bytes": 233106
+    },
+    {
+      "path": "segmentation/README.md",
+      "sha": "1c2356136b5e824ff6ebfbccbe9aefc791b5e866",
+      "mode": "100644",
+      "bytes": 2799
+    },
+    {
+      "path": "segmentation/backbone/__init__.py",
+      "sha": "9d5eb178451c656d2dc60194b44debe86be67f89",
+      "mode": "100644",
+      "bytes": 5006
+    },
+    {
+      "path": "segmentation/backbone/rdnet.py",
+      "sha": "1b1ac1861cb385356b3a2389ca374ee62255fe61",
+      "mode": "100644",
+      "bytes": 13840
+    },
+    {
+      "path": "segmentation/configs/_base_/datasets/ade20k.py",
+      "sha": "1111d9dc85f5b84a6631ed7c3c7891235dfff042",
+      "mode": "100644",
+      "bytes": 2000
+    },
+    {
+      "path": "segmentation/configs/_base_/default_runtime.py",
+      "sha": "e096cc3a80fefe571b8ad5bd048d3f3627578391",
+      "mode": "100644",
+      "bytes": 650
+    },
+    {
+      "path": "segmentation/configs/_base_/models/upernet_rdnet.py",
+      "sha": "261b0d1961cae4006a792af00ad59a3d51b4fa67",
+      "mode": "100644",
+      "bytes": 1106
+    },
+    {
+      "path": "segmentation/configs/_base_/schedules/schedule_160k.py",
+      "sha": "33e89579135aa4824a9ccbe8aa4bed198656fa75",
+      "mode": "100644",
+      "bytes": 512
+    },
+    {
+      "path": "segmentation/configs/rdnet/rdnet_base.py",
+      "sha": "3e6d44ee57ab4b7bfca51affca35cb1bfa1d085a",
+      "mode": "100644",
+      "bytes": 1482
+    },
+    {
+      "path": "segmentation/configs/rdnet/rdnet_small.py",
+      "sha": "3de04cba759d3d468fbc3906dfa96faadf994a05",
+      "mode": "100644",
+      "bytes": 1481
+    },
+    {
+      "path": "segmentation/configs/rdnet/rdnet_tiny.py",
+      "sha": "a58e76b5264cfe59e40e370dd2e6a173d3612b85",
+      "mode": "100644",
+      "bytes": 1479
+    },
+    {
+      "path": "segmentation/test.py",
+      "sha": "3d5da6aee70ecd9a6f6114ad497cf18c815890b8",
+      "mode": "100644",
+      "bytes": 12113
+    },
+    {
+      "path": "segmentation/train.py",
+      "sha": "5f623339a490e24873db12103756ffdfb590ec67",
+      "mode": "100644",
+      "bytes": 9091
+    },
+    {
+      "path": "train.py",
+      "sha": "9db46906e216e899b346fa739ff17adf6a28a7cf",
+      "mode": "100644",
+      "bytes": 49910
+    },
+    {
+      "path": "train_configs/rdnet.yaml",
+      "sha": "cdfd03bdb8d7bf1c02122cbb4d6b72206fa165e8",
+      "mode": "100644",
+      "bytes": 1807
+    },
+    {
+      "path": "train_configs/rdnet_finetune.yaml",
+      "sha": "86479524431d763ea1190a0dae6c1701f65f1670",
+      "mode": "100644",
+      "bytes": 1811
+    },
+    {
+      "path": "validate.py",
+      "sha": "8425faf5de41f7e1930a5a0ceb02a5c4a45c00cc",
+      "mode": "100644",
+      "bytes": 20167
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
