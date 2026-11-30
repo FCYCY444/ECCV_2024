@@ -1,0 +1,6 @@
+Original source: https://github.com/mit-han-lab/sparserefine
+Resolved source: https://github.com/mit-han-lab/sparserefine
+Imported upstream SHA: 8bf3f4b8e78a510b65e923d65a26f38b8f5589e1
+Branch: master
+Scope: all tracked files
+Snapshot checked on: 2026-11-30

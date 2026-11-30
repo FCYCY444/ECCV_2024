@@ -1,0 +1,462 @@
+{
+  "folder": "sparserefine",
+  "repo": "mit-han-lab/sparserefine",
+  "resolved_repo": "mit-han-lab/sparserefine",
+  "status": "imported",
+  "upstream_commit": "8bf3f4b8e78a510b65e923d65a26f38b8f5589e1",
+  "ref": "master",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "db433ea253ae6bc339b91ce1c0b8fc67ac6f44e154c511a6066336a43c645efd",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 73,
+  "code_file_count": 39,
+  "source_bytes": 2460082,
+  "example_file": "scripts/train.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".dockerignore",
+      "sha": "62c98ed44d2713088812f7dead89ea1b5bab6e22",
+      "mode": "100644",
+      "bytes": 10
+    },
+    {
+      "path": ".flake8",
+      "sha": "77404ae71169b9b9c1bf0e44df63335dad43de4c",
+      "mode": "100644",
+      "bytes": 196
+    },
+    {
+      "path": ".gitignore",
+      "sha": "2bc581e0caf42e79a84d073ea5b99338943a0826",
+      "mode": "100644",
+      "bytes": 281
+    },
+    {
+      "path": "Dockerfile",
+      "sha": "b12f59d239b57a85179e3944b516abb1fdc56041",
+      "mode": "100644",
+      "bytes": 177
+    },
+    {
+      "path": "LICENSE",
+      "sha": "5b2c9650f969fcedf302458ede198c2f6d45c7fa",
+      "mode": "100644",
+      "bytes": 1068
+    },
+    {
+      "path": "README.md",
+      "sha": "89285becccd8881099a608b33173d8ec2a6686ee",
+      "mode": "100644",
+      "bytes": 3555
+    },
+    {
+      "path": "configs/callbacks/checkpoints.yaml",
+      "sha": "303fb239b01ea3f1b18dcdfe82177338a2c9f5d9",
+      "mode": "100644",
+      "bytes": 343
+    },
+    {
+      "path": "configs/callbacks/default.yaml",
+      "sha": "eb0e1f5e3db2c296c0546c68f8884efe23e0e475",
+      "mode": "100644",
+      "bytes": 39
+    },
+    {
+      "path": "configs/callbacks/monitors.yaml",
+      "sha": "74ad90f05c522eca9bb57eb9010c230b8e715f80",
+      "mode": "100644",
+      "bytes": 98
+    },
+    {
+      "path": "configs/data/cityscapes.yaml",
+      "sha": "c5d73180120d64bf2d334a9a14f24fc15b270c5e",
+      "mode": "100644",
+      "bytes": 626
+    },
+    {
+      "path": "configs/default.yaml",
+      "sha": "651a8bc5cd8e99e588025a4ea48e0217445092ce",
+      "mode": "100644",
+      "bytes": 341
+    },
+    {
+      "path": "configs/experiment/cityscapes_hrnet48.yaml",
+      "sha": "30f5655c1081e352abc8c09389b0f980a5d2da91",
+      "mode": "100644",
+      "bytes": 312
+    },
+    {
+      "path": "configs/experiment/cityscapes_mask2former_swinl.yaml",
+      "sha": "6c9b6b0dc57641b1dd9e2171d4e6d3d260bc5309",
+      "mode": "100644",
+      "bytes": 323
+    },
+    {
+      "path": "configs/experiment/cityscapes_mask2former_swint.yaml",
+      "sha": "8174f649e45df9b79d6d73a91a7d89f6444ea3ae",
+      "mode": "100644",
+      "bytes": 322
+    },
+    {
+      "path": "configs/experiment/cityscapes_segformer_b5.yaml",
+      "sha": "5c21c4d131925735d63381c517c76c2eaf6e4ad6",
+      "mode": "100644",
+      "bytes": 332
+    },
+    {
+      "path": "configs/experiment/cityscapes_segnextl.yaml",
+      "sha": "7ff63db270f2103e42ce6d9891c3ddb98722a72e",
+      "mode": "100644",
+      "bytes": 337
+    },
+    {
+      "path": "configs/loggers/csv.yaml",
+      "sha": "8ab2e6be453fed1a07748880cef2bfb1a8f6ff1e",
+      "mode": "100644",
+      "bytes": 119
+    },
+    {
+      "path": "configs/loggers/default.yaml",
+      "sha": "50b26e74fded98e0ab1ea61de401e33abb5a111a",
+      "mode": "100644",
+      "bytes": 44
+    },
+    {
+      "path": "configs/loggers/tensorboard.yaml",
+      "sha": "6f454349ace8ede7a40c542d800ff20c340daeb9",
+      "mode": "100644",
+      "bytes": 143
+    },
+    {
+      "path": "configs/loggers/wandb.yaml",
+      "sha": "8a1d4049067d3b62e43a567e989aa136db445a8f",
+      "mode": "100644",
+      "bytes": 122
+    },
+    {
+      "path": "configs/losses/default.yaml",
+      "sha": "8714e37a8e15e159984a34dc507dfddf7e1a1421",
+      "mode": "100644",
+      "bytes": 18
+    },
+    {
+      "path": "configs/losses/dice.yaml",
+      "sha": "01e9f04e61ed112c2082037c31e6b3ba5a68fe1f",
+      "mode": "100644",
+      "bytes": 317
+    },
+    {
+      "path": "configs/losses/xent.yaml",
+      "sha": "d847d6e3962a79b38af6049bc867b7db5db6fe8a",
+      "mode": "100644",
+      "bytes": 333
+    },
+    {
+      "path": "configs/metrics/default.yaml",
+      "sha": "f7ce100fc99f2af52137cb261ef5455eb5cabc2f",
+      "mode": "100644",
+      "bytes": 27
+    },
+    {
+      "path": "configs/metrics/macc.yaml",
+      "sha": "601e370979f6d67cf7acf655fb018e597fda40fc",
+      "mode": "100644",
+      "bytes": 436
+    },
+    {
+      "path": "configs/metrics/miou.yaml",
+      "sha": "b30d5ce6f74602a9de39d783a3fa05bd685d261c",
+      "mode": "100644",
+      "bytes": 1108
+    },
+    {
+      "path": "configs/model/default.yaml",
+      "sha": "c2d306ac2238bc7f07ece86410d430bbd4ff66bd",
+      "mode": "100644",
+      "bytes": 600
+    },
+    {
+      "path": "configs/optimizer/adamw.yaml",
+      "sha": "de9a7df569c1f1e045069a0df062b2334fef6231",
+      "mode": "100644",
+      "bytes": 54
+    },
+    {
+      "path": "configs/scheduler/cosine.yaml",
+      "sha": "1186106e83595b197e0b7169e5ac3807bc73a4c8",
+      "mode": "100644",
+      "bytes": 82
+    },
+    {
+      "path": "configs/trainer/default.yaml",
+      "sha": "e7e4fac1b02835709b00b7282f4008db351817df",
+      "mode": "100644",
+      "bytes": 88
+    },
+    {
+      "path": "figures/overview.png",
+      "sha": "fb70e81a2b493f9bc640f3304cf5c6ddbb735026",
+      "mode": "100644",
+      "bytes": 737763
+    },
+    {
+      "path": "figures/vis.png",
+      "sha": "f5214ccb82e8113803947888d3af95692d596e84",
+      "mode": "100644",
+      "bytes": 1655395
+    },
+    {
+      "path": "pyproject.toml",
+      "sha": "dd36e49848548fd6807688d20329ab32e643ed4d",
+      "mode": "100644",
+      "bytes": 214
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "e858782ea0e4b6c6854e87b919dd53a9683dfc35",
+      "mode": "100644",
+      "bytes": 134
+    },
+    {
+      "path": "run.sh",
+      "sha": "1c67f8d3b4bfd0ff239c4a559c0e37de8c63be10",
+      "mode": "100755",
+      "bytes": 441
+    },
+    {
+      "path": "scripts/train.py",
+      "sha": "8a84cfd5dfa2abfa80503cba50c4bc3ef3024061",
+      "mode": "100644",
+      "bytes": 678
+    },
+    {
+      "path": "sparserefine/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "sparserefine/datasets/__init__.py",
+      "sha": "47c33c6b2fffc757c3e87092c2e1cd07ec3ec295",
+      "mode": "100644",
+      "bytes": 26
+    },
+    {
+      "path": "sparserefine/datasets/cityscapes.py",
+      "sha": "2de717e8cf3a05e618eb7eae2e3f9f686f02814c",
+      "mode": "100644",
+      "bytes": 2978
+    },
+    {
+      "path": "sparserefine/datasets/utils.py",
+      "sha": "15e39600b60ce21003e97a74995382d034ffee1e",
+      "mode": "100644",
+      "bytes": 19409
+    },
+    {
+      "path": "sparserefine/losses/__init__.py",
+      "sha": "08d30d84bec4758c8a1aebd55f0089f2a12c6472",
+      "mode": "100644",
+      "bytes": 66
+    },
+    {
+      "path": "sparserefine/losses/collection.py",
+      "sha": "f1ca615f4a0a6ca4e403ca2d509b460deffe3f5d",
+      "mode": "100644",
+      "bytes": 625
+    },
+    {
+      "path": "sparserefine/losses/dice.py",
+      "sha": "e74d6e42116bb7e12bd33fc90f4d56f284ce49b4",
+      "mode": "100644",
+      "bytes": 1125
+    },
+    {
+      "path": "sparserefine/losses/xent.py",
+      "sha": "cd18fd6aef78840b4d5cf01e95060bbe8241aee8",
+      "mode": "100644",
+      "bytes": 514
+    },
+    {
+      "path": "sparserefine/metrics/__init__.py",
+      "sha": "303ec79aa4e3a8df318d458a5b6cdae53faf030b",
+      "mode": "100644",
+      "bytes": 46
+    },
+    {
+      "path": "sparserefine/metrics/accuracy.py",
+      "sha": "7970be1d955cb6e78f6a05faf19b9127e078a872",
+      "mode": "100644",
+      "bytes": 1081
+    },
+    {
+      "path": "sparserefine/metrics/jaccard.py",
+      "sha": "e8ab724df5549a3094f6c3248208d1158b67d4d6",
+      "mode": "100644",
+      "bytes": 1302
+    },
+    {
+      "path": "sparserefine/models/__init__.py",
+      "sha": "5e9339fcda8e883e71072b8cc692742fb39ea793",
+      "mode": "100644",
+      "bytes": 23
+    },
+    {
+      "path": "sparserefine/models/backbones/__init__.py",
+      "sha": "6a31409fd1559773a6786357d6b9aa4316638864",
+      "mode": "100644",
+      "bytes": 22
+    },
+    {
+      "path": "sparserefine/models/backbones/ts_tables.py",
+      "sha": "32bcef0f5b47e5568eac9e7fef20763fc9837df7",
+      "mode": "100644",
+      "bytes": 2007
+    },
+    {
+      "path": "sparserefine/models/backbones/ts_unet.py",
+      "sha": "b61aaa75a83cd4e2b16f419f041eba2c39cdd982",
+      "mode": "100644",
+      "bytes": 3689
+    },
+    {
+      "path": "sparserefine/models/backbones/wrapper/__init__.py",
+      "sha": "e5cfc0e03ee81f65fa38ec19864d19a9314e4674",
+      "mode": "100644",
+      "bytes": 49
+    },
+    {
+      "path": "sparserefine/models/backbones/wrapper/functional/__init__.py",
+      "sha": "b369e0b9739429415509835a473736afe4b6bd98",
+      "mode": "100644",
+      "bytes": 84
+    },
+    {
+      "path": "sparserefine/models/backbones/wrapper/functional/activation.py",
+      "sha": "31a10e674da8af42d2b704c1e5b38c17097c4408",
+      "mode": "100644",
+      "bytes": 468
+    },
+    {
+      "path": "sparserefine/models/backbones/wrapper/functional/cat.py",
+      "sha": "ca97c20c30a88c2ec60e0a3385b1d8b6b81fb6a4",
+      "mode": "100644",
+      "bytes": 964
+    },
+    {
+      "path": "sparserefine/models/backbones/wrapper/functional/conv.py",
+      "sha": "f0988ac61b5652b470971b455a1c15e7d38e52fe",
+      "mode": "100644",
+      "bytes": 2103
+    },
+    {
+      "path": "sparserefine/models/backbones/wrapper/functional/minkowski.py",
+      "sha": "b62fb406752ff8023d8f73649d2256085cba6f04",
+      "mode": "100644",
+      "bytes": 3930
+    },
+    {
+      "path": "sparserefine/models/backbones/wrapper/functional/norm.py",
+      "sha": "6a9cabec246219e0a88d97c7253a94a3375164f5",
+      "mode": "100644",
+      "bytes": 728
+    },
+    {
+      "path": "sparserefine/models/backbones/wrapper/wrapper.py",
+      "sha": "b792b68b6e6e18918195795c041769dd636dfdb1",
+      "mode": "100644",
+      "bytes": 1458
+    },
+    {
+      "path": "sparserefine/models/ensemblers/__init__.py",
+      "sha": "115a9e6cdb5f2d87b2f6ccf9845bfb995e68b5a0",
+      "mode": "100644",
+      "bytes": 44
+    },
+    {
+      "path": "sparserefine/models/ensemblers/entropy.py",
+      "sha": "3c453a10847203738df1e9fd02dcae2c6438092b",
+      "mode": "100644",
+      "bytes": 464
+    },
+    {
+      "path": "sparserefine/models/ensemblers/gated.py",
+      "sha": "d4df24b797f3852cabacbb763ca9959133026497",
+      "mode": "100644",
+      "bytes": 1070
+    },
+    {
+      "path": "sparserefine/models/featurizers/__init__.py",
+      "sha": "e96b838ed753a146dd7652c2924fd63ab0524c26",
+      "mode": "100644",
+      "bytes": 25
+    },
+    {
+      "path": "sparserefine/models/featurizers/ts_sparse.py",
+      "sha": "22dc55fed03bf72ab5f2e4adfde0345fd78faf14",
+      "mode": "100644",
+      "bytes": 1586
+    },
+    {
+      "path": "sparserefine/models/refiner.py",
+      "sha": "b6bf81df991b82e05093e1749dbabe8fc72e54e4",
+      "mode": "100644",
+      "bytes": 1312
+    },
+    {
+      "path": "sparserefine/models/selectors/__init__.py",
+      "sha": "9b177098ada7630ec0945206580b5256df1cdc3a",
+      "mode": "100644",
+      "bytes": 55
+    },
+    {
+      "path": "sparserefine/models/selectors/entropy.py",
+      "sha": "57025a270d5e2a9cc0e0a0b55e5affa0df089022",
+      "mode": "100644",
+      "bytes": 480
+    },
+    {
+      "path": "sparserefine/models/selectors/learnableSelector.py",
+      "sha": "2692039f2a00714b6ad22b80c1e77e2be8107b84",
+      "mode": "100644",
+      "bytes": 1363
+    },
+    {
+      "path": "sparserefine/utils/__init__.py",
+      "sha": "9351f1e284cd6ab7910f157d3571367be894fcf3",
+      "mode": "100644",
+      "bytes": 52
+    },
+    {
+      "path": "sparserefine/utils/instantiators.py",
+      "sha": "351633b7e7a89a38bb466a22530757723ee80c4d",
+      "mode": "100644",
+      "bytes": 1285
+    },
+    {
+      "path": "sparserefine/utils/modules/__init__.py",
+      "sha": "5d7af11b13142d70bc74b0384fc354ea93205f17",
+      "mode": "100644",
+      "bytes": 41
+    },
+    {
+      "path": "sparserefine/utils/modules/data.py",
+      "sha": "83d5d2e78f34657aa6953ed54a93aff11c86413b",
+      "mode": "100644",
+      "bytes": 462
+    },
+    {
+      "path": "sparserefine/utils/modules/model.py",
+      "sha": "bfab8210b4ebdd94b4dc73fcb82c1cf35aeb0c5d",
+      "mode": "100644",
+      "bytes": 2670
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
