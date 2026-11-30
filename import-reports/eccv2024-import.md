@@ -2,9 +2,9 @@
 
 核查日期：2026-11-30。
 
-已导入 **53** 个实际源码快照；**39** 个项目仅保留来源链接；**1** 个导入失败。
+已导入 **54** 个实际源码快照；**39** 个项目仅保留来源链接；**0** 个导入失败。
 
-已复制 **19,783** 个上游文件，其中 **14,121** 个代码文件；省略 **20** 个文件或子模块项。生成的来源说明和提交记录不计入这些数字。
+已复制 **19,894** 个上游文件，其中 **14,202** 个代码文件；省略 **20** 个文件或子模块项。生成的来源说明和提交记录不计入这些数字。
 
 代码文件按源码、脚本和 notebook 扩展名统计；上游文件总数包含原有 README、许可证、配置等。
 
@@ -64,7 +64,7 @@
 | [SyncOOD](eccv2024-results/SyncOOD.json) | 已导入 | 140 | 99 | `7704e5f9163290c4f85e8d0af4d0e37f27ce98f1` |
 | [MOD-UV](eccv2024-results/MOD-UV.json) | 已导入 | 36 | 17 | `8c45106e1a12e500e4b12763a8254b50262506bc` |
 | [Plain-Det](eccv2024-results/Plain-Det.json) | 已导入 | 1083 | 740 | `ca4bda1e51d99d1ef07230ed1616fd4c377f1a9e` |
-| [google-research](eccv2024-results/google-research.json) | 失败 | 0 | 0 | Unsafe or unmerged upstream path: 'bigger_better_faster/scores/RR2_BBF+\\gamma=0.99.csv' |
+| [google-research](eccv2024-results/google-research.json) | 已导入 | 111 | 81 | `215d34f3e54ac2151a866002fdbe6243a6a04631` |
 | [GenVal](eccv2024-results/GenVal.json) | 仅链接 | 0 | 0 | 指定分支根目录及 README 未发现覆盖 GenVal 自有代码的再分发许可。ControlNet、Grounded-Segment-Anything、relis 等子目录带有其各自第三方许可；relis/LICENSE.txt 明确为 Naver Relis 的 CC BY-NC-SA 4.0 及例外，不能扩展为整个 GenVal 仓库的许可。 |
 | [AGLU](eccv2024-results/AGLU.json) | 仅链接 | 0 | 0 | 根目录及 README、classification/README.md 均未发现项目级再分发许可。mmdetection_v3.2/LICENSE 为 Copyright 2018–2023 OpenMMLab Apache-2.0，只能确认该组件，不能覆盖 AGLU 自有分类实现。 |
 | [rdnet](eccv2024-results/rdnet.json) | 已导入 | 47 | 28 | `6739093bf0af0ec53af163ff15e91d46d66dbe9e` |

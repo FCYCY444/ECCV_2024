@@ -6,9 +6,9 @@
 
 ## 当前状态（2026-11-30）
 
-已导入 **53** 个实际源码快照；**39** 个项目仅保留来源链接；**1** 个导入失败。
+已导入 **54** 个实际源码快照；**39** 个项目仅保留来源链接；**0** 个导入失败。
 
-仓库已保存 **19,783** 个上游文件，其中 **14,121** 个代码文件。此前只有来源索引的状态已按下表和导入报告更新。
+仓库已保存 **19,894** 个上游文件，其中 **14,202** 个代码文件。此前只有来源索引的状态已按下表和导入报告更新。
 
 - [完整导入报告](import-reports/eccv2024-import.md)
 - [项目清单与状态 CSV](projects.csv)
@@ -23,10 +23,6 @@
 - [yolov9/benchmarks.py](yolov9/benchmarks.py)
 - [sparserefine/scripts/train.py](sparserefine/scripts/train.py)
 - [CGRSeg/setup.py](CGRSeg/setup.py)
-
-## 仍未完成的导入
-
-- `google-research`：Unsafe or unmerged upstream path: 'bigger_better_faster/scores/RR2_BBF+\\gamma=0.99.csv'
 
 ## 保存方式
 
