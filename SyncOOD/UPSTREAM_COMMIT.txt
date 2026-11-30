@@ -1,0 +1,6 @@
+Original source: https://github.com/CVMI-Lab/SyncOOD
+Resolved source: https://github.com/CVMI-Lab/SyncOOD
+Imported upstream SHA: 7704e5f9163290c4f85e8d0af4d0e37f27ce98f1
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30

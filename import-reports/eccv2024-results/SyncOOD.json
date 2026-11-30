@@ -1,0 +1,864 @@
+{
+  "folder": "SyncOOD",
+  "repo": "CVMI-Lab/SyncOOD",
+  "resolved_repo": "CVMI-Lab/SyncOOD",
+  "status": "imported",
+  "upstream_commit": "7704e5f9163290c4f85e8d0af4d0e37f27ce98f1",
+  "ref": "main",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "548631917cffee1a71136095b58285b7f86e3ec1d6cd018373bfb9f1994f2be7",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 140,
+  "code_file_count": 99,
+  "source_bytes": 8137311,
+  "example_file": "OOD_OBJ_DET/interface.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "OOD_OBJ_DET/.DS_Store",
+      "sha": "d3ce7a4846d3b5e2c8b4d997e1e7d62b682072f9",
+      "mode": "100644",
+      "bytes": 6148
+    },
+    {
+      "path": "OOD_OBJ_DET/core/__init__.py",
+      "sha": "737521cb0a5c563c3899c5702ca45d487d45f379",
+      "mode": "100644",
+      "bytes": 625
+    },
+    {
+      "path": "OOD_OBJ_DET/core/datasets/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "OOD_OBJ_DET/core/datasets/convert_openimages_odd_to_coco.py",
+      "sha": "b55d5c34a002e7feb1c5e9ae648e4c483b670c9e",
+      "mode": "100644",
+      "bytes": 8433
+    },
+    {
+      "path": "OOD_OBJ_DET/core/datasets/convert_openimages_to_coco.py",
+      "sha": "84175e2e3ec59639ff6d9a4af26778a8ddfeb20a",
+      "mode": "100644",
+      "bytes": 10246
+    },
+    {
+      "path": "OOD_OBJ_DET/core/datasets/convert_openimages_to_coco_oe.py",
+      "sha": "3aeebc73478368287708edd12a01e8962e796866",
+      "mode": "100644",
+      "bytes": 10412
+    },
+    {
+      "path": "OOD_OBJ_DET/core/datasets/convert_voc_to_coco.py",
+      "sha": "1def2009a167f4c6a0ab26b9e303ba0955666206",
+      "mode": "100644",
+      "bytes": 8032
+    },
+    {
+      "path": "OOD_OBJ_DET/core/datasets/convert_voc_to_coco_id.py",
+      "sha": "88faf16fe3a9480689c4f19b4f0a832d8e252a79",
+      "mode": "100644",
+      "bytes": 9970
+    },
+    {
+      "path": "OOD_OBJ_DET/core/datasets/convert_voc_to_coco_ood.py",
+      "sha": "6b1873b16e338c6c4baf11a9cc6fa926c351d497",
+      "mode": "100644",
+      "bytes": 9978
+    },
+    {
+      "path": "OOD_OBJ_DET/core/datasets/generate_coco_corrupted_dataset.py",
+      "sha": "d4bb84ea5eaca3e1c0f377bfdbe5e3e85e85eb9f",
+      "mode": "100644",
+      "bytes": 4086
+    },
+    {
+      "path": "OOD_OBJ_DET/core/datasets/metadata.py",
+      "sha": "76d14a550155538b122fa2083258b2a21df3cb64",
+      "mode": "100644",
+      "bytes": 7537
+    },
+    {
+      "path": "OOD_OBJ_DET/core/datasets/process_coco_ood.py",
+      "sha": "3252ee79f40f1146d4a20223a2e954cb4f62cc59",
+      "mode": "100644",
+      "bytes": 3735
+    },
+    {
+      "path": "OOD_OBJ_DET/core/datasets/process_coco_ood_train.py",
+      "sha": "31616519a69eb68c5e85d84898e68dae585b3f57",
+      "mode": "100644",
+      "bytes": 3741
+    },
+    {
+      "path": "OOD_OBJ_DET/core/datasets/process_coco_ood_wrt_bdd.py",
+      "sha": "442e55838feb2346142239d6539f856442cc5e1a",
+      "mode": "100644",
+      "bytes": 3644
+    },
+    {
+      "path": "OOD_OBJ_DET/core/datasets/process_voc.py",
+      "sha": "a41b232fc3e1258ab302c3778ee775b69950a9e9",
+      "mode": "100644",
+      "bytes": 1183
+    },
+    {
+      "path": "OOD_OBJ_DET/core/datasets/process_voc_id.py",
+      "sha": "ca81b0537f4dbf346302de0f79af39ddc9e70c5d",
+      "mode": "100644",
+      "bytes": 1350
+    },
+    {
+      "path": "OOD_OBJ_DET/core/datasets/process_voc_ood.py",
+      "sha": "4933979ab694550004746c95b27c0a2336d20634",
+      "mode": "100644",
+      "bytes": 1356
+    },
+    {
+      "path": "OOD_OBJ_DET/core/datasets/setup_datasets.py",
+      "sha": "75d95a8478ddacbdb4211717a042b371a6c34b38",
+      "mode": "100644",
+      "bytes": 10667
+    },
+    {
+      "path": "OOD_OBJ_DET/core/detr_args.py",
+      "sha": "a88c29b224f58150a45d95f15118f1c9066339dd",
+      "mode": "100644",
+      "bytes": 8650
+    },
+    {
+      "path": "OOD_OBJ_DET/core/evaluation_tools/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "OOD_OBJ_DET/core/evaluation_tools/evaluation_utils.py",
+      "sha": "87015bb16a2fe1422ee12c177a11b7a178cc2679",
+      "mode": "100644",
+      "bytes": 33478
+    },
+    {
+      "path": "OOD_OBJ_DET/core/evaluation_tools/scoring_rules.py",
+      "sha": "5c2e03fffa8ca8a0180fbb71dc3100ca7d395e8e",
+      "mode": "100644",
+      "bytes": 9718
+    },
+    {
+      "path": "OOD_OBJ_DET/core/setup.py",
+      "sha": "43c94587d280a2681f8abf4b7ce77ccd93bbf717",
+      "mode": "100644",
+      "bytes": 9349
+    },
+    {
+      "path": "OOD_OBJ_DET/core/visualization_tools/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "OOD_OBJ_DET/core/visualization_tools/probabilistic_visualizer.py",
+      "sha": "190feee0de4c6b63cf70997f8d9560abafb34b5d",
+      "mode": "100644",
+      "bytes": 16564
+    },
+    {
+      "path": "OOD_OBJ_DET/core/visualization_tools/results_processing_tools.py",
+      "sha": "346d0abad8dd559fc6b0eb53d621224206c412dc",
+      "mode": "100644",
+      "bytes": 30017
+    },
+    {
+      "path": "OOD_OBJ_DET/data/BDD-Detection/faster-rcnn/regnetx_vanilla/random_seed_0/config.yaml",
+      "sha": "97de70120f32e123ac75c3505f3be1c21825e63f",
+      "mode": "100644",
+      "bytes": 6518
+    },
+    {
+      "path": "OOD_OBJ_DET/data/BDD-Detection/faster-rcnn/regnetx_vanilla/random_seed_0/last_checkpoint",
+      "sha": "1b9740bf4925fcc0e9224ab97d957bccc65652c0",
+      "mode": "100644",
+      "bytes": 16
+    },
+    {
+      "path": "OOD_OBJ_DET/data/BDD-Detection/faster-rcnn/regnetx_vanilla/random_seed_0/regnetx_vanilla.yaml",
+      "sha": "59fbad0e576b35a62ea96b47266218ff4fee79e1",
+      "mode": "100644",
+      "bytes": 897
+    },
+    {
+      "path": "OOD_OBJ_DET/data/BDD-Detection/faster-rcnn/vanilla/random_seed_0/config.yaml",
+      "sha": "17f848c38c11205e2446e58d1f31b34837f13d85",
+      "mode": "100644",
+      "bytes": 6531
+    },
+    {
+      "path": "OOD_OBJ_DET/data/BDD-Detection/faster-rcnn/vanilla/random_seed_0/last_checkpoint",
+      "sha": "1b9740bf4925fcc0e9224ab97d957bccc65652c0",
+      "mode": "100644",
+      "bytes": 16
+    },
+    {
+      "path": "OOD_OBJ_DET/data/BDD-Detection/faster-rcnn/vanilla/random_seed_0/vanilla.yaml",
+      "sha": "3aeabc09439b6a32441bd3ef407197b4db2ac07f",
+      "mode": "100644",
+      "bytes": 761
+    },
+    {
+      "path": "OOD_OBJ_DET/data/VOC-Detection/faster-rcnn/regnetx_vanilla/random_seed_0/config.yaml",
+      "sha": "9a6192356100a90fb694b432fe4a7e5d1ac226d6",
+      "mode": "100644",
+      "bytes": 6518
+    },
+    {
+      "path": "OOD_OBJ_DET/data/VOC-Detection/faster-rcnn/regnetx_vanilla/random_seed_0/last_checkpoint",
+      "sha": "1b9740bf4925fcc0e9224ab97d957bccc65652c0",
+      "mode": "100644",
+      "bytes": 16
+    },
+    {
+      "path": "OOD_OBJ_DET/data/VOC-Detection/faster-rcnn/regnetx_vanilla/random_seed_0/regnetx_vanilla.yaml",
+      "sha": "b41fcca40545f2557b47a3815c25877f23cfa909",
+      "mode": "100644",
+      "bytes": 737
+    },
+    {
+      "path": "OOD_OBJ_DET/data/VOC-Detection/faster-rcnn/vanilla/random_seed_0/config.yaml",
+      "sha": "a644458680101cdb8fde5dcbd6c0dc565ade9861",
+      "mode": "100644",
+      "bytes": 6531
+    },
+    {
+      "path": "OOD_OBJ_DET/data/VOC-Detection/faster-rcnn/vanilla/random_seed_0/last_checkpoint",
+      "sha": "da0e9f9625084ccb67d076aec8818d9f9029d3f3",
+      "mode": "100644",
+      "bytes": 15
+    },
+    {
+      "path": "OOD_OBJ_DET/data/VOC-Detection/faster-rcnn/vanilla/random_seed_0/vanilla.yaml",
+      "sha": "d4698f9d95bf27fc5d944599fad413813ffb536a",
+      "mode": "100644",
+      "bytes": 761
+    },
+    {
+      "path": "OOD_OBJ_DET/evaluation.sh",
+      "sha": "bbd79c63bdb3e6410c0d8a38b6ea95ff2261ed91",
+      "mode": "100644",
+      "bytes": 128
+    },
+    {
+      "path": "OOD_OBJ_DET/feature_extraction_id.sh",
+      "sha": "653f622cce1f4c678802afae19313a4d2b944b77",
+      "mode": "100644",
+      "bytes": 119
+    },
+    {
+      "path": "OOD_OBJ_DET/feature_extraction_ood.sh",
+      "sha": "b4f92a4983da9c4bf7b745e74734412842fe7bdf",
+      "mode": "100644",
+      "bytes": 119
+    },
+    {
+      "path": "OOD_OBJ_DET/inference/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "OOD_OBJ_DET/inference/image_corruptions.py",
+      "sha": "cccb2d9c6dcb2dc0530441d07ef2b5f646f2d5f7",
+      "mode": "100644",
+      "bytes": 16125
+    },
+    {
+      "path": "OOD_OBJ_DET/inference/inference_core.py",
+      "sha": "755378ca63592c66ba25ae914dd3f87f3d8f5be3",
+      "mode": "100644",
+      "bytes": 6190
+    },
+    {
+      "path": "OOD_OBJ_DET/inference/inference_utils.py",
+      "sha": "379521bf866f9ca241122dfcba06bd11cc183074",
+      "mode": "100644",
+      "bytes": 27039
+    },
+    {
+      "path": "OOD_OBJ_DET/inference/rcnn_predictor.py",
+      "sha": "a1001a7cafb25c3647a14e14bc83c11a36cb1e18",
+      "mode": "100644",
+      "bytes": 17799
+    },
+    {
+      "path": "OOD_OBJ_DET/inference/retinanet_predictor.py",
+      "sha": "8b9b7fba9bc670ec30ff69b57f37176d4507e9d3",
+      "mode": "100644",
+      "bytes": 23736
+    },
+    {
+      "path": "OOD_OBJ_DET/interface.py",
+      "sha": "5576cfd81bafde17d71686817efdd1f9688bd5e6",
+      "mode": "100644",
+      "bytes": 1259
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/.DS_Store",
+      "sha": "e25d9fff9bd14db8e69bd3e97b742d0a5ed2e93e",
+      "mode": "100644",
+      "bytes": 6148
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/__pycache__/default_args.cpython-311.pyc",
+      "sha": "3f163879f9e2579bb7339e4e06e46074e48e6001",
+      "mode": "100644",
+      "bytes": 11551
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/__init__.py",
+      "sha": "11457e5176fe4352433c69fe277e429f395c82ef",
+      "mode": "100644",
+      "bytes": 4849
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/backbone.py",
+      "sha": "8cb22337c7e3814e310ab5253acbd6a30c70f71f",
+      "mode": "100644",
+      "bytes": 7681
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/def_matcher.py",
+      "sha": "b19fed060117a7eff2c1b3bb87652ab57fd1e06d",
+      "mode": "100644",
+      "bytes": 4966
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/deformable_detr.py",
+      "sha": "93969256e367addf624883b73988430dd2e7181b",
+      "mode": "100644",
+      "bytes": 36305
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/deformable_transformer.py",
+      "sha": "6739874a96c06269cb6b3abfc22c97757e1b3f37",
+      "mode": "100644",
+      "bytes": 17652
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/detr.py",
+      "sha": "c67bf6cd0c0a60c7c83ab6fe6e8987c75f25b10b",
+      "mode": "100644",
+      "bytes": 16262
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/detr_matcher.py",
+      "sha": "897a3536dddc9f12dfa36ce790fa8c6a9b1c9dea",
+      "mode": "100644",
+      "bytes": 4181
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/hyper_uniform.py",
+      "sha": "775802d85bbfc33f092c9a65773238f2da95d7c1",
+      "mode": "100644",
+      "bytes": 1616
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/hyperspherical_uniform.py",
+      "sha": "874189c527b69e295e2f3a3d44a5459eef407890",
+      "mode": "100644",
+      "bytes": 1617
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/ive.py",
+      "sha": "482da58c05f9008486eb2d669bb35b0aaf7ea937",
+      "mode": "100644",
+      "bytes": 2204
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/ops/functions/__init__.py",
+      "sha": "8a2197bda3199aa32cafc5b9d396479609853dd2",
+      "mode": "100644",
+      "bytes": 598
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/ops/functions/__pycache__/__init__.cpython-311.pyc",
+      "sha": "a548edfab135cbe910741e1a9460278de96772d5",
+      "mode": "100644",
+      "bytes": 272
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/ops/functions/__pycache__/ms_deform_attn_func.cpython-311.pyc",
+      "sha": "5e0cb045f7f1e6c8d5a63a41fad8376045afce98",
+      "mode": "100644",
+      "bytes": 4161
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/ops/functions/ms_deform_attn_func.py",
+      "sha": "8c5df8cf5d23aca963eec6c1133c180b37289607",
+      "mode": "100644",
+      "bytes": 3298
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/ops/make.sh",
+      "sha": "106b685722bc6ed70a06bf04309e75e62f73a430",
+      "mode": "100644",
+      "bytes": 593
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/ops/modules/__init__.py",
+      "sha": "f82cb1ad9d634a87b54ba6a71b58a230bcade5fe",
+      "mode": "100644",
+      "bytes": 584
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/ops/modules/__pycache__/__init__.cpython-311.pyc",
+      "sha": "604b4bc785c79d149b0f86295f59a7705c939968",
+      "mode": "100644",
+      "bytes": 257
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/ops/modules/__pycache__/ms_deform_attn.cpython-311.pyc",
+      "sha": "98a68b3a72d190fc840cdd91e29b88ea870049b0",
+      "mode": "100644",
+      "bytes": 9036
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/ops/modules/ms_deform_attn.py",
+      "sha": "663d64a3d2c33f56474b1f01ce7b1162f4966986",
+      "mode": "100644",
+      "bytes": 6270
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/ops/setup.py",
+      "sha": "951d3484b06dbcbbd8fe3b08e6be7c11d48210f5",
+      "mode": "100644",
+      "bytes": 2558
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/ops/src/cpu/ms_deform_attn_cpu.cpp",
+      "sha": "e1bf854de1f3860d20b6fef5c1a17817c268e70a",
+      "mode": "100644",
+      "bytes": 1256
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/ops/src/cpu/ms_deform_attn_cpu.h",
+      "sha": "81b7b58a3d9502bbb684dc84687a526dedf94cae",
+      "mode": "100644",
+      "bytes": 1139
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/ops/src/cuda/ms_deform_attn_cuda.cu",
+      "sha": "d6d583647cce987196d5ad1968a8a365a379e774",
+      "mode": "100644",
+      "bytes": 7316
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/ops/src/cuda/ms_deform_attn_cuda.h",
+      "sha": "c7ae53f99c820ce6193b608ad344550348a0b42c",
+      "mode": "100644",
+      "bytes": 1140
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/ops/src/cuda/ms_deform_im2col_cuda.cuh",
+      "sha": "6bc2acb7aea0eab2e9e91e769a16861e1652c284",
+      "mode": "100644",
+      "bytes": 54694
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/ops/src/ms_deform_attn.h",
+      "sha": "ac0ef2ec25f7d0ee51ca2d807b159ddf85652017",
+      "mode": "100644",
+      "bytes": 1838
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/ops/src/vision.cpp",
+      "sha": "2201f63a51dca16d0b31148ed2c9e8e47ec15bdc",
+      "mode": "100644",
+      "bytes": 799
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/ops/test.py",
+      "sha": "8dbf6d5547d131f01a8c5c28b76557bd27a9334b",
+      "mode": "100644",
+      "bytes": 4087
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/position_encoding.py",
+      "sha": "97edd8136921bb35b27ffb42068ea9c2ad1a33f5",
+      "mode": "100644",
+      "bytes": 3790
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/segmentation.py",
+      "sha": "1fe053b8adec94403799b52ddd0d5272ae14c88d",
+      "mode": "100644",
+      "bytes": 17120
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/swav_resnet50.py",
+      "sha": "d7d2948d1baffc693baeb3fb301e455fbae3c02e",
+      "mode": "100644",
+      "bytes": 11025
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/transformer.py",
+      "sha": "561d5d6b8aeb600a35ed70161e448fa6740047e0",
+      "mode": "100644",
+      "bytes": 12634
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/utils.py",
+      "sha": "af46962819bec9e93d374f9f3b5189ad0582e228",
+      "mode": "100644",
+      "bytes": 224
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/models/vmf.py",
+      "sha": "b2ab22fc250cf188f1a7718bf9f53c5400b9245d",
+      "mode": "100644",
+      "bytes": 4816
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/util/__init__.py",
+      "sha": "4ebdc90b7f3ac2ed5a085066dcf20722b90cbc77",
+      "mode": "100644",
+      "bytes": 506
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/util/__pycache__/__init__.cpython-311.pyc",
+      "sha": "7263fc4dc578ae2905e0830a72f0c732138f769d",
+      "mode": "100644",
+      "bytes": 176
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/util/__pycache__/box_ops.cpython-311.pyc",
+      "sha": "1efc3ef77f6bbcea47d7ae1a54a5e6363d00b173",
+      "mode": "100644",
+      "bytes": 9061
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/util/__pycache__/misc.cpython-311.pyc",
+      "sha": "8e052996bfafd9a4287da3e781a95c9ea28fa53c",
+      "mode": "100644",
+      "bytes": 29812
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/util/box_ops.py",
+      "sha": "455bd8f35d9940503b4b5d83b83afd56e5754063",
+      "mode": "100644",
+      "bytes": 5071
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/util/default_args.py",
+      "sha": "cb487efeb94055d7b95d3ccd6b143d18a9ec1d81",
+      "mode": "100644",
+      "bytes": 8573
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/util/misc.py",
+      "sha": "685eaad5a407b5f210c8025d72466ef7a5f76148",
+      "mode": "100644",
+      "bytes": 16182
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/DETR/util/plot_utils.py",
+      "sha": "d8636f8b734a4dc980b0f5acaf620cca0dd3264a",
+      "mode": "100644",
+      "bytes": 7998
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/Imagelist.py",
+      "sha": "4fc09e624536e6e8db5af0ee1e8ebba020762d88",
+      "mode": "100644",
+      "bytes": 4967
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/modeling_utils.py",
+      "sha": "012fde113c41130fd0b5fb7db7b9f43b1870bcb1",
+      "mode": "100644",
+      "bytes": 1495
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/plain_generalized_rcnn_logistic_gmm.py",
+      "sha": "3fc83cdc5e5f402de57a0f142fcbb2e6c64f2919",
+      "mode": "100644",
+      "bytes": 10753
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/probabilistic_generalized_rcnn.py",
+      "sha": "00b19a63fccb2b591645892f3b152bf332770684",
+      "mode": "100644",
+      "bytes": 43035
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/probabilistic_retinanet.py",
+      "sha": "91474b04c777dc29b9bd1ad6f125dbf5284213dc",
+      "mode": "100644",
+      "bytes": 28495
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/proposal_utils.py",
+      "sha": "91c5c9eff34511d493ee1f3083e841204def168c",
+      "mode": "100644",
+      "bytes": 7784
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/regnet.py",
+      "sha": "2bd8558a1ab7c31005538f24f6f5c3900f30f8df",
+      "mode": "100644",
+      "bytes": 2287
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/regnet_model.py",
+      "sha": "903d60d315eb7b3ee4c8d3035e3dcf03b0688d03",
+      "mode": "100644",
+      "bytes": 16668
+    },
+    {
+      "path": "OOD_OBJ_DET/modeling/roihead_gmm.py",
+      "sha": "ff7a086ad3e42506c69c8e5057e7f5a2ecdff355",
+      "mode": "100644",
+      "bytes": 48704
+    },
+    {
+      "path": "OOD_OBJ_DET/offline_evaluation/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "OOD_OBJ_DET/offline_evaluation/average_metrics_over_iou_thresholds.py",
+      "sha": "608d5f23075f5090431735edf065d7edaad53269",
+      "mode": "100644",
+      "bytes": 7498
+    },
+    {
+      "path": "OOD_OBJ_DET/offline_evaluation/compute_average_precision.py",
+      "sha": "089fec62e4a1db8fbe9d85362b992d43446c3b02",
+      "mode": "100644",
+      "bytes": 5292
+    },
+    {
+      "path": "OOD_OBJ_DET/offline_evaluation/compute_calibration_errors.py",
+      "sha": "83b8900c387d516bbeb7bd2eb4b207bb9b4ff9a8",
+      "mode": "100644",
+      "bytes": 11768
+    },
+    {
+      "path": "OOD_OBJ_DET/offline_evaluation/compute_ood_probabilistic_metrics.py",
+      "sha": "2f2e31ee57e32c757870dbfe019ae829bc4d3b73",
+      "mode": "100644",
+      "bytes": 19073
+    },
+    {
+      "path": "OOD_OBJ_DET/offline_evaluation/compute_probabilistic_metrics.py",
+      "sha": "4cc2ac2eed3332bc2d5c4cdc38f5ba1c95c0b8b4",
+      "mode": "100644",
+      "bytes": 14917
+    },
+    {
+      "path": "OOD_OBJ_DET/scripts/.DS_Store",
+      "sha": "661d7921ba9701d99acf4d31235e083d75636c02",
+      "mode": "100644",
+      "bytes": 6148
+    },
+    {
+      "path": "OOD_OBJ_DET/scripts/DETR.py",
+      "sha": "b54303b35c3c0f31d096c181d41d2297903363ee",
+      "mode": "100644",
+      "bytes": 4907
+    },
+    {
+      "path": "OOD_OBJ_DET/scripts/RCNN.py",
+      "sha": "bd61dfd2126f14ef9db8a22d1607b2e71b2eb0ae",
+      "mode": "100644",
+      "bytes": 1389
+    },
+    {
+      "path": "OOD_OBJ_DET/scripts/eval.py",
+      "sha": "68467d0a0bff823ba9c542b2be11d6d4dbd01604",
+      "mode": "100644",
+      "bytes": 6709
+    },
+    {
+      "path": "OOD_OBJ_DET/scripts/extract.py",
+      "sha": "142ce8afbaac95241eed439a7ad10c9fc1327a3a",
+      "mode": "100644",
+      "bytes": 5271
+    },
+    {
+      "path": "OOD_OBJ_DET/scripts/extract_id.py",
+      "sha": "ccd1a3aa5701b6e33ce29420666eeb18547f8280",
+      "mode": "100644",
+      "bytes": 3557
+    },
+    {
+      "path": "OOD_OBJ_DET/scripts/extract_ood.py",
+      "sha": "19f77a9b23f7c7886054204774006e2ef34648cb",
+      "mode": "100644",
+      "bytes": 3780
+    },
+    {
+      "path": "OOD_OBJ_DET/scripts/shared/datasets.py",
+      "sha": "7969126f6faa0c8b3bd830f6a0ba492a132551e6",
+      "mode": "100644",
+      "bytes": 2878
+    },
+    {
+      "path": "OOD_OBJ_DET/scripts/shared/metaclassifier.py",
+      "sha": "bc24649efe9c51065ca39537eef763a85f77a31e",
+      "mode": "100644",
+      "bytes": 841
+    },
+    {
+      "path": "OOD_OBJ_DET/scripts/shared/metric_utils.py",
+      "sha": "49fdf1b522c6600cd837f188b5b61b1337bcea92",
+      "mode": "100644",
+      "bytes": 8841
+    },
+    {
+      "path": "OOD_OBJ_DET/scripts/shared/tracker.py",
+      "sha": "5fb9239a4273274c69d6d1b88e53927f15646f94",
+      "mode": "100644",
+      "bytes": 1685
+    },
+    {
+      "path": "OOD_OBJ_DET/scripts/train.py",
+      "sha": "f94ac3571c331c9a6e41b1ec26742c9c71d437e8",
+      "mode": "100644",
+      "bytes": 4457
+    },
+    {
+      "path": "OOD_OBJ_DET/train.sh",
+      "sha": "71a767d88a3e3903315e41b2737aa1d5b572504c",
+      "mode": "100644",
+      "bytes": 114
+    },
+    {
+      "path": "README.md",
+      "sha": "8817a04c5d3a216610d72f4d5e275da48edc0bbd",
+      "mode": "100644",
+      "bytes": 13605
+    },
+    {
+      "path": "detection/configs/BDD-Detection/faster-rcnn/vanilla.yaml",
+      "sha": "6bcb39f1ffb5a3539e70722450a1eb7598e2dc40",
+      "mode": "100644",
+      "bytes": 646
+    },
+    {
+      "path": "detection/configs/Base-DETR.yaml",
+      "sha": "e53e29f5a9a396d906fd3bba93da5fbadd91fa81",
+      "mode": "100644",
+      "bytes": 504
+    },
+    {
+      "path": "detection/configs/Base-Inference.yaml",
+      "sha": "f7863b7431f74888bbf9292ec2c00253d1991072",
+      "mode": "100644",
+      "bytes": 10
+    },
+    {
+      "path": "detection/configs/Base-RCNN-FPN.yaml",
+      "sha": "642686d3a582552583e2541f24c3400d4263f99e",
+      "mode": "100644",
+      "bytes": 1342
+    },
+    {
+      "path": "detection/configs/Base-RetinaNet.yaml",
+      "sha": "03aa69cc47187f4163db94fbfc37058dbcf39277",
+      "mode": "100644",
+      "bytes": 526
+    },
+    {
+      "path": "detection/configs/Inference/bayes_od.yaml",
+      "sha": "3db6583200732b0b8b6746bec7931b3efea48b66",
+      "mode": "100644",
+      "bytes": 432
+    },
+    {
+      "path": "detection/configs/Inference/bayes_od_mc_dropout.yaml",
+      "sha": "459df01a8fca3e2815435db1bb25ee559696d3f1",
+      "mode": "100644",
+      "bytes": 550
+    },
+    {
+      "path": "detection/configs/Inference/ensembles_post_nms_mixture_of_gaussians.yaml",
+      "sha": "152eb4a3f2478fe68a18f85bda9650088411811c",
+      "mode": "100644",
+      "bytes": 525
+    },
+    {
+      "path": "detection/configs/Inference/ensembles_pre_nms.yaml",
+      "sha": "a39cc236fb37669906ede268c1c4c3ea580f3195",
+      "mode": "100644",
+      "bytes": 427
+    },
+    {
+      "path": "detection/configs/Inference/mc_dropout_ensembles_post_nms_mixture_of_gaussians.yaml",
+      "sha": "6d5e460929a55321c3b1b9ac7df8720dddbba04e",
+      "mode": "100644",
+      "bytes": 543
+    },
+    {
+      "path": "detection/configs/Inference/mc_dropout_ensembles_pre_nms.yaml",
+      "sha": "99c261d2b46870be3b5ebc33457686daaab05862",
+      "mode": "100644",
+      "bytes": 452
+    },
+    {
+      "path": "detection/configs/Inference/standard_nms.yaml",
+      "sha": "1142429117ac581f9142b3c58652fb49170992ad",
+      "mode": "100644",
+      "bytes": 212
+    },
+    {
+      "path": "detection/configs/VOC-Detection/faster-rcnn/vanilla.yaml",
+      "sha": "8b61edc8205d4fe7b8b097b56b2b533f7f5be27e",
+      "mode": "100644",
+      "bytes": 645
+    },
+    {
+      "path": "pages/figure_main.gif",
+      "sha": "a6171975757c665f0b6eda1e0abc4d127616a82a",
+      "mode": "100644",
+      "bytes": 7149728
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "f6902b1582e6905774b476399954a4c4c005de0b",
+      "mode": "100644",
+      "bytes": 3744
+    },
+    {
+      "path": "requirements.yml",
+      "sha": "3ac594c1638ee6cffe2b2a9960148c4050decff5",
+      "mode": "100644",
+      "bytes": 3930
+    },
+    {
+      "path": "tools/align_ood_info.py",
+      "sha": "fa4ef8c109c7aa950e7ccf7b9da91f5cbdfb06ef",
+      "mode": "100644",
+      "bytes": 2154
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
