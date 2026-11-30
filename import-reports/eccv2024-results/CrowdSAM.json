@@ -1,0 +1,367 @@
+{
+  "folder": "CrowdSAM",
+  "repo": "FelixCaae/CrowdSAM",
+  "resolved_repo": "FelixCaae/CrowdSAM",
+  "status": "imported",
+  "upstream_commit": "c23278e7100cb9a7f7b2db8d11411c79dfd94c63",
+  "ref": "main",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "8634b902d0992baa0618e5180621972cab3ca655c040b8bc7c00f340080fafef",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 56,
+  "code_file_count": 31,
+  "source_bytes": 10780034,
+  "example_file": "setup.py",
+  "omitted": [
+    {
+      "path": "dinov2",
+      "sha": "e1277af2ba9496fbadf7aec6eba56e8d882d1e35",
+      "mode": "160000",
+      "reason": "submodule"
+    }
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "6829add052dde7dd890ae6c47cfd3ed907a056f8",
+      "mode": "100644",
+      "bytes": 1962
+    },
+    {
+      "path": ".gitmodules",
+      "sha": "5c4b7dfe62693df95724e60003c1dff20b854e48",
+      "mode": "100644",
+      "bytes": 86
+    },
+    {
+      "path": "LICENSE",
+      "sha": "a94d680bfdc3975164572b4bab63b43b511cde60",
+      "mode": "100644",
+      "bytes": 1064
+    },
+    {
+      "path": "README.md",
+      "sha": "15107a7a5d2c0816e580ec412b3325311ef3885b",
+      "mode": "100644",
+      "bytes": 4575
+    },
+    {
+      "path": "configs/coco.yaml",
+      "sha": "b156d309083a04020ea657325645180681af946e",
+      "mode": "100644",
+      "bytes": 1339
+    },
+    {
+      "path": "configs/crowdhuman.yaml",
+      "sha": "b4cf4422f33c293e07985a3eea9447979778df8e",
+      "mode": "100644",
+      "bytes": 1390
+    },
+    {
+      "path": "configs/crowdhuman_mc.yaml",
+      "sha": "cdd4fc5efb33f3c300864be223a4e3299b898a20",
+      "mode": "100644",
+      "bytes": 1024
+    },
+    {
+      "path": "configs/crowdhuman_trainfree.yaml",
+      "sha": "b3955659673c2f510f3b17836afde9f4e94461d9",
+      "mode": "100644",
+      "bytes": 1232
+    },
+    {
+      "path": "crowdhuman_train/Images/273275,14780d000536a800e.jpg",
+      "sha": "afe53c040786b4d9b9e500a623e1ea10344a62fd",
+      "mode": "100644",
+      "bytes": 623654
+    },
+    {
+      "path": "crowdhuman_train/Images/273275,1df8a000d96e30c5.jpg",
+      "sha": "cec0d516f6bc322c0a9dc74d7a754cf1b566d68b",
+      "mode": "100644",
+      "bytes": 246809
+    },
+    {
+      "path": "crowdhuman_train/Images/273275,65d330008b2e5da5.jpg",
+      "sha": "7b9bef9976c96fdcf08d760a1c3f5bc698fb49b6",
+      "mode": "100644",
+      "bytes": 369354
+    },
+    {
+      "path": "crowdhuman_train/Images/273275,7556f000346a18ff.jpg",
+      "sha": "0667ca5d8558f4491b37898aa87af882e21a2fe4",
+      "mode": "100644",
+      "bytes": 276241
+    },
+    {
+      "path": "crowdhuman_train/Images/273275,a0255000b0e7b009.jpg",
+      "sha": "f1a71969258ad1ac9452e724c6112bfe48974f1e",
+      "mode": "100644",
+      "bytes": 234033
+    },
+    {
+      "path": "crowdhuman_train/Images/282555,10caed0004e93e029.jpg",
+      "sha": "ca6415cb6257a3c5f471ed15d50cadcb41b76d3f",
+      "mode": "100644",
+      "bytes": 324225
+    },
+    {
+      "path": "crowdhuman_train/Images/283554,2965900000b9b16c.jpg",
+      "sha": "2a2261013b75d49c7799b28c362ef6cdb39d5bdf",
+      "mode": "100644",
+      "bytes": 339352
+    },
+    {
+      "path": "crowdhuman_train/Images/284193,54ca0001fe46388.jpg",
+      "sha": "b9e11e0c3478c1a8d3d272dcbe565456011d79e0",
+      "mode": "100644",
+      "bytes": 205109
+    },
+    {
+      "path": "crowdhuman_train/Images/284193,a229000c3c5c134.jpg",
+      "sha": "a9737ffef5b4756e356c63abe92d13145c5fa66a",
+      "mode": "100644",
+      "bytes": 178529
+    },
+    {
+      "path": "crowdhuman_train/Images/284193,eba5000e0178118.jpg",
+      "sha": "8d994033a0273d8fa72d03f0b028188dde004a79",
+      "mode": "100644",
+      "bytes": 201557
+    },
+    {
+      "path": "crowdhuman_train/train_crowdhuman_10shot.json",
+      "sha": "b92c68ab29447f836d7041b5369fee22bdfcc92e",
+      "mode": "100644",
+      "bytes": 34142
+    },
+    {
+      "path": "crowdsam/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "crowdsam/coco_names.py",
+      "sha": "2584c7e2ef05aa281dac106f7011ed1653c51f47",
+      "mode": "100644",
+      "bytes": 1509
+    },
+    {
+      "path": "crowdsam/data.py",
+      "sha": "8bb239788bd43a11288abc8992dc4a6a763f89e1",
+      "mode": "100644",
+      "bytes": 4144
+    },
+    {
+      "path": "crowdsam/engine.py",
+      "sha": "59ac262ff5978bf9c9003b9a4fd31d669f37f106",
+      "mode": "100644",
+      "bytes": 15260
+    },
+    {
+      "path": "crowdsam/loss.py",
+      "sha": "667997e958ceb8310e17d5232885de85d82cf409",
+      "mode": "100644",
+      "bytes": 4936
+    },
+    {
+      "path": "crowdsam/model.py",
+      "sha": "954d79048e2bd959b4acd89a49d67e93a1cf75d0",
+      "mode": "100644",
+      "bytes": 19844
+    },
+    {
+      "path": "crowdsam/utils.py",
+      "sha": "c6c9a122bfc76e870c2e5f3784914fad5ad6339a",
+      "mode": "100644",
+      "bytes": 23993
+    },
+    {
+      "path": "figures/demo_1.jpg",
+      "sha": "7bb88969b7c3da866d61cef79f3cddb4c1f30037",
+      "mode": "100644",
+      "bytes": 426340
+    },
+    {
+      "path": "figures/demo_2.jpg",
+      "sha": "ea75538df297cdc5ea7ec95136156ca38d5cf630",
+      "mode": "100644",
+      "bytes": 449787
+    },
+    {
+      "path": "figures/demo_3.png",
+      "sha": "0d7ff1591b89f06c9f50d96a5f18144dc9067eca",
+      "mode": "100644",
+      "bytes": 2771314
+    },
+    {
+      "path": "figures/fig1.jpg",
+      "sha": "15c842cc403916ad9f0676c68a330bf41186ce24",
+      "mode": "100644",
+      "bytes": 299728
+    },
+    {
+      "path": "figures/qual_comp.png",
+      "sha": "18d8fe4cc9c065e96c3558ca477736eaf3becf1a",
+      "mode": "100644",
+      "bytes": 3546374
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "c1e47026de46aceb678aaac0d2aba5ceb554128d",
+      "mode": "100644",
+      "bytes": 91
+    },
+    {
+      "path": "segment_anything_cs/__init__.py",
+      "sha": "34383d83f5e76bc801f31b20e5651e383be348b6",
+      "mode": "100644",
+      "bytes": 427
+    },
+    {
+      "path": "segment_anything_cs/automatic_mask_generator.py",
+      "sha": "d5a8c969207f119feff7087f94e044403acdff00",
+      "mode": "100644",
+      "bytes": 15148
+    },
+    {
+      "path": "segment_anything_cs/build_sam.py",
+      "sha": "8b3b444f1b47ff29a3531a8fc025449439bab983",
+      "mode": "100644",
+      "bytes": 4778
+    },
+    {
+      "path": "segment_anything_cs/modeling/__init__.py",
+      "sha": "3ed986c5e79ef4261622372a5be725e31906417b",
+      "mode": "100644",
+      "bytes": 384
+    },
+    {
+      "path": "segment_anything_cs/modeling/common.py",
+      "sha": "2bf15236a3eb24d8526073bc4fa2b274cccb3f96",
+      "mode": "100644",
+      "bytes": 1479
+    },
+    {
+      "path": "segment_anything_cs/modeling/image_encoder.py",
+      "sha": "66351d9d7c589be693f4b3485901d3bdfed54d4a",
+      "mode": "100644",
+      "bytes": 14420
+    },
+    {
+      "path": "segment_anything_cs/modeling/mask_decoder.py",
+      "sha": "53d4b15415225a94ff256790002a2b06a1b9d99d",
+      "mode": "100644",
+      "bytes": 10602
+    },
+    {
+      "path": "segment_anything_cs/modeling/mask_decoder_hq.py",
+      "sha": "ecd80a9c65d25ebb21ac6ac8a36144ac44fb4cb5",
+      "mode": "100644",
+      "bytes": 10696
+    },
+    {
+      "path": "segment_anything_cs/modeling/prompt_encoder.py",
+      "sha": "f07f9038d367be1884400304c13cb069dbd99450",
+      "mode": "100644",
+      "bytes": 8830
+    },
+    {
+      "path": "segment_anything_cs/modeling/sam.py",
+      "sha": "1ddbf6585672f2e37c204f799e22ff1954605f4a",
+      "mode": "100644",
+      "bytes": 7559
+    },
+    {
+      "path": "segment_anything_cs/modeling/transformer.py",
+      "sha": "8743f7d31e81356dc2d8da74b11cad2fc3b29142",
+      "mode": "100644",
+      "bytes": 8964
+    },
+    {
+      "path": "segment_anything_cs/predictor.py",
+      "sha": "0e417e9015998cf06615b86ccd6fb84d5d4fc4d2",
+      "mode": "100644",
+      "bytes": 14203
+    },
+    {
+      "path": "segment_anything_cs/utils/__init__.py",
+      "sha": "5277f46157403e47fd830fc519144b97ef69d4ae",
+      "mode": "100644",
+      "bytes": 197
+    },
+    {
+      "path": "segment_anything_cs/utils/amg.py",
+      "sha": "be064071ef399fea96c673ad173689656c23534a",
+      "mode": "100644",
+      "bytes": 12712
+    },
+    {
+      "path": "segment_anything_cs/utils/onnx.py",
+      "sha": "3196bdf4b782e6eeb3da4ad66ef3c7b1741535fe",
+      "mode": "100644",
+      "bytes": 5812
+    },
+    {
+      "path": "segment_anything_cs/utils/transforms.py",
+      "sha": "c08ba1e3db751f3a5483a003be38c69c2cf2df85",
+      "mode": "100644",
+      "bytes": 3972
+    },
+    {
+      "path": "setup.py",
+      "sha": "6c334f941e832d9cda55be11d96375ea43d81802",
+      "mode": "100644",
+      "bytes": 1267
+    },
+    {
+      "path": "tools/batch_eval.py",
+      "sha": "d821f536eef52e4bfa9ce79b40deba79258e700d",
+      "mode": "100644",
+      "bytes": 5545
+    },
+    {
+      "path": "tools/coco_eval.py",
+      "sha": "eaaf8fa108052b5fd492a32122fbecb84a4e98fc",
+      "mode": "100644",
+      "bytes": 2046
+    },
+    {
+      "path": "tools/crowdhuman2coco.py",
+      "sha": "10e5c182bc618ae46ae5236f1c17447e044d1460",
+      "mode": "100644",
+      "bytes": 6467
+    },
+    {
+      "path": "tools/crowdhuman_eval.py",
+      "sha": "bead62150ee329df7e15f37d7835b2c9d65cfa89",
+      "mode": "100644",
+      "bytes": 24316
+    },
+    {
+      "path": "tools/demo.py",
+      "sha": "1b7c53cc510867d2223f6faee5f7757b0101d7bf",
+      "mode": "100644",
+      "bytes": 3055
+    },
+    {
+      "path": "tools/test.py",
+      "sha": "75860d36b127042a6744873816c1b45842f3cca8",
+      "mode": "100644",
+      "bytes": 4559
+    },
+    {
+      "path": "tools/train.py",
+      "sha": "9828cb553685dea2d07d1e4347ef15c0362b20f7",
+      "mode": "100644",
+      "bytes": 3599
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
