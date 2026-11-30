@@ -1,0 +1,199 @@
+{
+  "folder": "SNP",
+  "repo": "Nota-NetsPresso/SNP",
+  "resolved_repo": "Nota-NetsPresso/SNP",
+  "status": "imported",
+  "upstream_commit": "168603352a65064d271d074be6ca63178bf74d7a",
+  "ref": "main",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "91717badc6084f2a896d4e695263aa86b927adc63de984051105605c827a4627",
+  "scope_paths": [],
+  "license_label": "BSD-3-Clause",
+  "source_file_count": 25,
+  "code_file_count": 11,
+  "source_bytes": 26543531,
+  "example_file": "compress.py",
+  "omitted": [
+    {
+      "path": "reported_models/compressed_models/DeiT-S_1_3GFLOPs.pt",
+      "sha": "b7b3437851696a8279b0706c3cdb2d2f5b696de8",
+      "mode": "100644",
+      "reason": "file_exceeds_20_MiB"
+    },
+    {
+      "path": "reported_models/compressed_models/DeiT-S_2GFLOPs.pt",
+      "sha": "3b7b37aeec6cf630ab020e4a7a35f3a1ce2f5289",
+      "mode": "100644",
+      "reason": "file_exceeds_20_MiB"
+    },
+    {
+      "path": "reported_models/trained_models/DeiT-S_1_3GFLOPs.pt",
+      "sha": "22377e021171dcfc3f5bd2cfe925253ff66e50f5",
+      "mode": "100644",
+      "reason": "file_exceeds_20_MiB"
+    },
+    {
+      "path": "reported_models/trained_models/DeiT-S_2GFLOPs.pt",
+      "sha": "01f44ae5d635a846059fab1cdb031b1447996b43",
+      "mode": "100644",
+      "reason": "file_exceeds_20_MiB"
+    }
+  ],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "ef3d5334797f129f9e7f89dd2c86e15cceb4924f",
+      "mode": "100644",
+      "bytes": 1495
+    },
+    {
+      "path": "README.md",
+      "sha": "0f8ca9e6a9aa286950bc26fd08f73ba1432e8398",
+      "mode": "100644",
+      "bytes": 12224
+    },
+    {
+      "path": "SNP_compression/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "SNP_compression/compress.py",
+      "sha": "410a8a2c0a51f008b317e3a005d82528bcaeed84",
+      "mode": "100644",
+      "bytes": 1949
+    },
+    {
+      "path": "SNP_compression/compress_ratio/DeiT_b.json",
+      "sha": "7768e6a6aa578b870cde6b1add4d8b2cc98cd956",
+      "mode": "100644",
+      "bytes": 888
+    },
+    {
+      "path": "SNP_compression/compress_ratio/DeiT_s.json",
+      "sha": "a12d94303b7cbe0e5f761d5531e0d01e7f8ef769",
+      "mode": "100644",
+      "bytes": 1181
+    },
+    {
+      "path": "SNP_compression/compress_ratio/DeiT_s_small.json",
+      "sha": "9d08a6f7224ca6823af7e94ecf80347d8cf81c70",
+      "mode": "100644",
+      "bytes": 1169
+    },
+    {
+      "path": "SNP_compression/compress_ratio/DeiT_t.json",
+      "sha": "ad9f127f728fec7d87fc1f1c491748d9eddf70d7",
+      "mode": "100644",
+      "bytes": 1148
+    },
+    {
+      "path": "compress.py",
+      "sha": "f5ab497848a18156a64b942be0d79c31dd8a1339",
+      "mode": "100644",
+      "bytes": 1448
+    },
+    {
+      "path": "dataset/augment.py",
+      "sha": "cc47b6491d9a78062d7b54187341fc542ac2aa4a",
+      "mode": "100644",
+      "bytes": 3360
+    },
+    {
+      "path": "dataset/datasets.py",
+      "sha": "a3ba82477cccca52f8deb12429fe64e492fa9eb1",
+      "mode": "100644",
+      "bytes": 4055
+    },
+    {
+      "path": "dataset/samplers.py",
+      "sha": "b4d139778f6a4d467fe384bdf8ac7948fd918856",
+      "mode": "100644",
+      "bytes": 2516
+    },
+    {
+      "path": "engine.py",
+      "sha": "693b47ba86a34075547b47136d9797d311b45a23",
+      "mode": "100644",
+      "bytes": 4151
+    },
+    {
+      "path": "fig/Fig1.PNG",
+      "sha": "5fde159edae8da91644c7d9278de7e57985d16d5",
+      "mode": "100644",
+      "bytes": 81535
+    },
+    {
+      "path": "fig/fig3_attention_maps.PNG",
+      "sha": "9370edb7a59e21ec868beab7d4a7fab0d1e36793",
+      "mode": "100644",
+      "bytes": 1293909
+    },
+    {
+      "path": "fig/perf_latency_params_jetson_nano.png",
+      "sha": "0b01c43433d4334afd20c2262d6a10f5e616c30e",
+      "mode": "100644",
+      "bytes": 117146
+    },
+    {
+      "path": "fig/proposed methods.PNG",
+      "sha": "c97cba848c706f71e46b040c4a1e8f340745bbf5",
+      "mode": "100644",
+      "bytes": 207878
+    },
+    {
+      "path": "fig/tab.PNG",
+      "sha": "d078f480710b6839ce9ec4cd0259b5e3c7a42d3d",
+      "mode": "100644",
+      "bytes": 422372
+    },
+    {
+      "path": "main.sh",
+      "sha": "85172a32e3394698c86ce39caa3ef71087b5762c",
+      "mode": "100644",
+      "bytes": 1314
+    },
+    {
+      "path": "reported_models/compressed_models/DeiT-T.pt",
+      "sha": "69fce12cf5f7861fabfde7fa068be6ad7ffe5fcd",
+      "mode": "100644",
+      "bytes": 12177207
+    },
+    {
+      "path": "reported_models/trained_models/DeiT-T.pt",
+      "sha": "ceb7c1efffe0b1906dc19409cb97ded927f613ae",
+      "mode": "100644",
+      "bytes": 12177207
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "760bd212c181169114ca2d443afe681f41f54839",
+      "mode": "100644",
+      "bytes": 112
+    },
+    {
+      "path": "train.py",
+      "sha": "03e541a87f25d03a155aaaa7ae6c7f4dd98def29",
+      "mode": "100644",
+      "bytes": 11485
+    },
+    {
+      "path": "utils/parser.py",
+      "sha": "5e4509a459b0268d4d183fdea054e87b3d8d0aea",
+      "mode": "100644",
+      "bytes": 10211
+    },
+    {
+      "path": "utils/utils.py",
+      "sha": "232f0dc5822ea8e86d5b947d3501e834e341be57",
+      "mode": "100644",
+      "bytes": 7571
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

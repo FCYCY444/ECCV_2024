@@ -1,0 +1,6 @@
+Original source: https://github.com/Nota-NetsPresso/SNP
+Resolved source: https://github.com/Nota-NetsPresso/SNP
+Imported upstream SHA: 168603352a65064d271d074be6ca63178bf74d7a
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30
