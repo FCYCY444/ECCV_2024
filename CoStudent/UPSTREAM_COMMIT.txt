@@ -1,0 +1,6 @@
+Original source: https://github.com/hustvl/CoStudent
+Resolved source: https://github.com/hustvl/CoStudent
+Imported upstream SHA: 6cc0c6d419f4ebd397043dd8696dbb8007db44ed
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30
