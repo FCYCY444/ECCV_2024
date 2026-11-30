@@ -1,0 +1,6 @@
+Original source: https://github.com/GoatWu/AdaLog
+Resolved source: https://github.com/GoatWu/AdaLog
+Imported upstream SHA: 75a57d2515521bb1711159ea229d1a37665f3fed
+Branch: master
+Scope: all tracked files
+Snapshot checked on: 2026-11-30
