@@ -1,0 +1,2274 @@
+{
+  "folder": "ScribblePrompt",
+  "repo": "halleewong/ScribblePrompt",
+  "resolved_repo": "halleewong/ScribblePrompt",
+  "status": "imported",
+  "upstream_commit": "182c44975f77749b559974ce8db558c8bde57788",
+  "ref": "main",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "a0cf721d1dde0a3c23d8efd0f727df9bf26506e83c828257dcdd71182e9141f1",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 375,
+  "code_file_count": 56,
+  "source_bytes": 151108492,
+  "example_file": "setup.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "68bc17f9ff2104a9d7b6777058bb4c343ca72609",
+      "mode": "100644",
+      "bytes": 3078
+    },
+    {
+      "path": "CITATION.bib",
+      "sha": "9f97c2bc6f92a705b0a9421326d59f39817e90f8",
+      "mode": "100644",
+      "bytes": 286
+    },
+    {
+      "path": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "MedScribble/ACDC/Challenge2017/patient004_axis2_maxslice/img.npy",
+      "sha": "c31a8f78f864da7bf8401617817018e37ccf833f",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/ACDC/Challenge2017/patient004_axis2_maxslice/scribble_0.npy",
+      "sha": "bcd27592579b72fd0f240e1fa8ac03e76adc065f",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/ACDC/Challenge2017/patient004_axis2_maxslice/scribble_1.npy",
+      "sha": "628197983d768d8b3aec2bad42d891b65bc377c8",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/ACDC/Challenge2017/patient004_axis2_maxslice/scribble_2.npy",
+      "sha": "56b33dee12ac5c4c29be9509485759acd348a116",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/ACDC/Challenge2017/patient004_axis2_maxslice/seg.npy",
+      "sha": "9f8e637a8736ee7eb8af0f91c232d1590fbebb0c",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/ACDC/Challenge2017/patient017_axis2_maxslice/img.npy",
+      "sha": "09f123a516bf7d016dee48d4f8f67e27d4c416d8",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/ACDC/Challenge2017/patient017_axis2_maxslice/scribble_0.npy",
+      "sha": "8146b522f3f2d115ee7bc8301387a87d24e88ec3",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/ACDC/Challenge2017/patient017_axis2_maxslice/scribble_1.npy",
+      "sha": "f2167757a3d5839761e5ce06c4b4afd6c8fe8e9c",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/ACDC/Challenge2017/patient017_axis2_maxslice/scribble_2.npy",
+      "sha": "3d93ad63aaea8dd4e648ce2002614df67d315250",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/ACDC/Challenge2017/patient017_axis2_maxslice/seg.npy",
+      "sha": "2ba4b43e429df36fe2948c6d1a927f515aca7d53",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/ACDC/Challenge2017/patient018_axis2_maxslice/img.npy",
+      "sha": "3f80c33eab8447222a1c89327e7a402c457b03c0",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/ACDC/Challenge2017/patient018_axis2_maxslice/scribble_0.npy",
+      "sha": "0e27ceba283d0098eb921a45a37dfc0f66280870",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/ACDC/Challenge2017/patient018_axis2_maxslice/scribble_1.npy",
+      "sha": "2ed20a84eb86b27e95973f8f3f5902a2d4732477",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/ACDC/Challenge2017/patient018_axis2_maxslice/scribble_2.npy",
+      "sha": "4ff1060e1be0627ef55cb3b9a9d76cb502340524",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/ACDC/Challenge2017/patient018_axis2_maxslice/seg.npy",
+      "sha": "73dca11e968667fddab1733579f2c6a951806d69",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/ACDC/Challenge2017/patient050_axis2_maxslice/img.npy",
+      "sha": "c7168f4ede9c97c84468046897026fa05973cde2",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/ACDC/Challenge2017/patient050_axis2_maxslice/scribble_0.npy",
+      "sha": "efbbe782ae3607f26855abe06f1f9d188053c076",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/ACDC/Challenge2017/patient050_axis2_maxslice/scribble_1.npy",
+      "sha": "c12465afefcb42bfdfa214c49075a6f43c892832",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/ACDC/Challenge2017/patient050_axis2_maxslice/scribble_2.npy",
+      "sha": "9fbed44720c82f48dcf185bd5c1dcb6e740d4eec",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/ACDC/Challenge2017/patient050_axis2_maxslice/seg.npy",
+      "sha": "d5bc9adf9b413fd8a3a87b11cf9b6c79ffc8edc5",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/ACDC/Challenge2017/patient056_axis2_maxslice/img.npy",
+      "sha": "d4a7fde439e5df6c6ddd69f519bd10773f153784",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/ACDC/Challenge2017/patient056_axis2_maxslice/scribble_0.npy",
+      "sha": "bf42d98b52374f2e9e598455a0499152ac1d2138",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/ACDC/Challenge2017/patient056_axis2_maxslice/scribble_1.npy",
+      "sha": "8e083dbc1eb0b68e0602bc2c2a1fe6bd02881fee",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/ACDC/Challenge2017/patient056_axis2_maxslice/scribble_2.npy",
+      "sha": "b204eac99b9561f27f026aacd2f9396ce85a7d27",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/ACDC/Challenge2017/patient056_axis2_maxslice/seg.npy",
+      "sha": "4f6545e6af6164b2dafeae48d1773818ee3a32c1",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/AbdominalUS/Real/h27_axis0_midslice/scribble_0.npy",
+      "sha": "0ff2bfd197ccd34a659b5454c58e26f2e18d023a",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/AbdominalUS/Real/h27_axis0_midslice/scribble_1.npy",
+      "sha": "740994ba1d2ee6d1b2307bd4b02201ec2d38be83",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/AbdominalUS/Real/h27_axis0_midslice/scribble_2.npy",
+      "sha": "9553d48b46a236f2fc5082c35b625ce842cfccbe",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/AbdominalUS/Real/h29_axis0_midslice/scribble_0.npy",
+      "sha": "f612956d0efac3372850889e8e54279afca67a9d",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/AbdominalUS/Real/h29_axis0_midslice/scribble_1.npy",
+      "sha": "8968925b6b1c41f9483514aef2dd2a723da1af92",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/AbdominalUS/Real/h29_axis0_midslice/scribble_2.npy",
+      "sha": "2eb6e9997f638af4a86fa9a897f72268f6875e70",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/AbdominalUS/Real/h32_axis0_midslice/scribble_0.npy",
+      "sha": "53c5019059e640bae96913dfc3625f41061ed47b",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/AbdominalUS/Real/h32_axis0_midslice/scribble_1.npy",
+      "sha": "b82ed283c39b62a80d27f9412a48749bff0f1743",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/AbdominalUS/Real/h32_axis0_midslice/scribble_2.npy",
+      "sha": "9553d48b46a236f2fc5082c35b625ce842cfccbe",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/AbdominalUS/Real/h57_axis0_midslice/scribble_0.npy",
+      "sha": "268592f7473c7f87503ae93d062dcdfe759f4c59",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/AbdominalUS/Real/h57_axis0_midslice/scribble_1.npy",
+      "sha": "e577be781468023baf80dc402fbba2b6f8159b3c",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/AbdominalUS/Real/h57_axis0_midslice/scribble_2.npy",
+      "sha": "06d3b0cf9843f21beb640bd40afb7dfbc608a974",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/AbdominalUS/Real/h60_axis0_midslice/scribble_0.npy",
+      "sha": "d7a06dbefd97cbd2bad355ad944f9a38b5217c33",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/AbdominalUS/Real/h60_axis0_midslice/scribble_1.npy",
+      "sha": "4c8d327eacf44fbf360baf75cf73f49d10d7afef",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/AbdominalUS/Real/h60_axis0_midslice/scribble_2.npy",
+      "sha": "4e2d2a511a89ac7e725f9658920ceff38f809282",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/BTCV/Cervix/0763890-Image_axis1_maxslice/img.npy",
+      "sha": "3d7901e205d4596b48ef4641e86a167e091cf152",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/BTCV/Cervix/0763890-Image_axis1_maxslice/scribble_0.npy",
+      "sha": "02b5f254422e0690438fdc0d03b1410e96bce81c",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/BTCV/Cervix/0763890-Image_axis1_maxslice/scribble_1.npy",
+      "sha": "b2fe92294c0c6f263054df2c17efa65ae92881f9",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/BTCV/Cervix/0763890-Image_axis1_maxslice/scribble_2.npy",
+      "sha": "2efb6cfa579b401fe244d26497c653557bdf314b",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/BTCV/Cervix/0763890-Image_axis1_maxslice/seg.npy",
+      "sha": "9f4c0398a0fdbae2542400f796c9364efb6821f1",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/BTCV/Cervix/2609008-Image_axis1_maxslice/img.npy",
+      "sha": "0189260f6a7cf10cf4ddb44ac2f4c1c9bb732db7",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/BTCV/Cervix/2609008-Image_axis1_maxslice/scribble_0.npy",
+      "sha": "302acf6f9a4aaedc25c14f869f7850a0b1e2ca94",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/BTCV/Cervix/2609008-Image_axis1_maxslice/scribble_1.npy",
+      "sha": "7b88ee7113cfe50446b44ec19140648a62948b83",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/BTCV/Cervix/2609008-Image_axis1_maxslice/scribble_2.npy",
+      "sha": "308c9fc7a053210236edb1d3f4b70d660cf88f2d",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/BTCV/Cervix/2609008-Image_axis1_maxslice/seg.npy",
+      "sha": "2a077b95dd98c82ba0231cf109c8176fe7cd3b06",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/BTCV/Cervix/5176452-Image_axis1_maxslice/img.npy",
+      "sha": "c00be9ef499d7d489f4528ce55f49ecb6bbf507b",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/BTCV/Cervix/5176452-Image_axis1_maxslice/scribble_0.npy",
+      "sha": "4765abb37972e82c2390773caf8104565a9e0b42",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/BTCV/Cervix/5176452-Image_axis1_maxslice/scribble_1.npy",
+      "sha": "699f45ae44593780e4ff2094d935ac032463d175",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/BTCV/Cervix/5176452-Image_axis1_maxslice/scribble_2.npy",
+      "sha": "6d970429a5ead4e8496c46900f1aaa6661ff03cf",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/BTCV/Cervix/5176452-Image_axis1_maxslice/seg.npy",
+      "sha": "db245e6601761026c07089442116b72ae55ed55e",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/BTCV/Cervix/5502532-Image_axis1_maxslice/img.npy",
+      "sha": "db0af790f2f385246f118863649d980b893769c8",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/BTCV/Cervix/5502532-Image_axis1_maxslice/scribble_0.npy",
+      "sha": "f1fdb043f8f8d50a5e4364e7a5d1d47d0b02781d",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/BTCV/Cervix/5502532-Image_axis1_maxslice/scribble_1.npy",
+      "sha": "288c81ecdc78a01957edb2bcc2826e064ce585d6",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/BTCV/Cervix/5502532-Image_axis1_maxslice/scribble_2.npy",
+      "sha": "7ca8e07ac370776ee8005855332d00c317f7ca0f",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/BTCV/Cervix/5502532-Image_axis1_maxslice/seg.npy",
+      "sha": "b0c9139446ef4ed72d081ecde7a31d18ebf5c00a",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/BTCV/Cervix/8745574-Image_axis1_maxslice/img.npy",
+      "sha": "9ac96eb43c4679909cd9069cf3c793e5dff2951e",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/BTCV/Cervix/8745574-Image_axis1_maxslice/scribble_0.npy",
+      "sha": "b1774a9685fcd0f2335b9a6470fc679b90d19978",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/BTCV/Cervix/8745574-Image_axis1_maxslice/scribble_1.npy",
+      "sha": "128b2d42d53a8f2b91a61bc0c614f53d4581e518",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/BTCV/Cervix/8745574-Image_axis1_maxslice/scribble_2.npy",
+      "sha": "2efb6cfa579b401fe244d26497c653557bdf314b",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/BTCV/Cervix/8745574-Image_axis1_maxslice/seg.npy",
+      "sha": "3565db4f7cc4216ecb57808d889f17ebb2625c9a",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/CAMUS/4CH_ED/train-patient0173_axis0_midslice/img.npy",
+      "sha": "9c1318e6d77b6224bbb5e7d3f6c80fb3e3f44092",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/CAMUS/4CH_ED/train-patient0173_axis0_midslice/scribble_0.npy",
+      "sha": "f89828aa78992237881f333a354de252d1b2db27",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/CAMUS/4CH_ED/train-patient0173_axis0_midslice/scribble_1.npy",
+      "sha": "c4d098b73f959c1a5140d33a5dd70ddada405411",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/CAMUS/4CH_ED/train-patient0173_axis0_midslice/scribble_2.npy",
+      "sha": "84a3f8c477b9ccb1bc969dff9eb8b44edeb89076",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/CAMUS/4CH_ED/train-patient0173_axis0_midslice/seg.npy",
+      "sha": "d145734e6d74a5482104895bac1dfbd2f5c6b38c",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/CAMUS/4CH_ED/train-patient0265_axis0_midslice/img.npy",
+      "sha": "7c022f2efbc709d862fdf0d9bfd36b1211862f52",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/CAMUS/4CH_ED/train-patient0265_axis0_midslice/scribble_0.npy",
+      "sha": "5e81e1b73f3a456482babbf5c74ba662b688dc12",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/CAMUS/4CH_ED/train-patient0265_axis0_midslice/scribble_1.npy",
+      "sha": "c9b7a9c5fbba930212329677005418ac508395d0",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/CAMUS/4CH_ED/train-patient0265_axis0_midslice/scribble_2.npy",
+      "sha": "e56025f00eaaf61dc1509c66758734d62a84f2bc",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/CAMUS/4CH_ED/train-patient0265_axis0_midslice/seg.npy",
+      "sha": "6b9652f0f693e5b4abec0da1f67f473efe7d95f9",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/CAMUS/4CH_ED/train-patient0286_axis0_midslice/img.npy",
+      "sha": "b0ec5406c764cee5824ae899caa821d4d9abef8f",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/CAMUS/4CH_ED/train-patient0286_axis0_midslice/scribble_0.npy",
+      "sha": "05585eab649dee9233d94c125541366f05108a31",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/CAMUS/4CH_ED/train-patient0286_axis0_midslice/scribble_1.npy",
+      "sha": "a5be03f1d88b45068f12e5e95dccb54e02be090c",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/CAMUS/4CH_ED/train-patient0286_axis0_midslice/scribble_2.npy",
+      "sha": "3dd6ab166c6128991c84b7424b01644ee332836a",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/CAMUS/4CH_ED/train-patient0286_axis0_midslice/seg.npy",
+      "sha": "0d068661ac43ef69cd762de70bc9e88b52d8ca48",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/CAMUS/4CH_ED/train-patient0310_axis0_midslice/img.npy",
+      "sha": "438633f17ee6429a95a6a1397e7111508388dd4d",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/CAMUS/4CH_ED/train-patient0310_axis0_midslice/scribble_0.npy",
+      "sha": "7f1d6474068fb825c73c1c1c102f8903e3e95a53",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/CAMUS/4CH_ED/train-patient0310_axis0_midslice/scribble_1.npy",
+      "sha": "34bda0907a9268d46c3bb96329d0b4550a7ec527",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/CAMUS/4CH_ED/train-patient0310_axis0_midslice/scribble_2.npy",
+      "sha": "7f25f17b31267fee0175452c68637d185129ec8b",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/CAMUS/4CH_ED/train-patient0310_axis0_midslice/seg.npy",
+      "sha": "6f1f73ea9a5d77777c0cda90b152e1902a4a5d4e",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/CAMUS/4CH_ED/train-patient0374_axis0_midslice/img.npy",
+      "sha": "a3c2ba52a0d7b1438a5bc1c9e46db700f4f6f462",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/CAMUS/4CH_ED/train-patient0374_axis0_midslice/scribble_0.npy",
+      "sha": "77083462da8d909e9b47a0cc5a46b9ba74c066b9",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/CAMUS/4CH_ED/train-patient0374_axis0_midslice/scribble_1.npy",
+      "sha": "23a0bbf3f3e29e9b896af17d629cc9eb54ad82b7",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/CAMUS/4CH_ED/train-patient0374_axis0_midslice/scribble_2.npy",
+      "sha": "84a3f8c477b9ccb1bc969dff9eb8b44edeb89076",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/CAMUS/4CH_ED/train-patient0374_axis0_midslice/seg.npy",
+      "sha": "c49249219a24ab94e1d1d447f2f6af72d665a310",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/CHAOS/CT/19_axis0_midslice/img.npy",
+      "sha": "a00500278fe897a0ca154ee457cab61166067cca",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/CHAOS/CT/19_axis0_midslice/scribble_0.npy",
+      "sha": "81a89154ec264d15270ba227282fb32ed59db04e",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/CHAOS/CT/19_axis0_midslice/scribble_1.npy",
+      "sha": "2911e3584fb46a9c04db10b00926d3dac1bd01c6",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/CHAOS/CT/19_axis0_midslice/scribble_2.npy",
+      "sha": "efb41ed36f1dcf4647de4212f04a4d208abab143",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/CHAOS/CT/19_axis0_midslice/seg.npy",
+      "sha": "88f8408cd62b7c6cb322e70464d7bc91e8bb267f",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/CHAOS/CT/22_axis0_midslice/img.npy",
+      "sha": "879837db8ec01846b053bda614b26fbc289c5775",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/CHAOS/CT/22_axis0_midslice/scribble_0.npy",
+      "sha": "59e20b83115986ecc54b3d3fee5e11b419177b55",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/CHAOS/CT/22_axis0_midslice/scribble_1.npy",
+      "sha": "3dc3a83b440381ad5524ae991dcc180b1b4efc8b",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/CHAOS/CT/22_axis0_midslice/scribble_2.npy",
+      "sha": "70d768019dd42fed729ea3fd7210c32fa942e1d4",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/CHAOS/CT/22_axis0_midslice/seg.npy",
+      "sha": "d5c09b4b78c7ca1ce0e3cf4368afd145bbc08aef",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/CHAOS/CT/28_axis0_midslice/img.npy",
+      "sha": "b70ce73998be1db14e42a7ce29a1bbb1a308c600",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/CHAOS/CT/28_axis0_midslice/scribble_0.npy",
+      "sha": "37ff82e7032f952bdba467c8716c20d13d51da94",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/CHAOS/CT/28_axis0_midslice/scribble_1.npy",
+      "sha": "e1b94b89b6d3e05c187f7a8de8dfa0c9d8c44ed5",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/CHAOS/CT/28_axis0_midslice/scribble_2.npy",
+      "sha": "3b4a6f45a4d27cf442f900b09f193b6281c8fd5c",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/CHAOS/CT/28_axis0_midslice/seg.npy",
+      "sha": "365aade40c70c078a1cf1b178b41c1a5a5fadc5c",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/CHAOS/CT/30_axis0_midslice/img.npy",
+      "sha": "629b55309fc2809fd6260ba2527f8e6b1ff226ec",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/CHAOS/CT/30_axis0_midslice/scribble_0.npy",
+      "sha": "baf0a3330de4fff3a66ad638eb0559104490ed45",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/CHAOS/CT/30_axis0_midslice/scribble_1.npy",
+      "sha": "1c585091a7924b80714f2aac55c9033bfd1b5834",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/CHAOS/CT/30_axis0_midslice/scribble_2.npy",
+      "sha": "6e99704f3a5e2415115aa9b71638a2f6a9c02fee",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/CHAOS/CT/30_axis0_midslice/seg.npy",
+      "sha": "9f54cbfc9149748ec47e3984885ca55b6907c446",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/HipXRay/retrieved_2023_07_10/image_054_axis0_midslice/img.npy",
+      "sha": "ce9108d3bb8d0c7b63b8a4386401a838a6ee2cdb",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/HipXRay/retrieved_2023_07_10/image_054_axis0_midslice/scribble_0.npy",
+      "sha": "610ebcc32d44ed338dcfd8b55041d9ef808d6309",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/HipXRay/retrieved_2023_07_10/image_054_axis0_midslice/scribble_1.npy",
+      "sha": "b3f4946eb30719aaa016c00745e70990a9577487",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/HipXRay/retrieved_2023_07_10/image_054_axis0_midslice/scribble_2.npy",
+      "sha": "51914725a9c3e0c6700908a015255a0ef52b74dc",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/HipXRay/retrieved_2023_07_10/image_054_axis0_midslice/seg.npy",
+      "sha": "bc464e815ff52d0e9126a0969f724db94bfe3e7b",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/HipXRay/retrieved_2023_07_10/image_081_axis0_midslice/img.npy",
+      "sha": "d3887bd98aa09fe77c28bf8d0e7d04e6d6621f34",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/HipXRay/retrieved_2023_07_10/image_081_axis0_midslice/scribble_0.npy",
+      "sha": "489d6ed262552283ba86cf4559497d4f79112e01",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/HipXRay/retrieved_2023_07_10/image_081_axis0_midslice/scribble_1.npy",
+      "sha": "0beebded8f072ec3fbcc1c66cb26370393493251",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/HipXRay/retrieved_2023_07_10/image_081_axis0_midslice/scribble_2.npy",
+      "sha": "7e9b6fe747d01fa15b88c7af7b3c5259c3ddb08a",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/HipXRay/retrieved_2023_07_10/image_081_axis0_midslice/seg.npy",
+      "sha": "a5e4fdf48db6040c3a917b577ba017e2984e5222",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/HipXRay/retrieved_2023_07_10/image_098_axis0_midslice/img.npy",
+      "sha": "ec4f7d310f3ee814a06537c80f9beff4f702c36c",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/HipXRay/retrieved_2023_07_10/image_098_axis0_midslice/scribble_0.npy",
+      "sha": "13aef609159dd7c1d608c7c1682e7c2683e53562",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/HipXRay/retrieved_2023_07_10/image_098_axis0_midslice/scribble_1.npy",
+      "sha": "99d03a6e348400f5d4a3d385aa331f59de124b8f",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/HipXRay/retrieved_2023_07_10/image_098_axis0_midslice/scribble_2.npy",
+      "sha": "c5a43196089b4e3bfcc73eb6249ec60b98d81352",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/HipXRay/retrieved_2023_07_10/image_098_axis0_midslice/seg.npy",
+      "sha": "2b7e6830b7168b22964ac9c4236fc7da8f52118a",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/HipXRay/retrieved_2023_07_10/image_102_axis0_midslice/img.npy",
+      "sha": "3317f4a2d0bb0559cffd020b7d831f98b8d03dce",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/HipXRay/retrieved_2023_07_10/image_102_axis0_midslice/scribble_0.npy",
+      "sha": "abad06a043b0ad331bc2151bfb9dee7c611ffb8e",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/HipXRay/retrieved_2023_07_10/image_102_axis0_midslice/scribble_1.npy",
+      "sha": "812a00f361b2f46ebf5ab1dbf357564efadf3f27",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/HipXRay/retrieved_2023_07_10/image_102_axis0_midslice/scribble_2.npy",
+      "sha": "c5a43196089b4e3bfcc73eb6249ec60b98d81352",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/HipXRay/retrieved_2023_07_10/image_102_axis0_midslice/seg.npy",
+      "sha": "6a692f47251b8deb52099da1a0d849fb74bedcdd",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/HipXRay/retrieved_2023_07_10/image_130_axis0_midslice/img.npy",
+      "sha": "e56873e59ed66d47863b57ba687768c928120cb0",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/HipXRay/retrieved_2023_07_10/image_130_axis0_midslice/scribble_0.npy",
+      "sha": "dc202dac4947ab6f5d33081b865a4afa657b3b61",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/HipXRay/retrieved_2023_07_10/image_130_axis0_midslice/scribble_1.npy",
+      "sha": "244da73bfdb0c6e2f4d3bde331a19fe009f16fa2",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/HipXRay/retrieved_2023_07_10/image_130_axis0_midslice/scribble_2.npy",
+      "sha": "869bd622edb044f843721d924d76ea1cc0752059",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/HipXRay/retrieved_2023_07_10/image_130_axis0_midslice/seg.npy",
+      "sha": "3fff88bef3b586af791021f1c1e4c067e8a7d90c",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/OASIS/retrieved_2021_01_26/OASIS_OAS1_0066_MR1_axis2_midslice/img.npy",
+      "sha": "e4925aefb9d62d814f40b29f363283c39a5c0b12",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/OASIS/retrieved_2021_01_26/OASIS_OAS1_0066_MR1_axis2_midslice/scribble_0.npy",
+      "sha": "df545c1e147a93809f83ec351b28a901df79ba8a",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OASIS/retrieved_2021_01_26/OASIS_OAS1_0066_MR1_axis2_midslice/scribble_1.npy",
+      "sha": "6680e93b82d5af4d9f3ba027821161a9910b86d5",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OASIS/retrieved_2021_01_26/OASIS_OAS1_0066_MR1_axis2_midslice/scribble_2.npy",
+      "sha": "6e3b164a9b0d97288aedf772effae14a2fb4a200",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OASIS/retrieved_2021_01_26/OASIS_OAS1_0066_MR1_axis2_midslice/seg.npy",
+      "sha": "fa9112baa536465b5d1d1bfd5f469ab440c5e9dd",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/OASIS/retrieved_2021_01_26/OASIS_OAS1_0142_MR1_axis2_midslice/img.npy",
+      "sha": "e6e777d57c8e8db944133c0e1bc4daf04d39df50",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/OASIS/retrieved_2021_01_26/OASIS_OAS1_0142_MR1_axis2_midslice/scribble_0.npy",
+      "sha": "4665e8d461ef415cb8c68d53d4f8da482f7bed58",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OASIS/retrieved_2021_01_26/OASIS_OAS1_0142_MR1_axis2_midslice/scribble_1.npy",
+      "sha": "de29a3f0b6e3bd1a17d151d4091c0348ae405533",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OASIS/retrieved_2021_01_26/OASIS_OAS1_0142_MR1_axis2_midslice/scribble_2.npy",
+      "sha": "40b67d8b7b27bcacac7a26cb112fa87ab9be2906",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OASIS/retrieved_2021_01_26/OASIS_OAS1_0142_MR1_axis2_midslice/seg.npy",
+      "sha": "2b47876a6819fbf0031fc9d97e13c4628519ca3e",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/OASIS/retrieved_2021_01_26/OASIS_OAS1_0183_MR1_axis2_midslice/img.npy",
+      "sha": "7772ca4ef7e5098136b97d9ae5a8fdf6db86c2fd",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/OASIS/retrieved_2021_01_26/OASIS_OAS1_0183_MR1_axis2_midslice/scribble_0.npy",
+      "sha": "e1c73f7d76f530f63b58f6c252b0569f6131d261",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OASIS/retrieved_2021_01_26/OASIS_OAS1_0183_MR1_axis2_midslice/scribble_1.npy",
+      "sha": "779c0e8d4659e0058a6a6e35d03d4271aa199780",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OASIS/retrieved_2021_01_26/OASIS_OAS1_0183_MR1_axis2_midslice/scribble_2.npy",
+      "sha": "119aed47b889844f983dc213bb3840c18ed425a0",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OASIS/retrieved_2021_01_26/OASIS_OAS1_0183_MR1_axis2_midslice/seg.npy",
+      "sha": "44a1271efed3ecb99bcf6515914adf7be2bec5fb",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/OASIS/retrieved_2021_01_26/OASIS_OAS1_0209_MR1_axis2_midslice/img.npy",
+      "sha": "41dcfbf7678994e0716ed589ac135c75afa973ea",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/OASIS/retrieved_2021_01_26/OASIS_OAS1_0209_MR1_axis2_midslice/scribble_0.npy",
+      "sha": "995cdb79477a4ea38349f73787cc65e3e0707c01",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OASIS/retrieved_2021_01_26/OASIS_OAS1_0209_MR1_axis2_midslice/scribble_1.npy",
+      "sha": "02016a053fd3487061ec68ba07df6331861ee0ff",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OASIS/retrieved_2021_01_26/OASIS_OAS1_0209_MR1_axis2_midslice/scribble_2.npy",
+      "sha": "e21e9c46d806704a1b476d2cf01ca85d6be98a04",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OASIS/retrieved_2021_01_26/OASIS_OAS1_0209_MR1_axis2_midslice/seg.npy",
+      "sha": "ee2b04c72a9b2babd73c10a9e4f8cde9ffe59d07",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/OASIS/retrieved_2021_01_26/OASIS_OAS1_0370_MR1_axis2_midslice/img.npy",
+      "sha": "dad1a0789f40c6c947854cff2f740d7ee49207c8",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/OASIS/retrieved_2021_01_26/OASIS_OAS1_0370_MR1_axis2_midslice/scribble_0.npy",
+      "sha": "90197e64b428fca3ebc6817facc8f6bca949e791",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OASIS/retrieved_2021_01_26/OASIS_OAS1_0370_MR1_axis2_midslice/scribble_1.npy",
+      "sha": "4f4cd002a8e773cf3b88058b14c2b0f96729aa9f",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OASIS/retrieved_2021_01_26/OASIS_OAS1_0370_MR1_axis2_midslice/scribble_2.npy",
+      "sha": "6db6d879bd93941cc286a1254d226e68a25040fa",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OASIS/retrieved_2021_01_26/OASIS_OAS1_0370_MR1_axis2_midslice/seg.npy",
+      "sha": "2b823d9c5cf2ad224b35d320a42b387206a3872c",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/OCTA500/OCTA_6M/10023_axis0_midslice/img.npy",
+      "sha": "d442ba9df26a1f350bc84b7f7c0ffae7f4f6a259",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/OCTA500/OCTA_6M/10023_axis0_midslice/scribble_0.npy",
+      "sha": "c63af6ba96218993f3cdad503da7457bacffb0fb",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OCTA500/OCTA_6M/10023_axis0_midslice/scribble_1.npy",
+      "sha": "53e2ec0db181f4ef4901ca84988a457e55a5e9f0",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OCTA500/OCTA_6M/10023_axis0_midslice/scribble_2.npy",
+      "sha": "261ae1501129153b389ea3743527db93407f4b41",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OCTA500/OCTA_6M/10023_axis0_midslice/seg.npy",
+      "sha": "625e4360bc206fbb786baf0a3c930b44deac9758",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/OCTA500/OCTA_6M/10029_axis0_midslice/img.npy",
+      "sha": "8ed01bf2166786050b3a1b35b039ca5a8b48af19",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/OCTA500/OCTA_6M/10029_axis0_midslice/scribble_0.npy",
+      "sha": "aeb2e50d2822e6571fdcce0c25f88a8f740fbbaf",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OCTA500/OCTA_6M/10029_axis0_midslice/scribble_1.npy",
+      "sha": "73633094cd9c4285a038b28e44f0f248c810057b",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OCTA500/OCTA_6M/10029_axis0_midslice/scribble_2.npy",
+      "sha": "119f2b97c452f2fca11072edd21c5b3b62e6bc1a",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OCTA500/OCTA_6M/10029_axis0_midslice/seg.npy",
+      "sha": "a99643f020f1caf7b5fa5e77e9155a070d17c980",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/OCTA500/OCTA_6M/10052_axis0_midslice/img.npy",
+      "sha": "d0bc624dc6bfba5062fdf4f7258aacd335134ff1",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/OCTA500/OCTA_6M/10052_axis0_midslice/scribble_0.npy",
+      "sha": "a6c9f6bd5fae340d804c4292de0ae406c3c6bc40",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OCTA500/OCTA_6M/10052_axis0_midslice/scribble_1.npy",
+      "sha": "9efcaee017ccc561b29a50f47ce1931ce1d17c5f",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OCTA500/OCTA_6M/10052_axis0_midslice/scribble_2.npy",
+      "sha": "af42dc6566a9e57b9d8f7a67ddb3ca583af8d4e5",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OCTA500/OCTA_6M/10052_axis0_midslice/seg.npy",
+      "sha": "3c2d291ca7158a2d482345b7232e4ff423738304",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/OCTA500/OCTA_6M/10080_axis0_midslice/img.npy",
+      "sha": "eb86d7cb588f94bf9bc7d9f418fa020fc06341dd",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/OCTA500/OCTA_6M/10080_axis0_midslice/scribble_0.npy",
+      "sha": "a9f06516037b50a7bd700893cd0d4b3d57edf956",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OCTA500/OCTA_6M/10080_axis0_midslice/scribble_1.npy",
+      "sha": "4dc5a90d1281f47d0444abaf8a47ea742697ccb4",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OCTA500/OCTA_6M/10080_axis0_midslice/scribble_2.npy",
+      "sha": "e0ef0f1b95786f845d9d80006ac5e578b1205c76",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OCTA500/OCTA_6M/10080_axis0_midslice/seg.npy",
+      "sha": "ff92fe6ad9934e4f316e35cf840c8260e7128574",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/OCTA500/OCTA_6M/10159_axis0_midslice/img.npy",
+      "sha": "7c3321313457bd17255d5a049db407b3e176497d",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/OCTA500/OCTA_6M/10159_axis0_midslice/scribble_0.npy",
+      "sha": "1ba329c93e974b0573a6a9acc778390728a808ed",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OCTA500/OCTA_6M/10159_axis0_midslice/scribble_1.npy",
+      "sha": "8bc7f9ae3ff617cbff87e9d5b59a52b629044e0d",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OCTA500/OCTA_6M/10159_axis0_midslice/scribble_2.npy",
+      "sha": "d9d5c472dbb2d50e4efa5de47d23f6561b26fade",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/OCTA500/OCTA_6M/10159_axis0_midslice/seg.npy",
+      "sha": "8dcb119b560fd524b34a20097365e3ab33ee425f",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/PAXRay/retrieved_2023_06_09/RibFrac182frontal_axis0_midslice/img.npy",
+      "sha": "fefd7a6b2b3f194d2e3af3989f9c41f089a0746d",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/PAXRay/retrieved_2023_06_09/RibFrac182frontal_axis0_midslice/scribble_0.npy",
+      "sha": "962c9d55117c544a4a763830bcc48d84a64d2dd2",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PAXRay/retrieved_2023_06_09/RibFrac182frontal_axis0_midslice/scribble_1.npy",
+      "sha": "5afccdac4bbfdfd7c6b79785c68f533cf7209df5",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PAXRay/retrieved_2023_06_09/RibFrac182frontal_axis0_midslice/scribble_2.npy",
+      "sha": "87cc25ccb341c712878890712f57e0176b7f477f",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PAXRay/retrieved_2023_06_09/RibFrac182frontal_axis0_midslice/seg.npy",
+      "sha": "04f5d06a3486c746e8982c0e59a1041a3c5ebafb",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/PAXRay/retrieved_2023_06_09/RibFrac215frontal_axis0_midslice/img.npy",
+      "sha": "fce2230376c37d8ef54a99443c0976c30ddc2d98",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/PAXRay/retrieved_2023_06_09/RibFrac215frontal_axis0_midslice/scribble_0.npy",
+      "sha": "9a4f9a5e2845801508fec5178e588898bf269160",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PAXRay/retrieved_2023_06_09/RibFrac215frontal_axis0_midslice/scribble_1.npy",
+      "sha": "8887252eef2705bb5b99b7dd3fa4cb228b9b1936",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PAXRay/retrieved_2023_06_09/RibFrac215frontal_axis0_midslice/scribble_2.npy",
+      "sha": "082558a6fc00436e8ef63d01fef1d5eeeb1d8e2c",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PAXRay/retrieved_2023_06_09/RibFrac215frontal_axis0_midslice/seg.npy",
+      "sha": "37109ed2da58b7a2f6769892d8a407cc26049d53",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/PAXRay/retrieved_2023_06_09/RibFrac266frontal_axis0_midslice/img.npy",
+      "sha": "5042cb7be77ff62dc99416132566e9fd9b1be48b",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/PAXRay/retrieved_2023_06_09/RibFrac266frontal_axis0_midslice/scribble_0.npy",
+      "sha": "202f559eae1b25f3fd9619fc38b8c7801eed535c",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PAXRay/retrieved_2023_06_09/RibFrac266frontal_axis0_midslice/scribble_1.npy",
+      "sha": "a14ac81bf130dce123e39af5bd0bb8dd1d6cf35f",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PAXRay/retrieved_2023_06_09/RibFrac266frontal_axis0_midslice/scribble_2.npy",
+      "sha": "e1a83b615dba6d243d1d9704ac4ecd7f535898a9",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PAXRay/retrieved_2023_06_09/RibFrac266frontal_axis0_midslice/seg.npy",
+      "sha": "4babd0795827acf2116786a30434a7b3eb0b6f44",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/PAXRay/retrieved_2023_06_09/RibFrac411frontal_axis0_midslice/img.npy",
+      "sha": "5e44f1cf5c5facfa7d9f631cca65194875c2d4df",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/PAXRay/retrieved_2023_06_09/RibFrac411frontal_axis0_midslice/scribble_0.npy",
+      "sha": "cf69a7e607855776841937f29eef5152cbdebf3a",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PAXRay/retrieved_2023_06_09/RibFrac411frontal_axis0_midslice/scribble_1.npy",
+      "sha": "2f4163219f88c2bd98d9eb2ec8a5e9ce28154cc8",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PAXRay/retrieved_2023_06_09/RibFrac411frontal_axis0_midslice/scribble_2.npy",
+      "sha": "e7ae9c953ce6da571e85f4b9b1ed6d99095d01c3",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PAXRay/retrieved_2023_06_09/RibFrac411frontal_axis0_midslice/seg.npy",
+      "sha": "03ec7f1063ab82c9efe0dd23cfcd7d24df96b889",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/PAXRay/retrieved_2023_06_09/RibFrac567frontal_axis0_midslice/img.npy",
+      "sha": "eb4fab7b8274dbd683e0ef2e1d99e3f6df89c5b2",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/PAXRay/retrieved_2023_06_09/RibFrac567frontal_axis0_midslice/scribble_0.npy",
+      "sha": "3b60df3a963f9759cf829349fb554c9e2f459e3b",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PAXRay/retrieved_2023_06_09/RibFrac567frontal_axis0_midslice/scribble_1.npy",
+      "sha": "710c7de9420a94e6cde5f3d0c8fe098ed1284d3d",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PAXRay/retrieved_2023_06_09/RibFrac567frontal_axis0_midslice/scribble_2.npy",
+      "sha": "082558a6fc00436e8ef63d01fef1d5eeeb1d8e2c",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PAXRay/retrieved_2023_06_09/RibFrac567frontal_axis0_midslice/seg.npy",
+      "sha": "618fdacd86d4f384be71510f600da4ef6977a486",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/PanDental/v2/101_axis0_midslice/img.npy",
+      "sha": "fbb0f88d2bc7932c9ecaebdafff1e6c7eb0e6e6c",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/PanDental/v2/101_axis0_midslice/scribble_0.npy",
+      "sha": "b2be3747e1fc44652866dd584aa262347e86bd21",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PanDental/v2/101_axis0_midslice/scribble_1.npy",
+      "sha": "30766236754d6bbfdf851965aa3264b7fa552322",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PanDental/v2/101_axis0_midslice/scribble_2.npy",
+      "sha": "c7dc0755e54e9c60f3411a2518a339e7a6eb2ffc",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PanDental/v2/101_axis0_midslice/seg.npy",
+      "sha": "5db973c1fb9589ee516d6c3cd171a05c45f741f0",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/PanDental/v2/15_axis0_midslice/img.npy",
+      "sha": "d218bc1cdafc441ea26a72409174efe6df48c2ae",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/PanDental/v2/15_axis0_midslice/scribble_0.npy",
+      "sha": "e4bdc61242772310684df1833b533383d4c17e71",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PanDental/v2/15_axis0_midslice/scribble_1.npy",
+      "sha": "dc237c2103203794a35af44668c306f615d9e60f",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PanDental/v2/15_axis0_midslice/scribble_2.npy",
+      "sha": "92968084bb14bf41d31dfe6d370dd432eed9bc37",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PanDental/v2/15_axis0_midslice/seg.npy",
+      "sha": "7d177f2d22de458973c2885eb1b93adf5be546d2",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/PanDental/v2/16_axis0_midslice/img.npy",
+      "sha": "f2bef817b1a8a424d87d2841fe7e82f3988cd8c8",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/PanDental/v2/16_axis0_midslice/scribble_0.npy",
+      "sha": "72bc05d106ed7266108864a94b859306a9c361cf",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PanDental/v2/16_axis0_midslice/scribble_1.npy",
+      "sha": "b78cee6a31f3995769e3acb537d580b081d0fce9",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PanDental/v2/16_axis0_midslice/scribble_2.npy",
+      "sha": "8ec73f609cf99a8908a0e1bfe2996ca6d0d52f5e",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PanDental/v2/16_axis0_midslice/seg.npy",
+      "sha": "b70ddca6b60d50a676559ccd7cbf960e74c42609",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/PanDental/v2/47_axis0_midslice/img.npy",
+      "sha": "3663241083e2eb232efccf2bddb44031a70b44ae",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/PanDental/v2/47_axis0_midslice/scribble_0.npy",
+      "sha": "a267ad1297dd6e84de026e3f46b502c79588d57a",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PanDental/v2/47_axis0_midslice/scribble_1.npy",
+      "sha": "bf1083c627443180f0cac402fafc95d99618a3a5",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PanDental/v2/47_axis0_midslice/scribble_2.npy",
+      "sha": "f2e3a59fb1c099cd97195b4aa865df78188e716e",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PanDental/v2/47_axis0_midslice/seg.npy",
+      "sha": "29b80d87c914d8380bcc4a4a2e5c53f4cf75ac2e",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/PanDental/v2/52_axis0_midslice/img.npy",
+      "sha": "3674386b875cfecf18e007f7564f6c12a150a7e4",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/PanDental/v2/52_axis0_midslice/scribble_0.npy",
+      "sha": "7113d696991c05c9121ef56607b225dba92da1b2",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PanDental/v2/52_axis0_midslice/scribble_1.npy",
+      "sha": "50b1348b5c46a210ee08ccd2a54eb252f54d9a35",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PanDental/v2/52_axis0_midslice/scribble_2.npy",
+      "sha": "4929aedc780e30d5b4a27c1e3865d5c10d5e6d06",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/PanDental/v2/52_axis0_midslice/seg.npy",
+      "sha": "d09547c8186b3128abe202d12c398aaed873b4a0",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/README.md",
+      "sha": "36c70c8edc77ea80426ea617ad1382fde104f0af",
+      "mode": "100644",
+      "bytes": 10592
+    },
+    {
+      "path": "MedScribble/SCD/VIS_human/p12_axis2_midslice/img.npy",
+      "sha": "d6ff6170c9e135bf1a3f17580cc4a910445aa902",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/SCD/VIS_human/p12_axis2_midslice/scribble_0.npy",
+      "sha": "32fff9ade7c9df0301293ff60879cabc6d8e8978",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/SCD/VIS_human/p12_axis2_midslice/scribble_1.npy",
+      "sha": "5de3fe44d284f80518215b966ae408657e8b284b",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/SCD/VIS_human/p12_axis2_midslice/scribble_2.npy",
+      "sha": "18c7c8d58266671087ef18c47fb18e1dc373d129",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/SCD/VIS_human/p12_axis2_midslice/seg.npy",
+      "sha": "ffd171beb3b4f61cca3923696963a007f7041c66",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/SCD/VIS_human/p7_axis2_midslice/img.npy",
+      "sha": "2165a0026a603da68241278e212768c21b679427",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/SCD/VIS_human/p7_axis2_midslice/scribble_0.npy",
+      "sha": "08b88a621eb11fde946a550f3faf4ea90ceb0e61",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/SCD/VIS_human/p7_axis2_midslice/scribble_1.npy",
+      "sha": "347669d732afbcd99a6118f7e5fce2364d95a0fd",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/SCD/VIS_human/p7_axis2_midslice/scribble_2.npy",
+      "sha": "3af47c837b9827f692d8df4a7f9eb566c1eb3f1f",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/SCD/VIS_human/p7_axis2_midslice/seg.npy",
+      "sha": "d7f8468e26c99721f282bd897b347cbd0a7e0211",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/SCD/VIS_human/p8_axis2_midslice/img.npy",
+      "sha": "8df3811419ac1bb32d48da13ecfc87d8d4efe1de",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/SCD/VIS_human/p8_axis2_midslice/scribble_0.npy",
+      "sha": "59a81bfdb611d75e1bcca24eeb4948f5c5d946d6",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/SCD/VIS_human/p8_axis2_midslice/scribble_1.npy",
+      "sha": "0caf626548880b011f65da0bfb841113c1493bf2",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/SCD/VIS_human/p8_axis2_midslice/scribble_2.npy",
+      "sha": "ac33536bb8670bd81de37c5765e1a587c1e3fdb3",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/SCD/VIS_human/p8_axis2_midslice/seg.npy",
+      "sha": "7522f904f48e305a9c994f22088b11218b92be1d",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/STARE/retrieved_2021_12_06/im0044_axis0_midslice/img.npy",
+      "sha": "7d45f36c1a6beafc542b13295fecb39c4fdc169d",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/STARE/retrieved_2021_12_06/im0044_axis0_midslice/scribble_0.npy",
+      "sha": "07897f8729664e7c2b49429592392305da5b75ef",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/STARE/retrieved_2021_12_06/im0044_axis0_midslice/scribble_1.npy",
+      "sha": "53cd4ad3b1b5e1726a1423be5b16426d1566c382",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/STARE/retrieved_2021_12_06/im0044_axis0_midslice/scribble_2.npy",
+      "sha": "2e692ddde71756f074fe77400e6bbae333a38c69",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/STARE/retrieved_2021_12_06/im0044_axis0_midslice/seg.npy",
+      "sha": "a04ad61ad2134749215d9441552120507c86834b",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/STARE/retrieved_2021_12_06/im0082_axis0_midslice/img.npy",
+      "sha": "cb8f5ca3d6e20565d51d8ad6e918efa770d0bd82",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/STARE/retrieved_2021_12_06/im0082_axis0_midslice/scribble_0.npy",
+      "sha": "217bf6dda31f16441b8226f50eca9e0fef88f6be",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/STARE/retrieved_2021_12_06/im0082_axis0_midslice/scribble_1.npy",
+      "sha": "1a8abde99b1fa128801d911e55a86d63cbfc5b4e",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/STARE/retrieved_2021_12_06/im0082_axis0_midslice/scribble_2.npy",
+      "sha": "f2da2c61983d5aa33d62bcd425f77aaae177e143",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/STARE/retrieved_2021_12_06/im0082_axis0_midslice/seg.npy",
+      "sha": "eded9cd2a19329c4141646ffb9a2d901d4f9692c",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/STARE/retrieved_2021_12_06/im0239_axis0_midslice/img.npy",
+      "sha": "fa14fadfba552120e600eb1df61093d258c1e16d",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/STARE/retrieved_2021_12_06/im0239_axis0_midslice/scribble_0.npy",
+      "sha": "ad4764d8fde6905440f12edbb92a34f296a4c296",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/STARE/retrieved_2021_12_06/im0239_axis0_midslice/scribble_1.npy",
+      "sha": "202926ff53c98f4aeb1adb80e7b32d23b04ca339",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/STARE/retrieved_2021_12_06/im0239_axis0_midslice/scribble_2.npy",
+      "sha": "7493daad2c611fd9aba590e1f521832eff0946d4",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/STARE/retrieved_2021_12_06/im0239_axis0_midslice/seg.npy",
+      "sha": "116f10db9f63915074779ca7e040f075528645e6",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/STARE/retrieved_2021_12_06/im0255_axis0_midslice/img.npy",
+      "sha": "8329495d7b9806d6e63d2dbba879076ec7ce2132",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/STARE/retrieved_2021_12_06/im0255_axis0_midslice/scribble_0.npy",
+      "sha": "0a665f9da0904ff94e006404b8508f4df477f4be",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/STARE/retrieved_2021_12_06/im0255_axis0_midslice/scribble_1.npy",
+      "sha": "bc6c4af8ffe30b916452f56ef09166f7f87ba2e0",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/STARE/retrieved_2021_12_06/im0255_axis0_midslice/scribble_2.npy",
+      "sha": "40b591e8c6e207dafe8240ef5ab81557be2cb6dd",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/STARE/retrieved_2021_12_06/im0255_axis0_midslice/seg.npy",
+      "sha": "280ca4266b4bf91c3ad94b723f1c58a97ee979e7",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/SpineWeb/Dataset7/Subject04_axis0_midslice/scribble_0.npy",
+      "sha": "8326f81f5404e66d689dcdb94c560601b8786e2e",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/SpineWeb/Dataset7/Subject04_axis0_midslice/scribble_1.npy",
+      "sha": "fdffcdafa12bce8b9b4a3016a59a607d294e46fd",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/SpineWeb/Dataset7/Subject04_axis0_midslice/scribble_2.npy",
+      "sha": "31e41bd81ad19a471556ed1e77729edec4b8564b",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/SpineWeb/Dataset7/Subject13_axis0_midslice/scribble_0.npy",
+      "sha": "5e9dc022f3727e1c91fd7e01526f640688651f98",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/SpineWeb/Dataset7/Subject13_axis0_midslice/scribble_1.npy",
+      "sha": "8236112a37aebd3cfecb2f81324fa180309a1b1d",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/SpineWeb/Dataset7/Subject13_axis0_midslice/scribble_2.npy",
+      "sha": "8a002f17e263935069a347639d7012570c62bb02",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/SpineWeb/Dataset7/Subject14_axis0_midslice/scribble_0.npy",
+      "sha": "d0b7f8f82286c6fae8f67f97f582d67834461b7c",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/SpineWeb/Dataset7/Subject14_axis0_midslice/scribble_1.npy",
+      "sha": "63d4531e57586159e732e15844d6475976208d0e",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/SpineWeb/Dataset7/Subject14_axis0_midslice/scribble_2.npy",
+      "sha": "8958b17916d743f14c1ab427376f41bceb198887",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/WBC/CV/004_axis0_midslice/img.npy",
+      "sha": "45e94b33012ca7259e9a29abb67982708e27623a",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/WBC/CV/004_axis0_midslice/scribble_0.npy",
+      "sha": "f6a9e070d4bacc084c1f372c414d71e41cbb5104",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/WBC/CV/004_axis0_midslice/scribble_1.npy",
+      "sha": "bf66a379d5bdfb1e53747699427b5e66ea4e2b5c",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/WBC/CV/004_axis0_midslice/scribble_2.npy",
+      "sha": "643fba8f880806e1cd445e8a4551afc13a823ae4",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/WBC/CV/004_axis0_midslice/seg.npy",
+      "sha": "432f466926f7efcfc0aad6387b2238ccf715f8a3",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/WBC/CV/008_axis0_midslice/img.npy",
+      "sha": "266738790ffcf4e10b2c595cc25571349be72ef4",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/WBC/CV/008_axis0_midslice/scribble_0.npy",
+      "sha": "c18502ba49e11481f9988d2092bad5c5c0575e69",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/WBC/CV/008_axis0_midslice/scribble_1.npy",
+      "sha": "243c34767414dfbc634f6d94bdf604f3d3e6a74d",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/WBC/CV/008_axis0_midslice/scribble_2.npy",
+      "sha": "a0e96e3b465cd286535d9d5e34e06c69e7576e00",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/WBC/CV/008_axis0_midslice/seg.npy",
+      "sha": "78ec6fb8c5095f3650dc9d5eb3dfbea389185bb2",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/WBC/CV/025_axis0_midslice/img.npy",
+      "sha": "4edc22fb543164be8d8098a98a9257f2cef83741",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/WBC/CV/025_axis0_midslice/scribble_0.npy",
+      "sha": "8a3815a3e87d9ee03b6e8f475239134ed0b6f9ba",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/WBC/CV/025_axis0_midslice/scribble_1.npy",
+      "sha": "69782680b244928b6af05f174dfac953d2c1965a",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/WBC/CV/025_axis0_midslice/scribble_2.npy",
+      "sha": "286fd202e0d5c3e466f474cf46d16a403843f45e",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/WBC/CV/025_axis0_midslice/seg.npy",
+      "sha": "e1aa84025559b599cd6361da0f8671de02d8347d",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/WBC/CV/036_axis0_midslice/img.npy",
+      "sha": "a587817f08df09a378a8e0ebb178f845fe56eb00",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/WBC/CV/036_axis0_midslice/scribble_0.npy",
+      "sha": "4f370ddefaed40d5307fb044adcfc359270c45d9",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/WBC/CV/036_axis0_midslice/scribble_1.npy",
+      "sha": "5d809a41147bc9c934b064dad5e2248ec1f110a1",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/WBC/CV/036_axis0_midslice/scribble_2.npy",
+      "sha": "a0fbd92accc31a2023458e67889817e50559ae55",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/WBC/CV/036_axis0_midslice/seg.npy",
+      "sha": "1fa591f400ca08a93a23794547dd81d55197570a",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/WBC/CV/056_axis0_midslice/img.npy",
+      "sha": "b6e44a5479afd788765dca1084ad93972a575e43",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/WBC/CV/056_axis0_midslice/scribble_0.npy",
+      "sha": "ec78722de472762a583bf751cac16a2bc17841dc",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/WBC/CV/056_axis0_midslice/scribble_1.npy",
+      "sha": "2437acbb5cb0932fd61d7b99e5f9b35d9cc04d25",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/WBC/CV/056_axis0_midslice/scribble_2.npy",
+      "sha": "24fe29a30dd1fe56af8ed66cc3e1e182f981d0ce",
+      "mode": "100644",
+      "bytes": 524416
+    },
+    {
+      "path": "MedScribble/WBC/CV/056_axis0_midslice/seg.npy",
+      "sha": "82fa016f05d71996b4d06dda5aa4fc7fc36a3ed9",
+      "mode": "100644",
+      "bytes": 262272
+    },
+    {
+      "path": "MedScribble/tutorial.ipynb",
+      "sha": "41ce8274b1e7d32cc6d7e2c481202b9aa6365907",
+      "mode": "100644",
+      "bytes": 18308070
+    },
+    {
+      "path": "README.md",
+      "sha": "18bd09843694778f6075b712ff1ed4371d4c8cbb",
+      "mode": "100644",
+      "bytes": 8908
+    },
+    {
+      "path": "checkpoints/README.md",
+      "sha": "8967192f0bd771c34a2f07bac8ed8a0d2527742f",
+      "mode": "100644",
+      "bytes": 22
+    },
+    {
+      "path": "checkpoints/download.sh",
+      "sha": "3a715f9044091a78817ebb84915b9d8d9ab3bbe9",
+      "mode": "100644",
+      "bytes": 350
+    },
+    {
+      "path": "configs/finetune_unet.yaml",
+      "sha": "3c09c1618370c735b6c3ef55be75c45c446846d8",
+      "mode": "100644",
+      "bytes": 4018
+    },
+    {
+      "path": "configs/train_unet.yaml",
+      "sha": "9166fc9ed31a732f7cd61917c7311069d2e2f8f1",
+      "mode": "100644",
+      "bytes": 3885
+    },
+    {
+      "path": "demos/README.md",
+      "sha": "6adcd52493f21e41a35ec5126e19cb1a91c17f21",
+      "mode": "100644",
+      "bytes": 501
+    },
+    {
+      "path": "demos/app.py",
+      "sha": "10e9008023246d6929f55d5a5afbea81af5bbe9b",
+      "mode": "100644",
+      "bytes": 29836
+    },
+    {
+      "path": "demos/examples/TotalSegmentator_left_hip_maxslice_res256_s0137.png",
+      "sha": "ff23515c77a7018d7c999560811b5c09d5a6dee5",
+      "mode": "100644",
+      "bytes": 79056
+    },
+    {
+      "path": "demos/examples/TotalSegmentator_midslice_res256_s0716.png",
+      "sha": "26381b3e734e09742608911e3a9c874a21179ddb",
+      "mode": "100644",
+      "bytes": 71617
+    },
+    {
+      "path": "demos/examples/TotalSegmentator_midslice_res256_s0716_seg.npy",
+      "sha": "2a4fc71b0abff62a85a6d5c1ff5b57824179eff8",
+      "mode": "100644",
+      "bytes": 522368
+    },
+    {
+      "path": "notebooks/prompt_generator.ipynb",
+      "sha": "c8ffa0c2e6bcabe676e07b4a97143fd4160b669d",
+      "mode": "100644",
+      "bytes": 1476920
+    },
+    {
+      "path": "notebooks/training.ipynb",
+      "sha": "486444b1422cf9ac199fd7f2bed7a2e282f4e877",
+      "mode": "100644",
+      "bytes": 234884
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "f8c70417a5d68bdabf93421b871ea504b45e34d3",
+      "mode": "100644",
+      "bytes": 49
+    },
+    {
+      "path": "requirements_training.txt",
+      "sha": "d705275568368655c40a4354c0a5383459a0162b",
+      "mode": "100644",
+      "bytes": 151
+    },
+    {
+      "path": "scribbleprompt/__init__.py",
+      "sha": "cbf4eb66d7a094373a8a30bbda1e69ff9a00841c",
+      "mode": "100644",
+      "bytes": 86
+    },
+    {
+      "path": "scribbleprompt/analysis/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "scribbleprompt/analysis/pertask.py",
+      "sha": "20a8129082f49533d3be63feea769f8c7fe36dd1",
+      "mode": "100644",
+      "bytes": 443
+    },
+    {
+      "path": "scribbleprompt/analysis/plot.py",
+      "sha": "6279d544d458a102f25366fa34b297e1825df2bf",
+      "mode": "100644",
+      "bytes": 2944
+    },
+    {
+      "path": "scribbleprompt/augmentation/__init__.py",
+      "sha": "fac33bbbe20e5438dbfb3dc3c3b43dee8e936d60",
+      "mode": "100644",
+      "bytes": 661
+    },
+    {
+      "path": "scribbleprompt/augmentation/channel.py",
+      "sha": "22a4ff212a473ba770179ca7cf64b6067815823f",
+      "mode": "100644",
+      "bytes": 2867
+    },
+    {
+      "path": "scribbleprompt/augmentation/common.py",
+      "sha": "a2aedd3ba3039029bd95da7ee012b390ce3518de",
+      "mode": "100644",
+      "bytes": 1378
+    },
+    {
+      "path": "scribbleprompt/augmentation/containers.py",
+      "sha": "a53615188c146173cfd88d45a37e37f8f3b836cc",
+      "mode": "100644",
+      "bytes": 2894
+    },
+    {
+      "path": "scribbleprompt/augmentation/geometry.py",
+      "sha": "f8e9bddbc2b10be1e78aaa387522587261f5e1c1",
+      "mode": "100644",
+      "bytes": 730
+    },
+    {
+      "path": "scribbleprompt/augmentation/label.py",
+      "sha": "4574b936e053f6031e82f6eeea6df8344919aa86",
+      "mode": "100644",
+      "bytes": 5067
+    },
+    {
+      "path": "scribbleprompt/augmentation/paired.py",
+      "sha": "73e2c22899790dc7c68b954be012dec2e1f4cb93",
+      "mode": "100644",
+      "bytes": 10285
+    },
+    {
+      "path": "scribbleprompt/augmentation/task.py",
+      "sha": "c8ce7b992b7c8f8d59450db7af5fdc7656c7f3b5",
+      "mode": "100644",
+      "bytes": 2489
+    },
+    {
+      "path": "scribbleprompt/augmentation/variable.py",
+      "sha": "ddc70552ab5914f8a0a0760fb131a95ef5bbaf9a",
+      "mode": "100644",
+      "bytes": 8863
+    },
+    {
+      "path": "scribbleprompt/callbacks/__init__.py",
+      "sha": "2d26aecc378477a848fc02713f470271ba61a100",
+      "mode": "100644",
+      "bytes": 30
+    },
+    {
+      "path": "scribbleprompt/callbacks/epoch.py",
+      "sha": "9ec6ff800f468fef6eae08171b92114c3aadbf58",
+      "mode": "100644",
+      "bytes": 892
+    },
+    {
+      "path": "scribbleprompt/datasets/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "scribbleprompt/datasets/superpixel.py",
+      "sha": "ca55456ef5fdb002817a61844ce3f2c9d0aa1ab2",
+      "mode": "100644",
+      "bytes": 3785
+    },
+    {
+      "path": "scribbleprompt/datasets/wbc.py",
+      "sha": "9c9a111ed630b0a6a3e74c653081163885a12e51",
+      "mode": "100644",
+      "bytes": 3209
+    },
+    {
+      "path": "scribbleprompt/experiment/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "scribbleprompt/experiment/base.py",
+      "sha": "ca163629ef720adb64ec6a423a99b79e39ff040e",
+      "mode": "100644",
+      "bytes": 13217
+    },
+    {
+      "path": "scribbleprompt/experiment/unet.py",
+      "sha": "1b674597190e24c621afe79d9aca05583261ed4e",
+      "mode": "100644",
+      "bytes": 14631
+    },
+    {
+      "path": "scribbleprompt/experiment/utils.py",
+      "sha": "2956815aeea7e00f458a165cdf09666a7a34847d",
+      "mode": "100644",
+      "bytes": 918
+    },
+    {
+      "path": "scribbleprompt/interactions/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "scribbleprompt/interactions/boxes.py",
+      "sha": "34ccb5c5a9797a3d351833ab47d72a6bc1652802",
+      "mode": "100644",
+      "bytes": 3084
+    },
+    {
+      "path": "scribbleprompt/interactions/clicks.py",
+      "sha": "e5ee95001b53451652e446468e28c05cdb7ed087",
+      "mode": "100644",
+      "bytes": 17511
+    },
+    {
+      "path": "scribbleprompt/interactions/embed.py",
+      "sha": "fc67fba4297c9f614167aba812c12921684781b5",
+      "mode": "100644",
+      "bytes": 2571
+    },
+    {
+      "path": "scribbleprompt/interactions/prompt_generator.py",
+      "sha": "9b21b54ae20f6188b1fc908d0099ee7272fc1f74",
+      "mode": "100644",
+      "bytes": 22865
+    },
+    {
+      "path": "scribbleprompt/interactions/scribbles.py",
+      "sha": "3f3a121483880cf6c821a1b94ae42462321df131",
+      "mode": "100644",
+      "bytes": 24391
+    },
+    {
+      "path": "scribbleprompt/interactions/utils.py",
+      "sha": "96316ea1765a2756b456d799422937c48febe8e5",
+      "mode": "100644",
+      "bytes": 5271
+    },
+    {
+      "path": "scribbleprompt/loss/__init__.py",
+      "sha": "7a60b05b82944c4830de10f2f6b08117751c8c46",
+      "mode": "100644",
+      "bytes": 37
+    },
+    {
+      "path": "scribbleprompt/loss/focal_dice.py",
+      "sha": "69fc087a978601b14bf85d449f1ce438f72dda19",
+      "mode": "100644",
+      "bytes": 3883
+    },
+    {
+      "path": "scribbleprompt/models/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "scribbleprompt/models/network.py",
+      "sha": "21fc3fdea99a333ed763b78c06b3c77fa4695d8c",
+      "mode": "100644",
+      "bytes": 3742
+    },
+    {
+      "path": "scribbleprompt/models/sam.py",
+      "sha": "e528118ace981905fe9a0cd56f4484bed8ac53a7",
+      "mode": "100644",
+      "bytes": 11166
+    },
+    {
+      "path": "scribbleprompt/models/unet.py",
+      "sha": "68003b612147d8ab9f9a325e389d1b4caa1ca278",
+      "mode": "100644",
+      "bytes": 9451
+    },
+    {
+      "path": "segment_anything/README.md",
+      "sha": "6c4c9c198fadfd1765066f840911b70dc73e5231",
+      "mode": "100644",
+      "bytes": 259
+    },
+    {
+      "path": "segment_anything/__init__.py",
+      "sha": "34383d83f5e76bc801f31b20e5651e383be348b6",
+      "mode": "100644",
+      "bytes": 427
+    },
+    {
+      "path": "segment_anything/automatic_mask_generator.py",
+      "sha": "d5a8c969207f119feff7087f94e044403acdff00",
+      "mode": "100644",
+      "bytes": 15148
+    },
+    {
+      "path": "segment_anything/build_sam.py",
+      "sha": "1e326349effd49eee233515360ee4a101449c4f1",
+      "mode": "100644",
+      "bytes": 2961
+    },
+    {
+      "path": "segment_anything/modeling/__init__.py",
+      "sha": "38e906243d898d7fc071c0fe218338c5cace3ea1",
+      "mode": "100644",
+      "bytes": 385
+    },
+    {
+      "path": "segment_anything/modeling/common.py",
+      "sha": "2bf15236a3eb24d8526073bc4fa2b274cccb3f96",
+      "mode": "100644",
+      "bytes": 1479
+    },
+    {
+      "path": "segment_anything/modeling/image_encoder.py",
+      "sha": "66351d9d7c589be693f4b3485901d3bdfed54d4a",
+      "mode": "100644",
+      "bytes": 14420
+    },
+    {
+      "path": "segment_anything/modeling/mask_decoder.py",
+      "sha": "d2bc28b38ad3e7ecc500199571d18bcc67b4b3a7",
+      "mode": "100644",
+      "bytes": 6750
+    },
+    {
+      "path": "segment_anything/modeling/prompt_encoder.py",
+      "sha": "c3143f4f8e02ddd7ca8587b40ff5d47c3a6b7ef3",
+      "mode": "100644",
+      "bytes": 8594
+    },
+    {
+      "path": "segment_anything/modeling/sam.py",
+      "sha": "8074cff6b40addc6b66f7ab4962218eef20da13c",
+      "mode": "100644",
+      "bytes": 7226
+    },
+    {
+      "path": "segment_anything/modeling/transformer.py",
+      "sha": "28fafea52288603fea275f3a100790471825c34a",
+      "mode": "100644",
+      "bytes": 8397
+    },
+    {
+      "path": "segment_anything/predictor.py",
+      "sha": "8a6e6d816955b4c6097e1de6ce6e4ed3bafe327c",
+      "mode": "100644",
+      "bytes": 11649
+    },
+    {
+      "path": "segment_anything/utils/__init__.py",
+      "sha": "5277f46157403e47fd830fc519144b97ef69d4ae",
+      "mode": "100644",
+      "bytes": 197
+    },
+    {
+      "path": "segment_anything/utils/amg.py",
+      "sha": "be064071ef399fea96c673ad173689656c23534a",
+      "mode": "100644",
+      "bytes": 12712
+    },
+    {
+      "path": "segment_anything/utils/onnx.py",
+      "sha": "3196bdf4b782e6eeb3da4ad66ef3c7b1741535fe",
+      "mode": "100644",
+      "bytes": 5812
+    },
+    {
+      "path": "segment_anything/utils/transforms.py",
+      "sha": "c08ba1e3db751f3a5483a003be38c69c2cf2df85",
+      "mode": "100644",
+      "bytes": 3972
+    },
+    {
+      "path": "setup.py",
+      "sha": "ccb9a07e366d045538a9b35b7cee2df326b92f0a",
+      "mode": "100644",
+      "bytes": 459
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

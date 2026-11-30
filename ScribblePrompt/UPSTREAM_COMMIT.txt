@@ -1,0 +1,6 @@
+Original source: https://github.com/halleewong/ScribblePrompt
+Resolved source: https://github.com/halleewong/ScribblePrompt
+Imported upstream SHA: 182c44975f77749b559974ce8db558c8bde57788
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30
