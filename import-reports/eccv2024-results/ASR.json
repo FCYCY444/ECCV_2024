@@ -1,0 +1,216 @@
+{
+  "folder": "ASR",
+  "repo": "zhongshsh/ASR",
+  "resolved_repo": "zhongshsh/ASR",
+  "status": "imported",
+  "upstream_commit": "59c07a3c1945a709d7cd5514be25e9d9c79cc097",
+  "ref": "main",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "b4d23fdec0847092741972ed0b6eea5255a5c885196cd27569c6fd30a805023d",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 32,
+  "code_file_count": 11,
+  "source_bytes": 130886238,
+  "example_file": "run.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "82f927558a3dff0ea8c20858856e70779fd02c93",
+      "mode": "100644",
+      "bytes": 3139
+    },
+    {
+      "path": "LICENSE",
+      "sha": "d565447fdc796812819c4adce707a00299273da0",
+      "mode": "100644",
+      "bytes": 1071
+    },
+    {
+      "path": "README.md",
+      "sha": "7edd141836bb1f2b06e01bd28885b12a7922237d",
+      "mode": "100644",
+      "bytes": 4775
+    },
+    {
+      "path": "checkpoints/cifar100-resnet164-senet-asr-both/checkpoint.pth.tar",
+      "sha": "08c77f4a5463b887b16655c0d5c322b874b8a51d",
+      "mode": "100644",
+      "bytes": 18205654
+    },
+    {
+      "path": "checkpoints/cifar100-resnet164-senet-asr-both/log.eps",
+      "sha": "828c6a6b6f07451e5bc490b7a0c1b741a9931994",
+      "mode": "100644",
+      "bytes": 34625
+    },
+    {
+      "path": "checkpoints/cifar100-resnet164-senet-asr-both/log.txt",
+      "sha": "7d7475ece08dc43cc95b0149f53f55e4feb71237",
+      "mode": "100644",
+      "bytes": 7930
+    },
+    {
+      "path": "checkpoints/cifar100-resnet164-senet-asr-both/model_best.pth.tar",
+      "sha": "6372261b6ad1b505ad6d6430e8286ceb83be3fb0",
+      "mode": "100644",
+      "bytes": 18205654
+    },
+    {
+      "path": "checkpoints/cifar100-resnet164-senet-asr/checkpoint.pth.tar",
+      "sha": "8d5b52543659456dc40290567fa3a78b27ce5144",
+      "mode": "100644",
+      "bytes": 16430966
+    },
+    {
+      "path": "checkpoints/cifar100-resnet164-senet-asr/log.eps",
+      "sha": "65387f0579efe3100b4c7394c385b1ce65a87bc5",
+      "mode": "100644",
+      "bytes": 34788
+    },
+    {
+      "path": "checkpoints/cifar100-resnet164-senet-asr/log.txt",
+      "sha": "19c74a6c672a03d3fca11290913c82b2b11371dd",
+      "mode": "100644",
+      "bytes": 7928
+    },
+    {
+      "path": "checkpoints/cifar100-resnet164-senet-asr/model_best.pth.tar",
+      "sha": "a796021a8a189f064fa495d8e206990d27a8401a",
+      "mode": "100644",
+      "bytes": 16430966
+    },
+    {
+      "path": "checkpoints/cifar100-resnet164-senet/checkpoint.pth.tar",
+      "sha": "d533ec53f73fdbe6f917387a682dc5fbd1b266cc",
+      "mode": "100644",
+      "bytes": 16190498
+    },
+    {
+      "path": "checkpoints/cifar100-resnet164-senet/log.eps",
+      "sha": "5861fd70cb81460411e91468fbf0143f6a55b90a",
+      "mode": "100644",
+      "bytes": 34961
+    },
+    {
+      "path": "checkpoints/cifar100-resnet164-senet/log.txt",
+      "sha": "0904fa3ae440cf759285933f4ed99248b7d150cb",
+      "mode": "100644",
+      "bytes": 7928
+    },
+    {
+      "path": "checkpoints/cifar100-resnet164-senet/model_best.pth.tar",
+      "sha": "b6d247b3ef1b2ed3150bfd397f67ae7db5680b4e",
+      "mode": "100644",
+      "bytes": 16190498
+    },
+    {
+      "path": "checkpoints/cifar100-resnet164/checkpoint.pth.tar",
+      "sha": "fe57d1227f560e72a253294dece940b62ecfc136",
+      "mode": "100644",
+      "bytes": 14415874
+    },
+    {
+      "path": "checkpoints/cifar100-resnet164/log.eps",
+      "sha": "a3f6177842da8c1d89c5c97eddbfbc88e11415cb",
+      "mode": "100644",
+      "bytes": 34955
+    },
+    {
+      "path": "checkpoints/cifar100-resnet164/log.txt",
+      "sha": "797f584b0812a7a690da8235cccc7475aa50086c",
+      "mode": "100644",
+      "bytes": 7921
+    },
+    {
+      "path": "checkpoints/cifar100-resnet164/model_best.pth.tar",
+      "sha": "a2c1b6b4178924ec05ff799cf431899b96b1714f",
+      "mode": "100644",
+      "bytes": 14415874
+    },
+    {
+      "path": "images/arch.jpg",
+      "sha": "de16fab1801e53d2f507c88a6ec23dd0c38cf872",
+      "mode": "100644",
+      "bytes": 187490
+    },
+    {
+      "path": "models/__init__.py",
+      "sha": "7108c9049e0d858ee8b5ddb32cda925d40f485f6",
+      "mode": "100644",
+      "bytes": 62
+    },
+    {
+      "path": "models/asr.py",
+      "sha": "c6b83fca233a77f08f8d0d2007b29fb65537fcf8",
+      "mode": "100644",
+      "bytes": 1799
+    },
+    {
+      "path": "models/modules/__init__.py",
+      "sha": "8950ebb70f1d7d946cdc3b86c4e79d3e5a53b178",
+      "mode": "100644",
+      "bytes": 21
+    },
+    {
+      "path": "models/modules/senet.py",
+      "sha": "4dc90d289ef14c4d3c62f86e576cfccad8576925",
+      "mode": "100644",
+      "bytes": 1035
+    },
+    {
+      "path": "models/resnet.py",
+      "sha": "148a82f8a8636cc975390770c3f64780cc265bb0",
+      "mode": "100644",
+      "bytes": 6158
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "12b6da9b8b607db9193ea206147e0cce8709ee38",
+      "mode": "100644",
+      "bytes": 24
+    },
+    {
+      "path": "run.py",
+      "sha": "85aa7cee5a729fab840642013aee8b289b12eca0",
+      "mode": "100644",
+      "bytes": 13790
+    },
+    {
+      "path": "utils/__init__.py",
+      "sha": "312d4be3139e0c452d0f4299cb08889209406ada",
+      "mode": "100644",
+      "bytes": 107
+    },
+    {
+      "path": "utils/eval.py",
+      "sha": "755aa32ff3f235c0e83200a86410aa3f1262826a",
+      "mode": "100644",
+      "bytes": 528
+    },
+    {
+      "path": "utils/logger.py",
+      "sha": "c4d9df8703d876f5a2abd4fa0c235e859eebbd01",
+      "mode": "100644",
+      "bytes": 3313
+    },
+    {
+      "path": "utils/misc.py",
+      "sha": "0e0c62c4c228ca4cdc6e64f3cd488db4168c757f",
+      "mode": "100644",
+      "bytes": 2157
+    },
+    {
+      "path": "utils/visualize.py",
+      "sha": "60239453be67a5bae16c10678cde501f3bbddfad",
+      "mode": "100644",
+      "bytes": 3749
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

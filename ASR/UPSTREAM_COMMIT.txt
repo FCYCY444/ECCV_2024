@@ -1,0 +1,6 @@
+Original source: https://github.com/zhongshsh/ASR
+Resolved source: https://github.com/zhongshsh/ASR
+Imported upstream SHA: 59c07a3c1945a709d7cd5514be25e9d9c79cc097
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30
