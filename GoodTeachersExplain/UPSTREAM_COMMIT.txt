@@ -1,0 +1,6 @@
+Original source: https://github.com/m-parchami/GoodTeachersExplain
+Resolved source: https://github.com/m-parchami/GoodTeachersExplain
+Imported upstream SHA: a1b7bb532bff395988e6695d65a49461bfedb099
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-11-30

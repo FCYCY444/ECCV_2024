@@ -1,0 +1,468 @@
+{
+  "folder": "GoodTeachersExplain",
+  "repo": "m-parchami/GoodTeachersExplain",
+  "resolved_repo": "m-parchami/GoodTeachersExplain",
+  "status": "imported",
+  "upstream_commit": "a1b7bb532bff395988e6695d65a49461bfedb099",
+  "ref": "main",
+  "checked_on": "2026-11-30",
+  "manifest_fingerprint": "6ef4e5b6b55dbbb00eb71bb1e2885bad68bf3876da92eefd1ae40f759aaaea90",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 74,
+  "code_file_count": 71,
+  "source_bytes": 479999,
+  "example_file": "evaluate.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "b0ec3af454709d3560d58a9773ab1b926b2d9038",
+      "mode": "100644",
+      "bytes": 5639
+    },
+    {
+      "path": "LICENSE",
+      "sha": "b58baf3c0975a25715ff51e15cdc83d1e7486cea",
+      "mode": "100644",
+      "bytes": 11350
+    },
+    {
+      "path": "README.md",
+      "sha": "77fe8563282c7555e7456432df6546431cae99af",
+      "mode": "100644",
+      "bytes": 4071
+    },
+    {
+      "path": "bcos/__init__.py",
+      "sha": "541e5bd194af76ad2f8130ea70fe4bcaec3220f9",
+      "mode": "100644",
+      "bytes": 521
+    },
+    {
+      "path": "bcos/common.py",
+      "sha": "f1971ed9a5fc2a7dd1e85dce643a4e347d117a3b",
+      "mode": "100644",
+      "bytes": 6795
+    },
+    {
+      "path": "bcos/data/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "bcos/data/caching/__init__.py",
+      "sha": "c9271b7dea965de9b425dc856fda7e3f0848ce80",
+      "mode": "100644",
+      "bytes": 154
+    },
+    {
+      "path": "bcos/data/caching/cached_imagefolder/__init__.py",
+      "sha": "8932e857341a47488df276eed001c86dddcfdf78",
+      "mode": "100644",
+      "bytes": 50
+    },
+    {
+      "path": "bcos/data/caching/cached_imagefolder/cached_imagefolder.py",
+      "sha": "4d668da86c0d6419a89d3dd866bba37ceb7f6c00",
+      "mode": "100644",
+      "bytes": 1395
+    },
+    {
+      "path": "bcos/data/caching/cached_imagefolder/cached_loader.py",
+      "sha": "56fba46eb59c1942b8f17b9f80599362a2744db5",
+      "mode": "100644",
+      "bytes": 4771
+    },
+    {
+      "path": "bcos/data/caching/cached_imagefolder/env.py",
+      "sha": "369bb0bd8018a343aa018edfa4f1f73a143d55a1",
+      "mode": "100644",
+      "bytes": 2156
+    },
+    {
+      "path": "bcos/data/caching/cached_imagefolder/redis_store.py",
+      "sha": "9c8d609ba6c599b845b9a993672efaffc9a0564e",
+      "mode": "100644",
+      "bytes": 7776
+    },
+    {
+      "path": "bcos/data/caching/cached_imagefolder/store.py",
+      "sha": "e1cb68b1c1920bef219bd35fff309a117a6e801f",
+      "mode": "100644",
+      "bytes": 4179
+    },
+    {
+      "path": "bcos/data/caching/shm_caching.py",
+      "sha": "82ef551c60ff0345096c6bdadb49a50efc9cdd95",
+      "mode": "100644",
+      "bytes": 1269
+    },
+    {
+      "path": "bcos/data/categories.py",
+      "sha": "837465e151f80ca9aae77028a8430823632e3675",
+      "mode": "100644",
+      "bytes": 18020
+    },
+    {
+      "path": "bcos/data/datamodules.py",
+      "sha": "874f847334091359aad352167a863c91dfee7a58",
+      "mode": "100644",
+      "bytes": 30146
+    },
+    {
+      "path": "bcos/data/datasets.py",
+      "sha": "28027381055b6ed6c9dd0d03cee6a5f9fef3e6ed",
+      "mode": "100644",
+      "bytes": 13484
+    },
+    {
+      "path": "bcos/data/imagenet_classnames.py",
+      "sha": "756bdda37cdd81b533456d66337f58b9df0f6e4a",
+      "mode": "100644",
+      "bytes": 69240
+    },
+    {
+      "path": "bcos/data/presets.py",
+      "sha": "76dac84f90f7daccb47f1f283e391f0458c70eb4",
+      "mode": "100644",
+      "bytes": 10977
+    },
+    {
+      "path": "bcos/data/sampler.py",
+      "sha": "97197222bb0760b2749bc05cd360f5ab10f3cbd3",
+      "mode": "100644",
+      "bytes": 3048
+    },
+    {
+      "path": "bcos/data/transforms.py",
+      "sha": "693c2dc6723ef2a7f924fe4f0b4c58666efb6bb1",
+      "mode": "100644",
+      "bytes": 9328
+    },
+    {
+      "path": "bcos/distillation_methods/TeachersExplain.py",
+      "sha": "342e85fa2e293e771ee075988d2a6d5f0da123a1",
+      "mode": "100644",
+      "bytes": 15560
+    },
+    {
+      "path": "bcos/distillation_methods/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "bcos/experiments/ImageNet/baseline/experiment_parameters.py",
+      "sha": "3df9307a7017ac80f4e2c8538cf54f97163646ea",
+      "mode": "100644",
+      "bytes": 2233
+    },
+    {
+      "path": "bcos/experiments/ImageNet/baseline/model.py",
+      "sha": "1c69328741cd4cd20a091f878737e7165d4c98b3",
+      "mode": "100644",
+      "bytes": 390
+    },
+    {
+      "path": "bcos/experiments/ImageNet/bcos_final/experiment_parameters.py",
+      "sha": "ba77131045c9506ba5eab90fe974b4307eb6bf6e",
+      "mode": "100644",
+      "bytes": 2844
+    },
+    {
+      "path": "bcos/experiments/ImageNet/bcos_final/model.py",
+      "sha": "f199262eba742d39e4337e30aae211193cf5efb7",
+      "mode": "100644",
+      "bytes": 1025
+    },
+    {
+      "path": "bcos/experiments/ImageNet/final_live/experiment_parameters.py",
+      "sha": "52e4a401458d4360dd24714404ee3795c0d1346e",
+      "mode": "100644",
+      "bytes": 19684
+    },
+    {
+      "path": "bcos/experiments/ImageNet/final_live/model.py",
+      "sha": "d6abe6c27c89d09437abc6459c297339a1ad7c24",
+      "mode": "100644",
+      "bytes": 2278
+    },
+    {
+      "path": "bcos/experiments/utils/__init__.py",
+      "sha": "7c646c28bae5934e4fdd1b1b0e004fa2b9a22db2",
+      "mode": "100644",
+      "bytes": 121
+    },
+    {
+      "path": "bcos/experiments/utils/config_utils.py",
+      "sha": "2cabd848a349dc3e6bf23db5e736a454de86a8c3",
+      "mode": "100644",
+      "bytes": 11568
+    },
+    {
+      "path": "bcos/experiments/utils/exceptions.py",
+      "sha": "ba32582091581b26c3b7fc70e8c479382feb63db",
+      "mode": "100644",
+      "bytes": 338
+    },
+    {
+      "path": "bcos/experiments/utils/experiment_utils/__init__.py",
+      "sha": "681949e034a9378fbcb0fa9aad84b9254bc1c145",
+      "mode": "100644",
+      "bytes": 89
+    },
+    {
+      "path": "bcos/experiments/utils/experiment_utils/experiment_utils.py",
+      "sha": "64f125823eab0ed2a37fde466d74b216641eed68",
+      "mode": "100644",
+      "bytes": 13064
+    },
+    {
+      "path": "bcos/experiments/utils/experiment_utils/loading_utils.py",
+      "sha": "0d486d4e994ec70bf4a0beb7927feb46ffd4f8f1",
+      "mode": "100644",
+      "bytes": 13322
+    },
+    {
+      "path": "bcos/experiments/utils/experiment_utils/metric_utils.py",
+      "sha": "a09554eaa4f33a51bba70b5e04ef10faf2939c1d",
+      "mode": "100644",
+      "bytes": 4462
+    },
+    {
+      "path": "bcos/experiments/utils/structure_constants.py",
+      "sha": "8e8bee8648b584d8ce4ad8bc9a34cd02d1f70993",
+      "mode": "100644",
+      "bytes": 419
+    },
+    {
+      "path": "bcos/models/__init__.py",
+      "sha": "7fc235e39804678e9ba637146b04a434a6cd2e66",
+      "mode": "100644",
+      "bytes": 92
+    },
+    {
+      "path": "bcos/models/densenet.py",
+      "sha": "fc1baf1073e6eb07d998212215e8a45818e1e439",
+      "mode": "100644",
+      "bytes": 16633
+    },
+    {
+      "path": "bcos/models/resnet.py",
+      "sha": "cbebbbc8ec176ace0d8f3022b08758843537f3fa",
+      "mode": "100644",
+      "bytes": 25395
+    },
+    {
+      "path": "bcos/models/standard_nets.py",
+      "sha": "2a9133150403494ec0e695dde01f0f08670617bf",
+      "mode": "100644",
+      "bytes": 10166
+    },
+    {
+      "path": "bcos/models/tv_wrappers.py",
+      "sha": "04aaa0eaa1d799aaa09ee92c4a9b0cef29cef59b",
+      "mode": "100644",
+      "bytes": 3904
+    },
+    {
+      "path": "bcos/models/vit.py",
+      "sha": "74207d2c81717259475e67376f96d409e8d6b639",
+      "mode": "100644",
+      "bytes": 12241
+    },
+    {
+      "path": "bcos/modules/__init__.py",
+      "sha": "7e1e9b8986e2933b396d4043922ecfed91d5214c",
+      "mode": "100644",
+      "bytes": 226
+    },
+    {
+      "path": "bcos/modules/bcosconv2d.py",
+      "sha": "5bc445d017a38d7a74d68ffd2d16cf5613077f8c",
+      "mode": "100644",
+      "bytes": 7551
+    },
+    {
+      "path": "bcos/modules/bcoslinear.py",
+      "sha": "7d13b555cf0f77f208d44408f11a724b62e1526b",
+      "mode": "100644",
+      "bytes": 4062
+    },
+    {
+      "path": "bcos/modules/common.py",
+      "sha": "99c60e4a5bc61259641988a5d3d57758d75796cf",
+      "mode": "100644",
+      "bytes": 2084
+    },
+    {
+      "path": "bcos/modules/logitlayer.py",
+      "sha": "81ae87043d782431d1681967585cc6fa5653650a",
+      "mode": "100644",
+      "bytes": 1326
+    },
+    {
+      "path": "bcos/modules/losses.py",
+      "sha": "cc62a490124c3dddb78dd7e1872bf6c0fbb340f9",
+      "mode": "100644",
+      "bytes": 7309
+    },
+    {
+      "path": "bcos/modules/norms/__init__.py",
+      "sha": "e60d487a4131b306e1d84040f62324d58a18458b",
+      "mode": "100644",
+      "bytes": 130
+    },
+    {
+      "path": "bcos/modules/norms/centered_norms.py",
+      "sha": "01d83179b2945e8397b16a34eba35a05295c5ee6",
+      "mode": "100644",
+      "bytes": 6468
+    },
+    {
+      "path": "bcos/modules/norms/uncentered_norms/__init__.py",
+      "sha": "7aecc110c021bd3434477b2cb7d7776759ff96f0",
+      "mode": "100644",
+      "bytes": 140
+    },
+    {
+      "path": "bcos/modules/norms/uncentered_norms/allnorm_uncentered.py",
+      "sha": "0d9277bd8836f08cb39f899e6a9aa81f17b263d0",
+      "mode": "100644",
+      "bytes": 4271
+    },
+    {
+      "path": "bcos/modules/norms/uncentered_norms/batchnorm_uncentered.py",
+      "sha": "3a825d1030fda059c092ef53a90e1914370f5e6d",
+      "mode": "100644",
+      "bytes": 4215
+    },
+    {
+      "path": "bcos/modules/norms/uncentered_norms/groupnorm_uncentered.py",
+      "sha": "4eb347d3629f2f302047b9c233bbae04b7471a21",
+      "mode": "100644",
+      "bytes": 2799
+    },
+    {
+      "path": "bcos/modules/norms/uncentered_norms/posnorm_uncentered.py",
+      "sha": "cef458a4dc59f1ac72cc9f9daf935cf8a314f758",
+      "mode": "100644",
+      "bytes": 1577
+    },
+    {
+      "path": "bcos/modules/norms/utils.py",
+      "sha": "939bd852833fe6a516462883e84344134663fded",
+      "mode": "100644",
+      "bytes": 2005
+    },
+    {
+      "path": "bcos/optim/__init__.py",
+      "sha": "a44331cfc9e393173e41ea0e404f4eb6a24f01e7",
+      "mode": "100644",
+      "bytes": 69
+    },
+    {
+      "path": "bcos/optim/lr_scheduler_factory.py",
+      "sha": "e05ccf2b411439cabd62394f776f6b24bfa9a214",
+      "mode": "100644",
+      "bytes": 7725
+    },
+    {
+      "path": "bcos/optim/optimizer_factory.py",
+      "sha": "96329935610c80252d148fd40f2d2038d1a5745d",
+      "mode": "100644",
+      "bytes": 6451
+    },
+    {
+      "path": "bcos/settings.py",
+      "sha": "b394df66870c40e9a02ca5d3b8e11b6e06d3508f",
+      "mode": "100644",
+      "bytes": 1093
+    },
+    {
+      "path": "bcos/training/__init__.py",
+      "sha": "cbfa78a9bd41a012eca4093c4033244808225a9c",
+      "mode": "100644",
+      "bytes": 33
+    },
+    {
+      "path": "bcos/training/agc.py",
+      "sha": "e51a7576e5d4d50bcdb5af2fee531bd3ef0b634f",
+      "mode": "100644",
+      "bytes": 1465
+    },
+    {
+      "path": "bcos/training/callbacks/__init__.py",
+      "sha": "8cb796b525273d3596525cf11cb41c2cb3deaf67",
+      "mode": "100644",
+      "bytes": 94
+    },
+    {
+      "path": "bcos/training/callbacks/explanation_logger.py",
+      "sha": "21a984dd95cc80cec070201f5c62b9974db1ec54",
+      "mode": "100644",
+      "bytes": 13636
+    },
+    {
+      "path": "bcos/training/callbacks/metricstracker.py",
+      "sha": "4fe7e6d0348a4175d2259a2da9f4ede8964fe1cd",
+      "mode": "100644",
+      "bytes": 1858
+    },
+    {
+      "path": "bcos/training/trainer.py",
+      "sha": "f4e9fa72c88c60bbd64b6fb26c7338478d82f5c0",
+      "mode": "100644",
+      "bytes": 20658
+    },
+    {
+      "path": "bcos/version.py",
+      "sha": "585314787ef04a138d34ba3e9c6373d2af981f2a",
+      "mode": "100644",
+      "bytes": 146
+    },
+    {
+      "path": "download_teachers.sh",
+      "sha": "a88b32a44fe81f0dc2bd7d5925f2f7e1301d5a39",
+      "mode": "100644",
+      "bytes": 418
+    },
+    {
+      "path": "evaluate.py",
+      "sha": "197d2e8d2c5219d33651f4964c85b401e27fc19f",
+      "mode": "100644",
+      "bytes": 5982
+    },
+    {
+      "path": "plotting_utils.py",
+      "sha": "750f3581eae600e1927b62ff8c158fc1107a1cab",
+      "mode": "100644",
+      "bytes": 5809
+    },
+    {
+      "path": "run.sh",
+      "sha": "8ff2c73b64c161d6429898fce60e602d0e49f5f6",
+      "mode": "100644",
+      "bytes": 2698
+    },
+    {
+      "path": "run_with_submitit.py",
+      "sha": "70cf4a908b144fbfd326d23aa640e08869525d49",
+      "mode": "100644",
+      "bytes": 3031
+    },
+    {
+      "path": "train.py",
+      "sha": "f3d03d4609576ab85b0825b14aa650ac0b94e845",
+      "mode": "100644",
+      "bytes": 4473
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
